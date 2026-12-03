@@ -4,8 +4,11 @@ import { Wordmark } from '@/components/Wordmark';
 import { StudioNav } from '@/components/studio/StudioNav';
 import { SignOut } from '@/components/account/SignOut';
 import { getViewer } from '@/lib/viewer';
+import { dbAvailable } from '@/lib/clock';
+import { OfflineNotice } from '@/components/OfflineNotice';
 
 export default async function StudioLayout({ children }: { children: React.ReactNode }) {
+  if (!(await dbAvailable())) return <div className="studio theme-paper"><main id="main"><OfflineNotice what="The studio diary" /></main></div>;
   const v = await getViewer();
   const staff = !!v && v.role !== 'customer';
   const owner = v?.role === 'owner';

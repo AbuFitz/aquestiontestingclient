@@ -3,7 +3,8 @@ import { BookFlow, type BookBarber } from '@/components/book/BookFlow';
 import { getMenu } from '@/lib/menu';
 import { getPolicy } from '@/lib/policy';
 import { getViewer } from '@/lib/viewer';
-import { appNow } from '@/lib/clock';
+import { appNow, dbAvailable } from '@/lib/clock';
+import { OfflineNotice } from '@/components/OfflineNotice';
 import { ymd } from '@/lib/format';
 import { env } from '@/lib/env';
 
@@ -14,6 +15,7 @@ type SP = { barber?: string; service?: string; day?: string; slot?: string; step
 
 export default async function BookPage({ searchParams }: { searchParams: Promise<SP> }) {
   const sp = await searchParams;
+  if (!(await dbAvailable())) return <div className="theme-paper"><OfflineNotice what="Online booking" /></div>;
   const [menu, policy, viewer, now] = await Promise.all([getMenu(), getPolicy(), getViewer(), appNow()]);
   const barbers: BookBarber[] = menu.map((b) => ({
     slug: b.slug, name: b.name, focus: b.bio_line,

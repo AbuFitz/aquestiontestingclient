@@ -7,7 +7,14 @@ A new Vercel project has none of the variables from `.env.local` (which is git-i
 returned a bare 500. The proxy now skips the session refresh when those variables are missing, so the site loads and shows its
 own "That didn't load" state instead. That stops the crash; it does **not** make the data appear. The pages need a reachable database.
 
-## What a working preview needs
+## What works with no database
+
+Home, Prices, team pages, About, Visit, Work and `/links` load from a bundled snapshot of the public menu (`lib/menu-snapshot.json`).
+Booking, sign-in, My bookings and the studio show a plain "switched off here" notice. Next-free times show as unavailable.
+Booking needs a database because Vercel keeps nothing between requests: a booking made on one phone has to be stored somewhere
+for the studio diary on another device to see it.
+
+## What a working preview needs (for booking and the portals)
 
 1. **A hosted Supabase project with the migrations applied and the demo seed loaded.** `127.0.0.1:54321` (local Docker) is not
    reachable from Vercel. Create a *separate, throw-away* project for the demo and run `npx supabase link` then `npx supabase db push`,

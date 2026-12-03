@@ -6,6 +6,8 @@ import { SignInPanel } from '@/components/account/SignInPanel';
 import { Wordmark } from '@/components/Wordmark';
 import { getViewer } from '@/lib/viewer';
 import { env } from '@/lib/env';
+import { dbAvailable } from '@/lib/clock';
+import { OfflineNotice } from '@/components/OfflineNotice';
 
 export const dynamic = 'force-dynamic';
 export const metadata: Metadata = { title: 'Sign in to My bookings' };
@@ -15,6 +17,7 @@ export const metadata: Metadata = { title: 'Sign in to My bookings' };
 export default async function SignIn({ searchParams }: { searchParams: Promise<{ next?: string; error?: string }> }) {
   const { next = '/account', error } = await searchParams;
   const safe = next.startsWith('/') && !next.startsWith('//') ? next : '/account';
+  if (!(await dbAvailable())) return <main id="main" className="theme-paper"><OfflineNotice what="Sign-in" /></main>;
   if (await getViewer()) redirect(safe);
   return (
     <div className="signin">

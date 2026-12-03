@@ -4,7 +4,8 @@ import { ManageBooking } from '@/components/account/ManageBooking';
 import { ProfileForm } from '@/components/account/ProfileForm';
 import { SignOut } from '@/components/account/SignOut';
 import { business, directions } from '@/lib/business';
-import { appNow } from '@/lib/clock';
+import { appNow, dbAvailable } from '@/lib/clock';
+import { OfflineNotice } from '@/components/OfflineNotice';
 import { dateTimeLabel, duration, money, ymd } from '@/lib/format';
 import { supabaseServer } from '@/lib/supabase/server';
 import { requireViewer } from '@/lib/viewer';
@@ -19,6 +20,7 @@ type Row = {
 };
 
 export default async function Account() {
+  if (!(await dbAvailable())) return <div className="theme-paper"><OfflineNotice what="My bookings" /></div>;
   const viewer = await requireViewer('/account');
   const sb = await supabaseServer();
   const now = await appNow();
