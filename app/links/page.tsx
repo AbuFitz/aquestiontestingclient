@@ -8,6 +8,7 @@ import { business, addressOneLine } from '@/lib/business';
 import { env } from '@/lib/env';
 import { getMenu, nextFreeByBarber } from '@/lib/menu';
 import { appNow, whenLabel } from '@/lib/clock';
+import { tiktok } from '@/lib/tiktok';
 
 export const dynamic = 'force-dynamic';
 
@@ -55,6 +56,20 @@ export default async function Links() {
             <Store aria-hidden="true" /><span>View full website</span><ChevronRight className="go" aria-hidden="true" />
           </Link></li>
         </ul>
+
+        <a className="link-card" href={tiktok.profileUrl} target="_blank" rel="noopener noreferrer">
+          <span className="link-card-covers" aria-hidden="true">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/assets/tiktok/studio.jpg" alt="" width={46} height={64} />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/assets/tiktok/haircut.jpg" alt="" width={46} height={64} />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/assets/tiktok/building.jpg" alt="" width={46} height={64} />
+          </span>
+          <span><strong>Jack on TikTok</strong><small>Barber and co-founder · {tiktok.followers} followers</small></span>
+          <ChevronRight className="go" aria-hidden="true" />
+          <span className="sr-only">(opens in a new tab)</span>
+        </a>
 
         <footer className="links-foot">
           <SocialIcons />

@@ -8,7 +8,8 @@ Not done unless ticked. Items marked ⚠ were found during research and need the
 - [ ] ⚠ **Address line.** Booksy says "Marlowes 77"; one reference said "77 The Dells". Confirm the exact line and postcode (HP1 1LF as shown) with the owner.
 - [ ] Instagram `@rephair_` and Facebook `RephairHemel` were login-walled. Owner to confirm both are the studio's accounts before the icons stay on `/links`. Jack's personal accounts never go in the studio icon row.
 - [ ] Confirm nearest parking and step-free access wording (the site currently says step-free access has not been confirmed).
-- [ ] Wordmark: written approval to use it; set `WORDMARK_APPROVED=1` and fetch it locally. Until then the text wordmark is shown.
+- [ ] Wordmark: written approval to use it. The demo env sets `WORDMARK_APPROVED=1` on the owner's direction; remove it if approval is not given and the text wordmark shows.
+- [ ] TikTok content and photography: written clearance from Jack Gunner and REPHAIR for the cover frames in `public/assets/rephair/` and `public/assets/tiktok/`; consent from any client visible in a frame; read the real captions and replace our alt text; decide whether the repo can stay public with the committed screenshots.
 
 ## Content to confirm with the owner
 - [ ] Exact cancellation cut-off wording (the demo uses free until exactly 2 hours before, then 50%; no-show 100%) and whether real fees will ever be charged.

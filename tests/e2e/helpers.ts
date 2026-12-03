@@ -66,3 +66,13 @@ export async function bookViaUi(page: Page, opts: { email: string; slotLabel: st
   await page.goto(await magicLink(opts.email));
   await expect(page).toHaveURL(/step=confirm/);
 }
+
+// Let eager and lazy images finish: scroll the whole page once, wait for every image, return to the top.
+export const settle = async (p: import('@playwright/test').Page) => {
+  await p.evaluate(async () => {
+    for (let y = 0; y < document.body.scrollHeight; y += 600) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 60)); }
+    await Promise.all([...document.images].map((i) => (i.complete ? null : new Promise((r) => { i.onload = i.onerror = () => r(null); }))));
+    window.scrollTo(0, 0);
+  });
+  await p.waitForTimeout(200);
+};

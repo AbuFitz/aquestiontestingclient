@@ -11,6 +11,10 @@ export function Directions({ full = false }: { full?: boolean }) {
         ))}
       </ol>
       <div className="dir-side">
+        <figure className="dir-photo">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/assets/rephair/rear.jpg" alt="The driveway at the back of the building, with traffic cones and the stairs behind" width={1080} height={1920} loading="lazy" decoding="async" />
+        </figure>
         <p><strong>{business.address.line}</strong><br />{business.address.locality}, {business.address.postcode}</p>
         <p className="small muted">{business.entrance.access}</p>
         <div className="dir-actions">

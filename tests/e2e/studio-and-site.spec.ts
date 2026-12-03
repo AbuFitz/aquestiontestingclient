@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import fs from 'node:fs';
-import { DESKTOP, FRI, PHONE, db, enterAs, newVisitor } from './helpers';
+import { DESKTOP, FRI, PHONE, db, enterAs, newVisitor, settle } from './helpers';
 
 test.describe.configure({ mode: 'serial' });
 
@@ -19,18 +19,20 @@ test.describe('hero slideshow', () => {
     const carousel = p.getByRole('region', { name: 'At REPHAIR' });
     await expect(carousel).toBeVisible();
     const action = () => carousel.locator('.caption-action');
-    // slide 1 = studio -> /visit
-    await expect(action()).toHaveAttribute('href', '/visit#rear-entrance');
+    // slide 1 = a haircut with Jack -> book that service
+    await expect(carousel.getByText('Haircut with Jack').first()).toBeVisible();
+    await expect(action()).toHaveAttribute('href', /\/book\?barber=jack&service=haircut/);
+    await expect(action()).toContainText('Book this cut');
+    await settle(p);
     await shot(p, 'hero-slide-1-desktop');
     // thumbnails change the slide, caption and action together
     await carousel.getByRole('button', { name: /Show slide 2 of 3/ }).click();
-    await expect(carousel.getByText('Haircut with Jack').first()).toBeVisible();
-    await expect(action()).toHaveAttribute('href', /\/book\?barber=jack&service=haircut/);
+    await expect(action()).toHaveAttribute('href', '/about');
     await p.waitForTimeout(1000); // let the crossfade finish
     await shot(p, 'hero-slide-2-desktop');
     await carousel.getByRole('button', { name: /Show slide 3 of 3/ }).click();
-    await expect(action()).toHaveAttribute('href', /\/book\?barber=sean&service=haircut-and-beard-work/);
-    await expect(action()).toContainText('Book this service');
+    await expect(action()).toHaveAttribute('href', '/visit#rear-entrance');
+    await expect(action()).toContainText('Find the studio');
     await p.waitForTimeout(1000); // let the crossfade finish
     await shot(p, 'hero-slide-3-desktop');
     // inactive slides are out of the tab order
@@ -43,9 +45,9 @@ test.describe('hero slideshow', () => {
     await carousel.getByRole('button', { name: 'Previous slide' }).focus();
     await p.keyboard.press('Enter');
     await expect(carousel.getByRole('button', { name: /Show slide 2 of 3/ })).toHaveAttribute('aria-current', 'true');
-    // the action is a real link to the right place
+    // the action is a real link to the right place (slide 2 = the studio)
     await action().click();
-    await expect(p).toHaveURL(/\/book\?barber=jack&service=haircut/);
+    await expect(p).toHaveURL(/\/about/);
     await ctx.close();
   });
 
@@ -92,7 +94,8 @@ test.describe('hero slideshow', () => {
     await p.touchscreen.tap(box.x + 10, box.y + 10).catch(() => {});
     await p.mouse.move(box.x + box.width - 20, box.y + box.height / 2);
     await p.mouse.down(); await p.mouse.move(box.x + 30, box.y + box.height / 2, { steps: 8 }); await p.mouse.up();
-    await p.waitForTimeout(600);
+    await p.waitForTimeout(900);
+    await expect(p.getByRole('region', { name: 'At REPHAIR' }).getByRole('button', { name: /Show slide 2 of 3/ })).toHaveAttribute('aria-current', 'true'); // the swipe changed the slide
     await shot(p, 'hero-after-swipe-390');
     await ctx.close();
   });

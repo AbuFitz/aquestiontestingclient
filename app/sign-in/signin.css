@@ -1,0 +1,18 @@
+.signin { min-height: 100dvh; display: flex; flex-direction: column; background: var(--black); color: var(--cream); }
+.signin-main { flex: 1; display: flex; flex-direction: column; }
+.signin-hero { width: min(100% - 2 * var(--gutter), 760px); margin-inline: auto; padding: clamp(28px, 5vw, 56px) 0 clamp(36px, 6vw, 64px); width: 100%; max-width: 760px; padding-inline: var(--gutter); }
+.signin-eyebrow { margin-top: clamp(28px, 6vw, 56px); opacity: 0.6; }
+.signin-title { font-size: clamp(4rem, 14vw, 7.5rem); line-height: 0.86; margin-top: 8px; }
+.signin-dot { color: var(--taupe); }
+.signin-main .signin-sheet { flex: 1; min-height: 0; background: #fff; color: var(--black); border-radius: var(--r-sheet) var(--r-sheet) 0 0; padding: clamp(28px, 5vw, 48px) var(--gutter) 48px; }
+.signin-card { width: min(100%, 440px); margin-inline: auto; }
+.signin-switch { position: relative; display: grid; grid-template-columns: 1fr 1fr; margin-bottom: 28px; padding: 4px; border-radius: 999px; background: #f2f2f2; border: 1px solid var(--line-dark); }
+.signin-thumb { position: absolute; inset: 4px auto 4px 4px; width: calc(50% - 4px); border-radius: 999px; background: var(--black); transition: transform 0.3s var(--ease); }
+.signin-tab { position: relative; z-index: 1; min-height: 46px; border: 0; background: none; border-radius: 999px; font-weight: 700; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; cursor: pointer; color: #5b5b5b; transition: color 0.2s; }
+.signin-tab[aria-selected='true'] { color: #fff; }
+.signin-panels { display: grid; }
+.signin-panels > div { grid-column: 1; grid-row: 1; }
+.signin-panels > .is-idle { visibility: hidden; }
+.signin-legal { margin-top: 32px; text-align: center; }
+.signin-legal a { text-underline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .signin-thumb { transition: none; } }

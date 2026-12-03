@@ -1,9 +1,9 @@
 import { expect, test } from '@playwright/test';
 import fs from 'node:fs';
-import { newVisitor } from './helpers';
+import { newVisitor, settle } from './helpers';
 
 // Deterministic screenshots of the real, running routes (seeded database, fixed demo clock). Writes docs/showcase/manifest.json.
-// The wordmark is the text fallback, so nothing here depends on an owner-supplied logo file.
+// Images are settled (scrolled through and fully loaded) before each capture.
 const DIR = 'docs/showcase/pages';
 const ROUTES = ['/', '/about', '/services', '/team/jack', '/work', '/visit', '/contact', '/faq', '/book', '/sign-in', '/links', '/terms', '/booking-policy', '/privacy', '/cookies', '/accessibility'];
 const FOLD_TOO = new Set(['/', '/about', '/services', '/visit', '/book', '/links']);
@@ -21,7 +21,7 @@ for (const [w, h] of [[390, 844], [1440, 900], [768, 1024], [320, 640]] as const
     for (const r of ROUTES) {
       if (w === 768 && !TABLET.has(r)) continue;
       await p.goto(r, { waitUntil: 'networkidle' });
-      await p.waitForTimeout(300);
+      await settle(p);
       const over = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
       expect(over, `${r} overflows at ${w}px`).toBeLessThanOrEqual(0);
       const kinds = w === 320 ? ['fold'] : w === 768 ? ['fold'] : FOLD_TOO.has(r) ? ['fold', 'full'] : ['full'];

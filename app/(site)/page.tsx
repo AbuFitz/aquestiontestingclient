@@ -9,6 +9,8 @@ import { addressFull, business } from '@/lib/business';
 import { getMenu, nextFreeByBarber, bookHref } from '@/lib/menu';
 import { appNow, whenLabel } from '@/lib/clock';
 import { duration, money } from '@/lib/format';
+import { SocialMarquee, TikTokFollow } from '@/components/SocialMarquee';
+import { tiktok } from '@/lib/tiktok';
 
 export const dynamic = 'force-dynamic';
 export const metadata: Metadata = {
@@ -23,33 +25,34 @@ export default async function Home() {
     const bar = menu.find((x) => x.slug === b)!;
     return { bar, off: bar.offerings.find((o) => o.slug === s)! };
   };
-  const jack = find('jack', 'haircut'), sean = find('sean', 'haircut-and-beard-work');
+  const jack = find('jack', 'haircut');
   const nextOf = (b: string) => (next[b] ? whenLabel(next[b]!, now) : null);
 
   const slides: HeroSlide[] = [
     {
-      key: 'studio', tone: 'dark',
-      thumb: { label: 'The studio', sub: 'Rear entrance' },
-      caption: { title: business.name, meta: `Marlowes 77, ${business.locality}` },
-      action: { label: 'Find the studio', href: '/visit#rear-entrance' },
-      plate: { kind: 'route', heading: 'Rear entrance', steps: [...business.entrance.steps], place: `Marlowes 77 · ${business.address.postcode}` },
-      announce: `Slide 1 of 3: ${business.name}, Marlowes 77, ${business.locality}. Find the studio.`,
-    },
-    {
-      key: 'haircut', tone: 'taupe',
+      key: 'haircut',
       thumb: { label: 'Haircut with Jack', sub: `${money(jack.off.price_minor)} · ${duration(jack.off.duration_min!)}` },
-      caption: { title: `Haircut with Jack`, meta: `${money(jack.off.price_minor)} · ${duration(jack.off.duration_min!)}` },
+      caption: { title: 'Haircut with Jack', meta: `${money(jack.off.price_minor)} · ${duration(jack.off.duration_min!)}${nextOf('jack') ? ` · next free ${nextOf('jack')}` : ''}` },
       action: { label: 'Book this cut', href: bookHref('jack', 'haircut') },
-      plate: { kind: 'service', price: money(jack.off.price_minor), minutes: duration(jack.off.duration_min!), service: 'Haircut', barber: 'Jack', next: nextOf('jack') },
-      announce: `Slide 2 of 3: Haircut with Jack, ${money(jack.off.price_minor)}, ${jack.off.duration_min} minutes. Book this cut.`,
+      image: { src: '/assets/rephair/cut-jack.jpg', alt: 'A fresh haircut seen from the side, the client wearing a REPHAIR cape', position: '50% 30%' },
+      chip: `${money(jack.off.price_minor)} · ${duration(jack.off.duration_min!)}`,
+      announce: `Slide 1 of 3: Haircut with Jack, ${money(jack.off.price_minor)}, ${jack.off.duration_min} minutes. Book this cut.`,
     },
     {
-      key: 'cut-beard', tone: 'cream',
-      thumb: { label: 'Cut and beard with Sean', sub: `${money(sean.off.price_minor)} · ${duration(sean.off.duration_min!)}` },
-      caption: { title: 'Haircut and beard work with Sean', meta: `${money(sean.off.price_minor)} · ${duration(sean.off.duration_min!)}` },
-      action: { label: 'Book this service', href: bookHref('sean', 'haircut-and-beard-work') },
-      plate: { kind: 'service', price: money(sean.off.price_minor), minutes: duration(sean.off.duration_min!), service: 'Haircut and beard work', barber: 'Sean', next: nextOf('sean') },
-      announce: `Slide 3 of 3: Haircut and beard work with Sean, ${money(sean.off.price_minor)}, ${sean.off.duration_min} minutes. Book this service.`,
+      key: 'studio',
+      thumb: { label: 'The studio', sub: 'Marlowes 77' },
+      caption: { title: business.name, meta: `Marlowes 77, ${business.locality}` },
+      action: { label: 'See the studio', href: '/about' },
+      image: { src: '/assets/rephair/studio.jpg', alt: 'The studio: a barber chair, a mirror and a wooden counter in a white room', position: '50% 40%' },
+      announce: `Slide 2 of 3: ${business.name}. See the studio.`,
+    },
+    {
+      key: 'entrance',
+      thumb: { label: 'Rear entrance', sub: business.address.postcode },
+      caption: { title: 'Rear entrance', meta: `Marlowes 77 · ${business.address.postcode}` },
+      action: { label: 'Find the studio', href: '/visit#rear-entrance' },
+      image: { src: '/assets/rephair/building.jpg', alt: 'The Marlowes 77 building from the street', position: '50% 35%' },
+      announce: 'Slide 3 of 3: the rear entrance at Marlowes 77. Find the studio.',
     },
   ];
 
@@ -64,6 +67,11 @@ export default async function Home() {
               <Link href="/book" className="btn btn-primary">Book a cut</Link>
               <Link href="/services" className="btn btn-ghost">Prices &amp; barbers</Link>
             </div>
+            <ul className="hero-proof" aria-label="At a glance">
+              <li>{business.reputation.rating.toFixed(1)} · {business.reputation.reviews} reviews on Booksy</li>
+              <li>Walk-ins welcome, appointments advised</li>
+              <li>Rear entrance, Marlowes 77</li>
+            </ul>
           </div>
           <Hero slides={slides} />
         </div>
@@ -87,6 +95,19 @@ export default async function Home() {
           </div>
           <TeamRows menu={menu} next={next} now={now} />
         </div>
+      </section>
+
+      <section className="section section-ink social" aria-labelledby="tt-h">
+        <div className="container section-head social-head">
+          <div>
+            <p className="eyebrow">From the chair</p>
+            <h2 id="tt-h" className="display h-xl">Jack on TikTok</h2>
+            <p className="lede" style={{ marginTop: 14 }}>The studio, the fit-out and the cuts, from {tiktok.displayName}’s own account. {tiktok.followers} followers.</p>
+          </div>
+          <TikTokFollow />
+        </div>
+        <SocialMarquee />
+        <p className="container small muted social-note">Posts from {tiktok.handle}, captured {tiktok.capturedOn}. Each tile opens the post on TikTok.</p>
       </section>
 
       <section className="section section-taupe" aria-labelledby="rep-h">

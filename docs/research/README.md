@@ -6,7 +6,7 @@ Snapshot **3 December 2026**. Everything here was observed in a rendered browser
 
 | Item | Observation | Consequence |
 | --- | --- | --- |
-| Platform | Wix (`generator: Wix.com Website Builder`), one page, no photography at all | There is no approved REPHAIR imagery to inherit; photography is the biggest open asset |
+| Platform | Wix (`generator: Wix.com Website Builder`), one page, no photography at all (the demo now uses frames from co-founder Jack Gunner's TikTok; see ASSET-SOURCES.md) | There is no approved REPHAIR imagery to inherit; photography is the biggest open asset |
 | Header | Black bar (`#000`), wordmark image 372×125 CSS px centred, desktop and phone | Black ground, centred-mark recognisability; I keep a black header and the real mark |
 | Wordmark | `72449b_569ac4cc…png`, 1734×867 cream-on-transparent PNG. Lowercase geometric "rephair" in which the **p's bowl flows into the h's stem**, light wide-tracked caps "BARBER STUDIO" under the p. Pixel-sampled cream ≈ `#F8F0E8`. Booksy uses the same mark in black as its listing photo | Never redrawn. The demo loads the real file (git-ignored, fetched by `npm run assets:fetch`, trimmed to 1018×294) and falls back to plain text "rephair" if absent |
 | Page body | `#A0A09F` grey, white text with a hard offset text-shadow | The shadowed white-on-grey has weak contrast (about 2.7:1); I keep the black/cream/grey palette but do not copy the low-contrast pairing |

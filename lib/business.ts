@@ -75,11 +75,12 @@ export const business = {
   },
 
   parking: {
-    text: 'Council-run pay-and-park car parks serve the town centre. Check the council’s car park pages for locations and current charges.',
+    // Studio's own wording on rephair.co (read 3 Dec 2026).
+    text: 'Nearby parking: Water Gardens, Asda, Iceland and NCP car parks. Parking directly outside the building is restricted unless otherwise advised.',
     url: 'https://www.dacorum.gov.uk/home/community-living/parking-and-travel/our-car-parks/car-park-charges',
-    // Which car park is nearest to the rear entrance has not been verified.
-    provenance: 'provisional' as Provenance,
+    provenance: 'verified' as Provenance,
   },
+  walkIns: 'Walk-ins are accepted but depend on the team’s availability. To guarantee a haircut, book an appointment.',
 
   // Contact: no official email or phone number has been verified, so none is displayed. Enquiries go through the
   // channels below; the preview contact form lands in the sandbox outbox.

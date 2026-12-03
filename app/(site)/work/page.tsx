@@ -3,13 +3,13 @@ import Link from 'next/link';
 import { PageHero } from '@/components/PageHero';
 import { CATEGORY_LABEL, CATEGORY_ORDER, bookHref, getMenu } from '@/lib/menu';
 import { duration, money } from '@/lib/format';
+import { SocialMarquee, TikTokFollow } from '@/components/SocialMarquee';
 
 export const dynamic = 'force-dynamic';
 export const metadata: Metadata = { title: 'Cuts from the studio · REPHAIR Barber Studio, Hemel Hempstead' };
 
 export default async function Work() {
   const menu = await getMenu();
-  // Photography is added only when REPHAIR has approved it. Until then this page is a service-led index of what the studio cuts.
   const rows = CATEGORY_ORDER.map((c) => {
     const items = menu.flatMap((b) => b.offerings.filter((o) => o.category === c && o.status === 'active').map((o) => ({ b, o })));
     return { c, items };
@@ -17,15 +17,18 @@ export default async function Work() {
   return (
     <>
       <PageHero eyebrow="Work" title="Cuts from the studio">
-        <p className="lede">An index of what each barber cuts, with the price and length of every service.</p>
+        <p className="lede">Cuts and the studio, from Jack’s own TikTok, then an index of what each barber cuts with the price and length of every service.</p>
       </PageHero>
+      <section className="section section-ink social" aria-labelledby="tt-h">
+        <div className="container section-head social-head">
+          <h2 id="tt-h" className="display h-xl">Jack on TikTok</h2>
+          <TikTokFollow />
+        </div>
+        <SocialMarquee />
+      </section>
       <section className="section section-paper" aria-label="Cut index">
         <div className="container">
-          <div className="honest" role="note">
-            <p className="display h-md">Photos are on their way.</p>
-            <p>This page will show REPHAIR’s own work. We only publish photos the studio has approved, and none have been supplied for this preview yet, so we haven’t substituted stock or generated images.</p>
-          </div>
-          <ol className="cut-index" style={{ listStyle: 'none', padding: 0, marginTop: 48, display: 'grid', gap: 40 }}>
+          <ol className="cut-index" style={{ listStyle: 'none', padding: 0, marginTop: 0, display: 'grid', gap: 40 }}>
             {rows.map(({ c, items }) => (
               <li key={c} style={{ display: 'block', padding: 0, border: 0 }}>
                 <h2 className="display h-lg" style={{ marginBottom: 12 }}>{CATEGORY_LABEL[c]}</h2>

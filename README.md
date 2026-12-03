@@ -109,7 +109,7 @@ Evidence lives in `docs/showcase/`. Run against the production build with the lo
 | Production build, typecheck | pass | `npm run build`, `npm run typecheck` |
 | Screenshots: flow shots and per-route first-fold and full-page at 390 and 1440, 768 tablet, 320 overflow (0 px overflow across all 69) | done | `docs/showcase/screenshots/`, `docs/showcase/pages/`, `manifest.json` |
 | Prospect walkthrough | written | `docs/showcase/WALKTHROUGH.md` |
-| Asset and source audit; no photography | done | `docs/showcase/ASSET-SOURCES.md`, `docs/research/imagery-trace.md`, `assets/inventory.json` |
+| Asset and source audit; REPHAIR-origin photography and wordmark used on owner direction, clearance pending | done | `docs/showcase/ASSET-SOURCES.md`, `docs/research/imagery-trace.md`, `assets/inventory.json` |
 | Browser storage and third-party requests | measured | `docs/showcase/storage-inventory.md` |
 | Launch checklist | open items listed | `docs/showcase/LAUNCH-CHECKLIST.md` |
 

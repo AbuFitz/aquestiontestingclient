@@ -5,6 +5,9 @@ node_modules/
 .env.local
 public/assets/photos/
 public/assets/brand/
+public/assets/rephair/
+public/assets/tiktok/
+_tt/
 test-results/
 *.tsbuildinfo
 next-env.d.ts

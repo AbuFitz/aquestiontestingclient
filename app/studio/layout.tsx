@@ -12,7 +12,7 @@ export default async function StudioLayout({ children }: { children: React.React
       <div className="preview-bar" role="note">OneSimpleSite concept preview · sample data · no real customers · <Link href="/terms">Terms</Link></div>
       <header className="studio-bar">
         <div className="studio-bar-in">
-          <Wordmark />
+          <Wordmark onLight />
           <span className="studio-tag">Studio</span>
           {v && v.role !== 'customer' && <StudioNav owner={v.role === 'owner'} />}
           <div className="studio-who">

@@ -1,5 +1,5 @@
 {
-  "_note": "Provenance for third-party and REPHAIR-origin assets the demo may display. Binaries are NOT committed (public/assets is git-ignored). No unrelated or generic barbershop photography is used anywhere: only REPHAIR-origin material with a traceable source and cleared permission may be rendered.",
+  "_note": "Provenance for third-party and REPHAIR-origin assets the demo displays. Binaries are NOT committed (public/assets/{brand,rephair,tiktok} are git-ignored). No unrelated or generic barbershop photography is used: only REPHAIR-origin material. Use of the wordmark and of Jack Gunner's TikTok frames is on the owner's direction (2026-12-03); written clearance is NOT yet recorded.",
   "snapshot": "2026-12-03",
   "brand": [
     {
@@ -20,11 +20,28 @@
       "file": "public/assets/brand/wordmark-original.png"
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "id": "tiktok-frames",
+      "what": "Cover frames from Jack Gunner's public TikTok (@jackgunn3r), captured with TinyFish on 2026-12-03",
+      "source": "https://www.tiktok.com/@jackgunn3r",
+      "owner": "Jack Gunner (REPHAIR co-founder)",
+      "permission": "Used on the owner's direction. Written clearance NOT recorded; consent from clients visible in frames NOT recorded.",
+      "files": [
+        "public/assets/rephair/{cut-jack,studio,building,studio-wall,rear}.jpg",
+        "public/assets/tiktok/{building,studio,haircut,fade,scissors,studio-wall,driveway,fitout,jack}.jpg"
+      ],
+      "placement": "home hero (3 slides), home and /about TikTok strip, /about photos, /links card, /visit, /work",
+      "captions": "Unreadable (video pages blocked); alt text is our own description",
+      "committedToRepo": false,
+      "postIds": "lib/tiktok.ts"
+    }
+  ],
   "notAvailable": [
-    "REPHAIR interior and rear-entrance photographs (Instagram and Facebook were login-walled during research on 2026-12-03)",
     "Barber portraits (Booksy shows one headshot of Jack Gunner; Booksy headshots are not used)",
-    "Studio-approved haircut and beard work photography"
+    "Studio-approved haircut and beard work photography",
+    "Instagram and Facebook imagery (login-walled)",
+    "Barber portraits (none used)"
   ],
   "removed": [
     {
@@ -88,7 +105,7 @@
     },
     {
       "id": "booksy-reviewer-avatars",
-      "url": "Booksy review list (users/\u2026jpeg)",
+      "url": "Booksy review list (users/…jpeg)",
       "owner": "customers",
       "depicts": "Reviewer avatars",
       "matches": "n/a",

@@ -38,8 +38,8 @@ export default function Visit() {
           <div>
             <h2 className="display h-lg" style={{ marginBottom: 16 }}>Parking</h2>
             <p>{business.parking.text}</p>
-            <p style={{ marginTop: 12 }}><a className="link-arrow" href={business.parking.url} target="_blank" rel="noopener noreferrer">Dacorum car park charges<span className="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">→</span></a></p>
-            <p className="small muted" style={{ marginTop: 12 }}>We haven’t confirmed which car park is nearest to the rear entrance.</p>
+            <p style={{ marginTop: 12 }}><a className="link-arrow" href={business.parking.url} target="_blank" rel="noopener noreferrer">Council car park charges<span className="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">→</span></a></p>
+            <p className="small muted" style={{ marginTop: 12 }}>{business.walkIns}</p>
             <h2 className="display h-lg" style={{ margin: '40px 0 16px' }}>Get in touch</h2>
             <p>For an appointment you’ve already made, open <Link href="/account">My bookings</Link>. Studio enquiries: <Link href="/contact">contact the studio</Link>.</p>
             <div style={{ marginTop: 16 }}><SocialIcons /></div>

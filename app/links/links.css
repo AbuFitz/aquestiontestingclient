@@ -1,22 +1,38 @@
+/* /links: the Instagram-bio landing page. One phone-first column, Linktree-style: centred identity, stacked pill rows, social icons. */
 .links { min-height: 100dvh; background: var(--black); color: var(--cream); display: flex; flex-direction: column; }
-.links-in { width: min(100% - 32px, 460px); margin-inline: auto; padding: 28px 0 28px; display: flex; flex-direction: column; flex: 1; }
-.links-head { display: grid; gap: 10px; justify-items: start; padding-bottom: 22px; border-bottom: 1px solid var(--line-strong); }
-.links-head .wordmark-text { font-size: 2.4rem; }
+.links-in { width: min(100% - 32px, 460px); margin-inline: auto; padding: 36px 0 28px; display: flex; flex-direction: column; flex: 1; }
+.links-head { display: grid; gap: 14px; justify-items: center; text-align: center; padding-bottom: 8px; }
+.links-head .wordmark { align-items: center; }
+.links-head .wordmark img { height: 52px; }
+.links-head .wordmark-text { font-size: 2.6rem; }
 .links-head .wordmark-sub { font-size: 0.66rem; }
-.links-head h1 { font-family: var(--body); font-weight: 600; font-size: 1rem; letter-spacing: 0.02em; margin: 6px 0 0; text-transform: none; }
+.links-head h1 { font-family: var(--body); font-weight: 600; font-size: 1rem; letter-spacing: 0.02em; margin: 4px 0 0; text-transform: none; line-height: 1.35; }
 .links-head h1 span { opacity: 0.72; font-weight: 500; }
-.links-list { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 10px; }
-.link-row { display: grid; grid-template-columns: 28px 1fr 20px; gap: 14px; align-items: center; min-height: 64px; padding: 12px 16px; border: 2px solid var(--cream); color: var(--cream); text-decoration: none; font-weight: 700; font-size: 1.0625rem; }
-.link-row:hover { background: rgba(248, 240, 232, 0.1); }
-.link-row svg { width: 26px; height: 26px; stroke: currentColor; fill: none; stroke-width: 1.75; stroke-linecap: square; stroke-linejoin: miter; }
+.links-list { list-style: none; padding: 0; margin: 26px 0 0; display: grid; gap: 12px; }
+.link-row { display: grid; grid-template-columns: 44px 1fr 20px; gap: 14px; align-items: center; min-height: 68px; padding: 10px 20px 10px 12px; border: 1.5px solid rgba(248, 240, 232, 0.55); border-radius: 999px; color: var(--cream); text-decoration: none; font-weight: 700; font-size: 1.0625rem; transition: background 0.18s var(--ease), transform 0.18s var(--ease), color 0.18s; }
+.link-row:hover { background: rgba(248, 240, 232, 0.1); transform: translateY(-1px); }
+.link-row:active { transform: scale(0.99); }
+.link-row > svg:first-child { width: 44px; height: 44px; padding: 11px; border-radius: 50%; background: rgba(248, 240, 232, 0.12); stroke: currentColor; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
 .link-row .go { width: 18px; height: 18px; opacity: 0.7; }
 .link-row small { display: block; font-weight: 500; font-size: 0.8125rem; opacity: 0.78; margin-top: 2px; letter-spacing: 0.01em; }
-.link-row.primary { background: var(--cream); color: var(--black); min-height: 76px; font-size: 1.25rem; font-family: var(--display); font-stretch: 75%; text-transform: uppercase; letter-spacing: 0.01em; font-weight: 800; }
+.link-row.primary { background: var(--cream); color: var(--black); border-color: var(--cream); min-height: 84px; font-size: 1.3rem; font-family: var(--display); font-stretch: 75%; text-transform: uppercase; letter-spacing: 0.01em; font-weight: 800; box-shadow: 0 18px 34px -18px rgba(248, 240, 232, 0.5); }
+.link-row.primary > svg:first-child { width: 52px; height: 52px; padding: 13px; background: var(--black); color: var(--cream); }
 .link-row.primary:hover { background: var(--taupe); border-color: var(--taupe); }
-.link-row.primary svg { width: 30px; height: 30px; }
 .link-row.primary small { font-family: var(--body); font-stretch: 100%; text-transform: none; font-weight: 600; opacity: 0.8; letter-spacing: 0; font-size: 0.8125rem; }
 .link-row:focus-visible { outline: 3px solid var(--taupe); outline-offset: 3px; }
-.links-foot { margin-top: auto; padding-top: 28px; display: grid; gap: 14px; justify-items: start; }
-.links-foot .icon-link { width: 44px; height: 44px; }
+
+/* Jack on TikTok: a quiet card, clearly his own account, not a studio channel */
+.link-card { display: grid; grid-template-columns: auto 1fr 20px; gap: 14px; align-items: center; margin-top: 12px; padding: 12px 18px 12px 12px; border-radius: 28px; background: rgba(248, 240, 232, 0.07); border: 1px solid var(--line); color: var(--cream); text-decoration: none; transition: background 0.18s; }
+.link-card:hover { background: rgba(248, 240, 232, 0.12); }
+.link-card-covers { display: flex; }
+.link-card-covers img { width: 46px; height: 64px; object-fit: cover; border-radius: 12px; border: 2px solid var(--black); }
+.link-card-covers img + img { margin-left: -14px; }
+.link-card strong { display: block; font-size: 0.9375rem; }
+.link-card small { display: block; opacity: 0.75; font-size: 0.8125rem; margin-top: 2px; }
+.link-card .go { width: 18px; height: 18px; opacity: 0.7; }
+
+.links-foot { margin-top: auto; padding-top: 32px; display: grid; gap: 16px; justify-items: center; text-align: center; }
+.links-foot .social-icons { justify-content: center; }
+.links-foot .icon-link { width: 48px; height: 48px; }
 .links-note { font-size: 0.75rem; opacity: 0.7; margin: 0; }
 .links-note a { text-underline-offset: 3px; }

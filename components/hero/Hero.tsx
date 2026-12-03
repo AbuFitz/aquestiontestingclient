@@ -7,13 +7,11 @@ import './hero.css';
 
 export type HeroSlide = {
   key: string;
-  tone: 'dark' | 'taupe' | 'cream';
   thumb: { label: string; sub: string };
   caption: { title: string; meta: string };
   action: { label: string; href: string };
-  plate:
-    | { kind: 'route'; heading: string; steps: string[]; place: string }
-    | { kind: 'service'; price: string; minutes: string; service: string; barber: string; next: string | null };
+  image: { src: string; alt: string; position: string };
+  chip?: string;
   announce: string;
 };
 
@@ -98,16 +96,19 @@ export function Hero({ slides }: { slides: HeroSlide[] }) {
           <div className="embla__container">
             {slides.map((s, i) => (
               <div
-                key={s.key} className={`slide tone-${s.tone}`} role="group" aria-roledescription="slide"
+                key={s.key} className="slide" role="group" aria-roledescription="slide"
                 aria-label={`${i + 1} of ${slides.length}`} inert={i !== index} aria-hidden={i !== index}
               >
-                <Plate slide={s} />
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img className="slide-img" src={s.image.src} alt={s.image.alt} width={1080} height={1549} style={{ objectPosition: s.image.position }}
+                  loading="eager" fetchPriority={i === 0 ? 'high' : 'auto'} decoding="async" draggable={false} />
+                {s.chip && <p className="slide-chip">{s.chip}</p>}
               </div>
             ))}
           </div>
         </div>
 
-        <div className={`caption tone-${active.tone}`}>
+        <div className="caption">
           <div>
             <p className="caption-title">{active.caption.title}</p>
             <p className="caption-meta">{active.caption.meta}</p>
@@ -120,43 +121,21 @@ export function Hero({ slides }: { slides: HeroSlide[] }) {
         {slides.map((s, i) => (
           <li key={s.key}>
             <button
-              type="button" className={`thumb tone-${s.tone}`} aria-current={i === index ? 'true' : undefined}
+              type="button" className="thumb" aria-current={i === index ? 'true' : undefined}
               aria-label={`Show slide ${i + 1} of ${slides.length}: ${s.thumb.label}`} onClick={() => go(i)}
             >
-              <span className="thumb-n" aria-hidden="true">0{i + 1}</span>
-              <span className="thumb-label">{s.thumb.label}</span>
-              <span className="thumb-sub">{s.thumb.sub}</span>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img className="thumb-img" src={s.image.src} alt="" width={96} height={96} loading="eager" decoding="async" style={{ objectPosition: s.image.position }} />
+              <span className="thumb-text">
+                <span className="thumb-label">{s.thumb.label}</span>
+                <span className="thumb-sub">{s.thumb.sub}</span>
+              </span>
               <span className="thumb-bar" aria-hidden="true" />
             </button>
           </li>
         ))}
       </ol>
       <p className="sr-only" aria-live="polite" aria-atomic="true">{live}</p>
-    </div>
-  );
-}
-
-function Plate({ slide }: { slide: HeroSlide }) {
-  const p = slide.plate;
-  if (p.kind === 'route') {
-    return (
-      <div className="plate plate-route">
-        <div className="route-body">
-          <p className="plate-kicker">{p.place}</p>
-          <h2 className="display plate-big">{p.heading}</h2>
-          <ol className="route-steps">
-            {p.steps.map((t, i) => (<li key={t}><span className="route-n">{i + 1}</span>{t}</li>))}
-          </ol>
-        </div>
-      </div>
-    );
-  }
-  return (
-    <div className="plate plate-service">
-      <p className="plate-kicker">{p.service}</p>
-      <p className="display plate-price">{p.price}</p>
-      <p className="display plate-with">{p.minutes} <span aria-hidden="true">·</span> with {p.barber}</p>
-      {p.next && <p className="plate-next">Next free time: <strong>{p.next}</strong></p>}
     </div>
   );
 }
