@@ -1,0 +1,557 @@
+{
+  "generatedFor": "seeded database, demo clock Thu 3 Dec 2026 09:30 (Europe/London)",
+  "shots": [
+    {
+      "route": "/",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/home-390-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/home-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/about",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/about-390-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/about",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/about-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/services",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/services-390-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/services",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/services-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/team/jack",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/team-jack-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/work",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/work-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/visit",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/visit-390-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/visit",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/visit-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/contact",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/contact-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/faq",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/faq-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/book",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/book-390-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/book",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/book-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/sign-in",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/sign-in-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/links",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/links-390-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/links",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/links-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/terms",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/terms-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/booking-policy",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/booking-policy-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/privacy",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/privacy-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/cookies",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/cookies-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/accessibility",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/accessibility-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/ (menu open)",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/navigation-open-390.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/home-1440-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "full page",
+      "file": "docs/showcase/pages/home-1440-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/about",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/about-1440-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/about",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "full page",
+      "file": "docs/showcase/pages/about-1440-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/services",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/services-1440-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/services",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "full page",
+      "file": "docs/showcase/pages/services-1440-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/team/jack",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "full page",
+      "file": "docs/showcase/pages/team-jack-1440-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/work",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "full page",
+      "file": "docs/showcase/pages/work-1440-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/visit",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/visit-1440-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/visit",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "full page",
+      "file": "docs/showcase/pages/visit-1440-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/contact",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "full page",
+      "file": "docs/showcase/pages/contact-1440-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/faq",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "full page",
+      "file": "docs/showcase/pages/faq-1440-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/book",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/book-1440-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/book",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "full page",
+      "file": "docs/showcase/pages/book-1440-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/sign-in",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "full page",
+      "file": "docs/showcase/pages/sign-in-1440-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/links",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/links-1440-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/links",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "full page",
+      "file": "docs/showcase/pages/links-1440-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/terms",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "full page",
+      "file": "docs/showcase/pages/terms-1440-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/booking-policy",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "full page",
+      "file": "docs/showcase/pages/booking-policy-1440-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/privacy",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "full page",
+      "file": "docs/showcase/pages/privacy-1440-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/cookies",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "full page",
+      "file": "docs/showcase/pages/cookies-1440-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/accessibility",
+      "role": "visitor",
+      "viewport": "1440x900",
+      "kind": "full page",
+      "file": "docs/showcase/pages/accessibility-1440-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/",
+      "role": "visitor",
+      "viewport": "768x1024",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/home-768-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/about",
+      "role": "visitor",
+      "viewport": "768x1024",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/about-768-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/services",
+      "role": "visitor",
+      "viewport": "768x1024",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/services-768-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/visit",
+      "role": "visitor",
+      "viewport": "768x1024",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/visit-768-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/book",
+      "role": "visitor",
+      "viewport": "768x1024",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/book-768-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/links",
+      "role": "visitor",
+      "viewport": "768x1024",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/links-768-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/ (menu open)",
+      "role": "visitor",
+      "viewport": "768x1024",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/navigation-open-768.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/",
+      "role": "visitor",
+      "viewport": "320x640",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/home-320-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/about",
+      "role": "visitor",
+      "viewport": "320x640",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/about-320-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/services",
+      "role": "visitor",
+      "viewport": "320x640",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/services-320-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/team/jack",
+      "role": "visitor",
+      "viewport": "320x640",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/team-jack-320-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/work",
+      "role": "visitor",
+      "viewport": "320x640",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/work-320-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/visit",
+      "role": "visitor",
+      "viewport": "320x640",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/visit-320-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/contact",
+      "role": "visitor",
+      "viewport": "320x640",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/contact-320-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/faq",
+      "role": "visitor",
+      "viewport": "320x640",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/faq-320-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/book",
+      "role": "visitor",
+      "viewport": "320x640",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/book-320-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/sign-in",
+      "role": "visitor",
+      "viewport": "320x640",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/sign-in-320-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/links",
+      "role": "visitor",
+      "viewport": "320x640",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/links-320-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/terms",
+      "role": "visitor",
+      "viewport": "320x640",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/terms-320-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/booking-policy",
+      "role": "visitor",
+      "viewport": "320x640",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/booking-policy-320-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/privacy",
+      "role": "visitor",
+      "viewport": "320x640",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/privacy-320-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/cookies",
+      "role": "visitor",
+      "viewport": "320x640",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/cookies-320-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/accessibility",
+      "role": "visitor",
+      "viewport": "320x640",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/accessibility-320-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/ (menu open)",
+      "role": "visitor",
+      "viewport": "320x640",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/navigation-open-320.png",
+      "overflowPx": 0
+    }
+  ]
+}

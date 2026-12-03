@@ -1,0 +1,143 @@
+{
+  "_note": "Provenance for third-party and REPHAIR-origin assets the demo may display. Binaries are NOT committed (public/assets is git-ignored). No unrelated or generic barbershop photography is used anywhere: only REPHAIR-origin material with a traceable source and cleared permission may be rendered.",
+  "snapshot": "2026-12-03",
+  "brand": [
+    {
+      "id": "wordmark",
+      "what": "REPHAIR Barber Studio wordmark: cream lowercase 'rephair' (the p's bowl flows into the h stem) with tracked light caps 'BARBER STUDIO'. 1734x867 transparent PNG, text baked into the image.",
+      "originalUrl": "https://static.wixstatic.com/media/72449b_569ac4ccefa646499ade69a3c18c737a~mv2.png",
+      "foundOn": [
+        "https://www.rephair.co/ (header, 372x125 CSS px)",
+        "Booksy listing (as listing photo and logo, black on white)"
+      ],
+      "owner": "REPHAIR",
+      "permission": "Official site asset. Owner approval for use in this concept demo: NOT YET RECORDED.",
+      "treatment": "Never redrawn. Rendered only when WORDMARK_APPROVED=1 and the file has been fetched locally (git-ignored). Otherwise a text fallback is shown.",
+      "placement": "header, footer, /links header, email header (preview only)",
+      "crop": "none; natural proportions (trimmed transparent padding, 1018x294)",
+      "committedToRepo": false,
+      "download": "https://static.wixstatic.com/media/72449b_569ac4ccefa646499ade69a3c18c737a~mv2.png",
+      "file": "public/assets/brand/wordmark-original.png"
+    }
+  ],
+  "photos": [],
+  "notAvailable": [
+    "REPHAIR interior and rear-entrance photographs (Instagram and Facebook were login-walled during research on 2026-12-03)",
+    "Barber portraits (Booksy shows one headshot of Jack Gunner; Booksy headshots are not used)",
+    "Studio-approved haircut and beard work photography"
+  ],
+  "removed": [
+    {
+      "what": "Unrelated Wikimedia Commons photographs (numbered 'Barbershop Ritual 01-12' series by Alvinategyeka, plus a chair interior and vintage clippers)",
+      "reason": "No connection to REPHAIR; rejected under the Mandatory imagery correction in docs/REPHAIR-EXPERIENCE.md",
+      "date": "2026-12-03",
+      "detail": "see docs/research/imagery-trace.md"
+    }
+  ],
+  "audit": {
+    "date": "2026-12-03",
+    "method": "Playwright/Chromium, iPhone 13 and 1440px desktop; own screenshots in docs/research/captures (git-ignored)",
+    "sources": [
+      {
+        "source": "https://www.rephair.co/",
+        "result": "Loads. One page, no photography. Only images: the wordmark (header) and the social-preview image (the wordmark on black, 640x640).",
+        "usable": "wordmark only"
+      },
+      {
+        "source": "https://share.google/PGpiaZRkEBeaWoZkW",
+        "result": "Redirects to a Google bot check (/sorry). The redirect URL carries kgmid=/g/11jgd4mn77 and q=REPHAIR BARBER STUDIO: a Knowledge Graph entity exists but the profile could not be viewed.",
+        "usable": "nothing; Maps shortcut to a Google profile stays off"
+      },
+      {
+        "source": "https://www.instagram.com/rephair_/",
+        "result": "Login wall; no posts visible.",
+        "usable": "nothing viewable. Handle corroborated by Jack Gunner's TikTok bio ('Co-Founder @rephair_')."
+      },
+      {
+        "source": "https://www.facebook.com/RephairHemel/",
+        "result": "Login wall. Page identity text visible: 'Rephair | Hemel Hempstead', 195 followers; posts/photos did not load.",
+        "usable": "nothing viewable; page name corroborates identity"
+      },
+      {
+        "source": "https://booksy.com/en-gb/179607_rephair_barber_217872_hemel-hempstead#ba_s=sr_1",
+        "result": "Loads. Roster Sean Thomas, Craig Lowe, Jack Gunner; 5.0 from 230 reviews; hours Mon-Tue 10-19, Wed-Fri 10-20, Sat 10-17. No studio, haircut or entrance photographs: the listing photo and logo are the wordmark. One staff headshot (Jack Gunner); Sean and Craig are placeholders. Reviewer avatars appear in the review list.",
+        "usable": "service facts only"
+      },
+      {
+        "source": "https://www.linkedin.com/posts/jack-gunner-6146852a3_its-been-a-while-since-ive-posted-on-here-activity-7525845391167275008-T21o",
+        "result": "Public text readable. Posted about 3 weeks before 2026-12-03 by Jack Gunner: he has opened Rephair Barber Studio 'alongside two good friends and fellow barbers', 'an independent barbershop in the centre of Hemel Hempstead'. No photos.",
+        "usable": "verifies Jack as co-founder and recent opening; the other two are not named in the post"
+      },
+      {
+        "source": "https://www.tiktok.com/@jackgunn3r",
+        "result": "Profile loads: 'Barber | Co-Founder @rephair_ | Hemel Hempstead', 3,550 followers. Video grid failed to load ('Something went wrong'). Personal account: research only.",
+        "usable": "bio text only"
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "id": "booksy-jack-headshot",
+      "url": "https://d375139ucebi94.cloudfront.net/region2/gb/179607/resource_photos/84e1da8489664d59b0ae86d2840038e0.jpeg",
+      "owner": "Jack Gunner / REPHAIR via Booksy",
+      "depicts": "Headshot of Jack Gunner (572x572)",
+      "matches": "Named staffer on the REPHAIR Booksy listing",
+      "permission": "not cleared",
+      "placement": "none: team entries stay text-led",
+      "crop": "n/a"
+    },
+    {
+      "id": "booksy-reviewer-avatars",
+      "url": "Booksy review list (users/\u2026jpeg)",
+      "owner": "customers",
+      "depicts": "Reviewer avatars",
+      "matches": "n/a",
+      "permission": "never usable",
+      "placement": "none",
+      "crop": "n/a"
+    },
+    {
+      "id": "favicon-r",
+      "url": "https://static.wixstatic.com/media/72449b_8444a07e5cad4975a12c1b682fbd6211~mv2.jpg",
+      "owner": "REPHAIR (site favicon)",
+      "depicts": "White serif R on #B9B19E, does not match the wordmark",
+      "matches": "unclear",
+      "permission": "not cleared",
+      "placement": "none (colour #B9B19E sampled only)",
+      "crop": "n/a"
+    },
+    {
+      "id": "tiktok-and-linkedin-avatars",
+      "url": "personal profiles",
+      "owner": "Jack Gunner (personal)",
+      "depicts": "Profile pictures",
+      "matches": "personal",
+      "permission": "not cleared; research only",
+      "placement": "none",
+      "crop": "n/a"
+    }
+  ],
+  "needed": [
+    {
+      "shot": "One studio interior photograph (landscape, chairs/mirrors, no customers' faces)",
+      "use": "hero slide 1, /about, /visit",
+      "crop": "desktop 4:5 stage and mobile 4:3, focal point to set per slide"
+    },
+    {
+      "shot": "Rear entrance: driveway, stairs, door (two frames)",
+      "use": "/visit#rear-entrance, /links, confirmation email",
+      "crop": "3:2 and 4:5"
+    },
+    {
+      "shot": "Two haircut details from REPHAIR clients with consent (fade/taper, scissor length)",
+      "use": "hero slides 2-3, /work",
+      "crop": "4:5 with consistent head-free crop"
+    },
+    {
+      "shot": "Barber portraits, one each, same background",
+      "use": "/team/*, /about",
+      "crop": "4:5 and 1:1"
+    }
+  ],
+  "rendered": "Nothing from 'candidates' is rendered. The demo uses typography, the wordmark (when approved and present) and real service information only."
+}

@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.local/
+.env
+.env.local
+public/assets/photos/
+public/assets/brand/
+test-results/
+*.tsbuildinfo
+next-env.d.ts
+# generated verification scratch; curated outputs live in docs/showcase
+docs/showcase/_scratch/
+docs/research/captures/
+AGENTS.md

@@ -1,0 +1,40 @@
+    # Subtest: the diary exclusion constraint is the last line of defence even for direct SQL
+    ok 6 - the diary exclusion constraint is the last line of defence even for direct SQL
+      ---
+      duration_ms: 7.348633
+      type: 'test'
+      ...
+    1..6
+ok 8 - row-level security
+  ---
+  duration_ms: 523.328584
+  type: 'suite'
+  ...
+# Subtest: concurrency
+    # Subtest: two customers racing for one slot: exactly one wins, the other gets slot_taken
+    ok 1 - two customers racing for one slot: exactly one wins, the other gets slot_taken
+      ---
+      duration_ms: 363.420921
+      type: 'test'
+      ...
+    # Subtest: five parallel attempts on one slot create exactly one booking
+    ok 2 - five parallel attempts on one slot create exactly one booking
+      ---
+      duration_ms: 77.029439
+      type: 'test'
+      ...
+    1..2
+ok 9 - concurrency
+  ---
+  duration_ms: 440.756554
+  type: 'suite'
+  ...
+1..9
+# tests 27
+# suites 9
+# pass 27
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1600.226681

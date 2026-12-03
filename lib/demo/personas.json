@@ -1,0 +1,12 @@
+{
+  "domain": "rephair-demo.test",
+  "note": "Synthetic demo identities on a reserved .test domain. No real person or Booksy customer is represented.",
+  "personas": [
+    { "key": "owner",  "role": "owner",    "email": "owner@rephair-demo.test",  "name": "Demo Owner",   "label": "Studio owner",    "lands": "/studio" },
+    { "key": "sean",   "role": "barber",   "email": "sean@rephair-demo.test",   "name": "Sean Thomas",  "label": "Barber: Sean",    "lands": "/studio", "barber": "sean" },
+    { "key": "craig",  "role": "barber",   "email": "craig@rephair-demo.test",  "name": "Craig Lowe",   "label": "Barber: Craig",   "lands": "/studio", "barber": "craig" },
+    { "key": "jack",   "role": "barber",   "email": "jack@rephair-demo.test",   "name": "Jack Gunner",  "label": "Barber: Jack",    "lands": "/studio", "barber": "jack" },
+    { "key": "casey",  "role": "customer", "email": "casey@customers.rephair-demo.test", "name": "Casey Porter", "label": "Customer: Casey", "lands": "/account" },
+    { "key": "riley",  "role": "customer", "email": "riley@customers.rephair-demo.test", "name": "Riley Chen",   "label": "Customer: Riley", "lands": "/account" }
+  ]
+}

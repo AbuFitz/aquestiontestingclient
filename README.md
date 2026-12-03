@@ -97,3 +97,20 @@ Use Next.js, TypeScript and Supabase Auth + Postgres. Provide versioned migratio
 Show the direct booking experience first, then the operational controls. Use the published [Booksy UK rate card](https://biz.booksy.com/en-gb/pricing) as the comparison baseline. A base account plus two additional user seats would be £50/month before VAT on that rate card. Their actual bill, seat count, Boost use and dependence on marketplace referrals are unknown. Compare like-for-like ongoing hosting, email/support and payment costs before quoting savings. Productise a fixed-scope package for website, three barbers, direct booking and email, with optional migration and payments priced separately after discovery. Keep the draft price out of portfolio/demo screens.
 
 If the studio wants to pilot, confirm who controls the domain and Google listing, current pricing/hours, photo permissions, calendar and data export options, card/deposit rules, staff access and Booksy marketplace value. Agree one system of record per barber or an explicit stock-of-slots split during transition so both diaries cannot sell the same time. Reconcile already-booked appointments and show the owner a cutover and rollback walkthrough before changing links. Keep the outreach draft and any live change subject to the user's separate go-ahead.
+
+## Acceptance checks (build of 2026-12-03)
+
+Evidence lives in `docs/showcase/`. Run against the production build with the local Supabase stack and fixed demo clock.
+
+| Check | Result | Evidence |
+| --- | --- | --- |
+| Database rules (slot predicate, exclusion constraint, fees, RLS, audit, idempotency, DST on 28 Mar and 31 Oct 2027) | 27 of 27 pass | `docs/showcase/test-results-db.txt` |
+| Browser flows (33 tests: /links, book, email, My bookings, diary, block break, double-booking, permissions, failure states, hero behaviour, every route at 320/390/768/1440, axe, gate) | 33 of 33 pass | `docs/showcase/e2e-results.json` |
+| Production build, typecheck | pass | `npm run build`, `npm run typecheck` |
+| Screenshots: flow shots and per-route first-fold and full-page at 390 and 1440, 768 tablet, 320 overflow (0 px overflow across all 69) | done | `docs/showcase/screenshots/`, `docs/showcase/pages/`, `manifest.json` |
+| Prospect walkthrough | written | `docs/showcase/WALKTHROUGH.md` |
+| Asset and source audit; no photography | done | `docs/showcase/ASSET-SOURCES.md`, `docs/research/imagery-trace.md`, `assets/inventory.json` |
+| Browser storage and third-party requests | measured | `docs/showcase/storage-inventory.md` |
+| Launch checklist | open items listed | `docs/showcase/LAUNCH-CHECKLIST.md` |
+
+**Not verified or not done:** no hosted preview URL (nothing deployed; the hosted Supabase projects were not touched); wordmark owner approval; Google pin, Instagram and Facebook not viewable (login/bot walls); exact address line, parking, cut-off wording and Sean's V.I.P duration need the owner; the signed-in auth cookie name was not re-measured; the studio week view is a stacked list, not a time grid; DST is proven in database tests, not through the UI; ESLint reports a few `set-state-in-effect` warnings (no errors). Email is sandbox-only and fees are simulated.
