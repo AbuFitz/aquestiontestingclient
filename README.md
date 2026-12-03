@@ -2,7 +2,9 @@
 
 ## Paste into Claude Code
 
-> Use $onesimplesite-web-designer. Build the REPHAIR acquisition demo in AbuFitz/aquestiontestingclient from this README. First read the repository instructions and load the canonical OneSimpleSite skill from https://github.com/AbuFitz/onesimplesite-web-designer if available. Inspect the latest REPHAIR public website and Booksy listing, record source conflicts, and inspect the actual brand assets before choosing type or colour. Use the build order and acceptance checks below. Build the public site, a working Supabase booking flow, the customer account and the studio CRM as one product. Deliver a gated preview if preview infrastructure is available, a reproducible local setup, desktop/mobile screenshots and test results. Keep production systems disconnected. Commit the build on a feature branch and report the preview URL, commit, how to enter each demo role and any verification gaps.
+> Use $onesimplesite-web-designer. Build REPHAIR in AbuFitz/aquestiontestingclient. Read README.md and docs/REPHAIR-EXPERIENCE.md in full. Inspect the Graceful Divine Melts V3 hero source and preview harness for the slideshow functionality. Research the real REPHAIR identity and capture references. Render three distinct hero directions on phone and desktop with REPHAIR copy and credible imagery, select one with evidence, then implement and verify the entire experience. Build the interactive hero, every public page, the Supabase booking flow, customer accounts, staff and owner diary, and branded email previews. Carry one appointment across booking, account, email and CRM in your walkthrough. Deliver a gated preview if available, responsive screenshots, test results and a feature-branch commit. Use synthetic demo data and sandbox notifications. Follow the acceptance checks in both files.
+
+The [experience and content pack](docs/REPHAIR-EXPERIENCE.md) is required reading. It extends this brief with the slideshow, full route map, page and email copy, preview policies and screenshot checklist.
 
 ## The opportunity
 
