@@ -71,3 +71,20 @@ Interface messages: “That time has just been taken. Pick another time below.�
 Use Playwright and a deterministic seeded database and clock. Capture clean full-page and first-fold views at 390 × 844 and 1440 × 900, with tablet checks at 768 and an overflow pass at 320. Include all three hero slides, navigation open, dedicated About, pricing menu, gallery, rear entrance, booking selection and confirmation, customer account, CRM desktop week, CRM mobile agenda, booking details, availability exception, policy settings and notification preview. Include reduced motion, no availability and slot conflict proof. Store outputs and a manifest of routes, roles and viewport sizes under docs/showcase, or link approved preview screenshots when imagery rights preclude public commits. Do not use design mockups as evidence of working screens.
 
 Create a concise walkthrough with chapters for storefront, booking, My bookings and studio diary. Capture the same appointment appearing across all three views. Show a barber blocking time and the slot disappearing. The outward-facing showcase should focus on actual working screens and published REPHAIR facts. Repo research files can mention reference designs. Prospect-facing pages should read as a cohesive REPHAIR experience.
+
+
+## First-party social landing page and local discovery
+
+Build **/links** as a standalone phone-first page in the same app. Proposed live bio URL: **https://www.rephair.co/links**, after approval and deployment on their domain. Use the preview host for the demo. Think of MyTaplo's one-screen clarity, art-directed for REPHAIR. Use their wordmark at natural proportions, a tight photo crop or brand-colour header, paired line icons and crisp spacing. Keep the page compact, with no slideshow, full site navigation, generic gradient or platform branding.
+
+| Order | Label | Destination |
+| --- | --- | --- |
+| 1 | Book a cut | /book in the demo. Read the approved booking destination from shared configuration for live use. |
+| 2 | Prices & barbers | /services |
+| 3 | Get directions | /visit#rear-entrance, with the verified map link and entrance details there |
+| 4 | My bookings | /account |
+| 5 | View full website | / |
+
+Header copy: **REPHAIR Barber Studio** · **Hemel Hempstead**. Under the directions row show **Marlowes 77 · Rear entrance · HP1 1LF**. Provide small social icons for verified studio-owned profiles only, with accessible names. Keep Jack's personal accounts out of the default studio icon row. Include share metadata and a branded preview image. Verify 320–430 px layouts, touch targets and keyboard focus. Capture the bio screen at 390 px and test the full Instagram-style entry → booking, directions and full-site paths. Keep the public demo behind its preview gate.
+
+Use one shared business/contact record for home, /visit, /links, booking emails and live metadata. The official website and Booksy independently match the Hemel Hempstead REPHAIR at Marlowes 77, HP1 1LF. The old Anytime Fitness result is still discoverable under the same official hostname. Record that mismatch in the launch checklist. Verify the Google pin and the supplied studio Instagram and Facebook accounts before enabling those links, and confirm the exact address line with the studio. Use the main site and visit page as search entry points, with unique titles, visible directions, canonical URLs and verified local business metadata after launch approval. With the owner's approval, align Google Business Profile, social bios and booking listings around the confirmed site, location and booking destinations. Establish a baseline by recording branded and unbranded Hemel searches with date and location before making any ranking claims.
