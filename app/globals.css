@@ -4,7 +4,7 @@
    (wordmark) and the single accent taupe #B9B19E.
    Portal (booking, My bookings, sign-in, studio): `.theme-paper` re-skins the same components to white with black
    highlights only, in the OneSimpleSite / OSS Commerce manner: white cards, hairlines, pill controls, black selected states.
-   Type: Archivo (width ~75%, weight 800, caps) for display; Instrument Sans for interface and body. Both OFL, self-hosted. */
+   Type: Outfit (display, weight 600, sentence case, matches the geometric wordmark) + Figtree (interface and body). Both OFL, self-hosted. */
 :root {
   --black: #0a0a0a;
   --ink: #161615;
@@ -20,8 +20,8 @@
   --warn: #e3b25c;
   --bad: #ef8f7a;
   --bad-dark: #9b2f1d;
-  --display: 'Archivo Variable', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif;
-  --body: 'Instrument Sans Variable', 'Helvetica Neue', Arial, sans-serif;
+  --display: 'Outfit Variable', 'Helvetica Neue', Arial, sans-serif;
+  --body: 'Figtree Variable', 'Helvetica Neue', Arial, sans-serif;
   --max: 1240px;
   --gutter: clamp(18px, 4vw, 48px);
   --header-h: 64px;
@@ -68,7 +68,7 @@ ul, ol { padding: 0; list-style: none; }
 .nowrap { white-space: nowrap; }
 
 /* ------------------------------------------------------------ type */
-.display { font-family: var(--display); font-stretch: 75%; font-weight: 800; text-transform: uppercase; line-height: 0.92; letter-spacing: -0.012em; }
+.display { font-family: var(--display); font-weight: 600; line-height: 1.02; letter-spacing: -0.03em; }
 .h-hero { font-size: clamp(3.1rem, 8.6vw, 7.4rem); }
 .h-xl { font-size: clamp(2.4rem, 5.6vw, 4.6rem); }
 .h-lg { font-size: clamp(1.9rem, 3.6vw, 2.9rem); }
@@ -76,7 +76,7 @@ ul, ol { padding: 0; list-style: none; }
 .lede { font-size: clamp(1.15rem, 1.7vw, 1.4rem); line-height: 1.42; max-width: 36ch; }
 .prose { max-width: 62ch; }
 .prose p + p, .prose p + h2, .prose ul + p, .prose p + ul { margin-top: 1em; }
-.prose h2 { font-family: var(--display); font-stretch: 75%; font-weight: 800; text-transform: uppercase; font-size: 1.5rem; margin-top: 2.2em; line-height: 1; }
+.prose h2 { font-family: var(--display); font-weight: 600; font-size: 1.5rem; margin-top: 2.2em; line-height: 1; }
 .prose ul { list-style: disc; padding-left: 1.2em; }
 .eyebrow { font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; opacity: 0.8; font-weight: 700; }
 
@@ -149,7 +149,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline: non
 }
 .wordmark { display: inline-flex; flex-direction: column; text-decoration: none; line-height: 1; }
 .wordmark img { height: 34px; width: auto; }
-.wordmark-text { font-family: var(--display); font-stretch: 75%; font-weight: 800; font-size: 1.7rem; letter-spacing: 0.02em; text-transform: uppercase; }
+.wordmark-text { font-family: var(--display); font-weight: 600; font-size: 1.7rem; letter-spacing: -0.03em; }
 .wordmark-sub { font-size: 0.56rem; letter-spacing: 0.34em; text-transform: uppercase; font-weight: 600; margin-top: 3px; opacity: 0.85; }
 .nav { display: flex; align-items: center; gap: clamp(6px, 1.2vw, 14px); }
 .nav a:not(.btn) { text-decoration: none; font-weight: 600; font-size: 0.9375rem; padding: 10px 16px; border-radius: 999px; min-height: 44px; display: inline-flex; align-items: center; transition: background 0.15s; }
@@ -162,7 +162,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline: non
 .menu-sheet-inner { display: flex; flex-direction: column; height: 100%; padding: 18px var(--gutter) 28px; }
 .menu-sheet-top { display: flex; justify-content: space-between; align-items: center; height: 44px; }
 .menu-links { display: grid; margin-top: 28px; gap: 8px; }
-.menu-links a { text-decoration: none; font-family: var(--display); font-stretch: 75%; font-weight: 800; text-transform: uppercase; font-size: 2.4rem; line-height: 1.05; padding: 14px 22px; border-radius: 22px; background: rgba(248, 240, 232, 0.07); }
+.menu-links a { text-decoration: none; font-family: var(--display); font-weight: 600; font-size: 2.4rem; line-height: 1.05; padding: 14px 22px; border-radius: 22px; background: rgba(248, 240, 232, 0.07); }
 .menu-sheet .btn { margin-top: auto; width: 100%; }
 @media (max-width: 860px) {
   .nav { display: none; }
@@ -192,7 +192,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline: non
 .faq { display: grid; gap: 10px; }
 .faq details { border: 1px solid var(--line); border-radius: 22px; background: rgba(248, 240, 232, 0.05); transition: background 0.2s; }
 .faq details[open] { background: rgba(248, 240, 232, 0.1); }
-.faq summary { cursor: pointer; list-style: none; padding: 20px 24px; font-family: var(--display); font-stretch: 75%; font-weight: 800; text-transform: uppercase; font-size: clamp(1.15rem, 2.2vw, 1.5rem); display: flex; justify-content: space-between; gap: 16px; align-items: center; }
+.faq summary { cursor: pointer; list-style: none; padding: 20px 24px; font-family: var(--display); font-weight: 600; font-size: clamp(1.15rem, 2.2vw, 1.5rem); display: flex; justify-content: space-between; gap: 16px; align-items: center; }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after { content: '+'; display: grid; place-items: center; width: 36px; height: 36px; flex: none; border-radius: 50%; background: var(--cream); color: var(--black); font-size: 1.4rem; line-height: 1; }
 .faq details[open] summary::after { content: '–'; }

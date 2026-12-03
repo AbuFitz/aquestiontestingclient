@@ -4,6 +4,7 @@ import { Hero, type HeroSlide } from '@/components/hero/Hero';
 import { MenuBoard } from '@/components/MenuBoard';
 import { TeamRows } from '@/components/TeamRows';
 import { Directions } from '@/components/Directions';
+import { ChairsBoard } from '@/components/ChairsBoard';
 import { Faq } from '@/components/Faq';
 import { addressFull, business } from '@/lib/business';
 import { getMenu, nextFreeByBarber, bookHref } from '@/lib/menu';
@@ -67,6 +68,7 @@ export default async function Home() {
               <Link href="/book" className="btn btn-primary">Book a cut</Link>
               <Link href="/services" className="btn btn-ghost">Prices &amp; barbers</Link>
             </div>
+            <ChairsBoard menu={menu} next={next} now={now} />
             <ul className="hero-proof" aria-label="At a glance">
               <li>{business.reputation.rating.toFixed(1)} · {business.reputation.reviews} reviews on Booksy</li>
               <li>Walk-ins welcome, appointments advised</li>

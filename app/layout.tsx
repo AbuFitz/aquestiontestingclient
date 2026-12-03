@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from 'next';
-import '@fontsource-variable/archivo/wdth.css';
-import '@fontsource-variable/instrument-sans/index.css';
+import '@fontsource-variable/outfit/index.css';
+import '@fontsource-variable/figtree/index.css';
 import './globals.css';
 import { business } from '@/lib/business';
 import { env } from '@/lib/env';

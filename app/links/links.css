@@ -15,10 +15,10 @@
 .link-row > svg:first-child { width: 44px; height: 44px; padding: 11px; border-radius: 50%; background: rgba(248, 240, 232, 0.12); stroke: currentColor; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
 .link-row .go { width: 18px; height: 18px; opacity: 0.7; }
 .link-row small { display: block; font-weight: 500; font-size: 0.8125rem; opacity: 0.78; margin-top: 2px; letter-spacing: 0.01em; }
-.link-row.primary { background: var(--cream); color: var(--black); border-color: var(--cream); min-height: 84px; font-size: 1.3rem; font-family: var(--display); font-stretch: 75%; text-transform: uppercase; letter-spacing: 0.01em; font-weight: 800; box-shadow: 0 18px 34px -18px rgba(248, 240, 232, 0.5); }
+.link-row.primary { background: var(--cream); color: var(--black); border-color: var(--cream); min-height: 84px; font-size: 1.3rem; font-family: var(--display); letter-spacing: -0.03em; font-weight: 600; box-shadow: 0 18px 34px -18px rgba(248, 240, 232, 0.5); }
 .link-row.primary > svg:first-child { width: 52px; height: 52px; padding: 13px; background: var(--black); color: var(--cream); }
 .link-row.primary:hover { background: var(--taupe); border-color: var(--taupe); }
-.link-row.primary small { font-family: var(--body); font-stretch: 100%; text-transform: none; font-weight: 600; opacity: 0.8; letter-spacing: 0; font-size: 0.8125rem; }
+.link-row.primary small { font-family: var(--body); text-transform: none; font-weight: 600; opacity: 0.8; letter-spacing: 0; font-size: 0.8125rem; }
 .link-row:focus-visible { outline: 3px solid var(--taupe); outline-offset: 3px; }
 
 /* Jack on TikTok: a quiet card, clearly his own account, not a studio channel */
