@@ -2,6 +2,12 @@
 
 Use with the root README. This pack supplies the route copy, design research assignment, slideshow parity contract and screenshot checklist.
 
+## Mandatory imagery correction
+
+This section overrides earlier allowances for illustrative photography. Remove the numbered haircut sequence (01_Arrival through 12_Proud_Result, including spelling and extension variants) from every rendered REPHAIR surface. Search code, imports, CSS, CMS/seed data, social metadata and showcase captures. The contact sheet does not establish any connection to REPHAIR. Do not substitute another generic barbershop shoot.
+
+Use REPHAIR-origin material with a traceable source and permission for the intended use. Start at the official site and confirm the matching Marlowes 77 Booksy listing. Check the studio's verified social accounts for candidates. Record each candidate's URL, owner, what it depicts, location where relevant and approval status. Public visibility alone is insufficient. Until cleared, build hero, slides and bio page with REPHAIR typography and service information. Use confirmed wordmark assets only where approved, with a text fallback. Keep team entries text-led and omit photo slides/gallery entries that lack cleared imagery. Do not represent generated people, cuts or rooms as real. Prioritise one verified studio photo, two verified cut details and an entrance photo over a large gallery. Inspect each implemented crop on phone and desktop, and regenerate showcase screenshots if they contain rejected imagery.
+
 ## Research before design
 
 | Reference | Inspect in the rendered site or repo | Apply to REPHAIR |
