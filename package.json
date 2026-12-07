@@ -28,8 +28,6 @@
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.120.0",
     "date-fns": "^4.4.0",
-    "embla-carousel-fade": "^8.6.0",
-    "embla-carousel-react": "^8.6.0",
     "ics": "^3.12.1",
     "jose": "^6.2.19",
     "lucide-react": "^1.87.0",

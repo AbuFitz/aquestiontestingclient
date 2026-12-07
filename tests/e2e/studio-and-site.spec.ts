@@ -11,92 +11,35 @@ const alert = (p: Page) => p.locator('[role=alert]:not(#__next-route-announcer__
 test.beforeAll(() => { fs.mkdirSync(SHOTS, { recursive: true }); });
 
 // ---------------------------------------------------------------- hero
-test.describe('hero slideshow', () => {
-  test('three coordinated slides, working actions, controls, keyboard, pause and manual hold', async ({ browser }) => {
+test.describe('hero mosaic', () => {
+  test('static photo mosaic: no slideshow controls, working links, desktop', async ({ browser }) => {
     const { ctx, page: p } = await newVisitor(browser, DESKTOP);
     await p.goto('/');
     await p.waitForLoadState('networkidle');
-    const carousel = p.getByRole('region', { name: 'At REPHAIR' });
-    await expect(carousel).toBeVisible();
-    const action = () => carousel.locator('.caption-action');
-    // slide 1 = a haircut with Jack -> book that service
-    await expect(carousel.getByText('Haircut with Jack').first()).toBeVisible();
-    await expect(action()).toHaveAttribute('href', /\/book\?barber=jack&service=haircut/);
-    await expect(action()).toContainText('Book this cut');
+    const hero = p.getByRole('group', { name: 'At REPHAIR' });
+    await expect(hero).toBeVisible();
+    await expect(hero.getByText('Haircut with Jack').first()).toBeVisible();
+    await expect(hero.getByRole('link', { name: /Book this cut/ })).toHaveAttribute('href', /\/book\?barber=jack&service=haircut/);
+    // nothing rotates, nothing to pause
+    await expect(p.getByRole('button', { name: /pause|play/i })).toHaveCount(0);
+    await expect(p.locator('[aria-roledescription="carousel"]')).toHaveCount(0);
     await settle(p);
-    await shot(p, 'hero-slide-1-desktop');
-    // thumbnails change the slide, caption and action together
-    await carousel.getByRole('button', { name: /Show slide 2 of 3/ }).click();
-    await expect(action()).toHaveAttribute('href', '/about');
-    await p.waitForTimeout(1000); // let the crossfade finish
-    await shot(p, 'hero-slide-2-desktop');
-    await carousel.getByRole('button', { name: /Show slide 3 of 3/ }).click();
-    await expect(action()).toHaveAttribute('href', '/visit#rear-entrance');
-    await expect(action()).toContainText('Find the studio');
-    await p.waitForTimeout(1000); // let the crossfade finish
-    await shot(p, 'hero-slide-3-desktop');
-    // inactive slides are out of the tab order
-    expect(await carousel.locator('[role=group][aria-roledescription=slide][inert]').count()).toBe(2);
-    // manual selection left rotation paused: wait past one cadence and stay put
-    await expect(carousel.getByRole('button', { name: /Play/ })).toBeVisible();
-    await p.waitForTimeout(7200);
-    await expect(carousel.getByRole('button', { name: /Show slide 3 of 3/ })).toHaveAttribute('aria-current', 'true');
-    // keyboard: previous/next buttons reachable and working
-    await carousel.getByRole('button', { name: 'Previous slide' }).focus();
-    await p.keyboard.press('Enter');
-    await expect(carousel.getByRole('button', { name: /Show slide 2 of 3/ })).toHaveAttribute('aria-current', 'true');
-    // the action is a real link to the right place (slide 2 = the studio)
-    await action().click();
+    await shot(p, 'hero-desktop');
+    await hero.getByRole('link', { name: /The studio/ }).click();
     await expect(p).toHaveURL(/\/about/);
     await ctx.close();
   });
 
-  test('auto-advances at about 6.5 seconds, and Pause stops it', async ({ browser }) => {
-    const { ctx, page: p } = await newVisitor(browser, DESKTOP);
-    await p.goto('/');
-    await p.waitForLoadState('networkidle');
-    const carousel = p.getByRole('region', { name: 'At REPHAIR' });
-    await p.mouse.move(5, 5); // not hovering the stage
-    await expect(carousel.getByRole('button', { name: /Show slide 1 of 3/ })).toHaveAttribute('aria-current', 'true');
-    await expect(carousel.getByRole('button', { name: /Show slide 2 of 3/ })).toHaveAttribute('aria-current', 'true', { timeout: 10_000 });
-    await carousel.getByRole('button', { name: /Pause/ }).click();
-    await p.waitForTimeout(7500);
-    await expect(carousel.getByRole('button', { name: /Show slide 2 of 3/ })).toHaveAttribute('aria-current', 'true');
-    await ctx.close();
-  });
-
-  test('reduced motion: starts paused and nothing rotates', async ({ browser }) => {
-    const ctx = await browser.newContext({ viewport: PHONE, reducedMotion: 'reduce', isMobile: true, hasTouch: true });
-    const p = await ctx.newPage();
-    await p.goto('/gate'); await p.fill('#passcode', 'rephair-demo'); await p.click('button[type=submit]'); await p.waitForURL('/');
-    await p.goto('/'); await p.waitForLoadState('networkidle');
-    const carousel = p.getByRole('region', { name: 'At REPHAIR' });
-    await expect(carousel.getByRole('button', { name: /Play/ })).toBeVisible();
-    await p.waitForTimeout(7500);
-    await expect(carousel.getByRole('button', { name: /Show slide 1 of 3/ })).toHaveAttribute('aria-current', 'true');
-    await shot(p, 'hero-reduced-motion-390');
-    await ctx.close();
-  });
-
-  test('mobile composition: headline, stage and actions in thumb reach, no overflow; swipe changes slide', async ({ browser }) => {
+  test('mobile composition: headline, photo and actions in thumb reach, no overflow', async ({ browser }) => {
     const { ctx, page: p } = await newVisitor(browser, PHONE);
     await p.goto('/'); await p.waitForLoadState('networkidle');
     expect(await p.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth)).toBe(true);
     const h1 = await p.locator('#hero-title').boundingBox();
-    const stage = await p.getByRole('region', { name: 'At REPHAIR' }).boundingBox();
-    expect(h1!.y).toBeLessThan(stage!.y); // headline first
+    const hero = await p.getByRole('group', { name: 'At REPHAIR' }).boundingBox();
+    expect(h1!.y).toBeLessThan(hero!.y); // headline first
     const book = await p.getByRole('link', { name: 'Book a cut' }).first().boundingBox();
     expect(book!.y + book!.height).toBeLessThan(844);
     await shot(p, 'home-first-fold-390');
-    // swipe the stage
-    const s = p.locator('.slide').first();
-    const box = (await s.boundingBox())!;
-    await p.touchscreen.tap(box.x + 10, box.y + 10).catch(() => {});
-    await p.mouse.move(box.x + box.width - 20, box.y + box.height / 2);
-    await p.mouse.down(); await p.mouse.move(box.x + 30, box.y + box.height / 2, { steps: 8 }); await p.mouse.up();
-    await p.waitForTimeout(900);
-    await expect(p.getByRole('region', { name: 'At REPHAIR' }).getByRole('button', { name: /Show slide 2 of 3/ })).toHaveAttribute('aria-current', 'true'); // the swipe changed the slide
-    await shot(p, 'hero-after-swipe-390');
     await ctx.close();
   });
 });
