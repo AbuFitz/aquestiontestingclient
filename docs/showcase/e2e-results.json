@@ -129,12 +129,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1412,
+                  "duration": 945,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T17:57:08.553Z",
+                  "startTime": "2026-12-07T09:11:17.546Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -181,12 +181,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 280,
+                  "duration": 265,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T17:57:10.180Z",
+                  "startTime": "2026-12-07T09:11:18.725Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -233,12 +233,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2291,
+                  "duration": 2423,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T17:57:10.474Z",
+                  "startTime": "2026-12-07T09:11:18.998Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -285,12 +285,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 244,
+                  "duration": 221,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T17:57:12.780Z",
+                  "startTime": "2026-12-07T09:11:21.430Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -337,12 +337,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 942,
+                  "duration": 955,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T17:57:13.032Z",
+                  "startTime": "2026-12-07T09:11:21.659Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -389,12 +389,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2223,
+                  "duration": 1954,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T17:57:13.986Z",
+                  "startTime": "2026-12-07T09:11:22.624Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -441,12 +441,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4180,
+                  "duration": 4158,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T17:57:16.226Z",
+                  "startTime": "2026-12-07T09:11:24.590Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -493,12 +493,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2696,
+                  "duration": 2689,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T17:57:20.429Z",
+                  "startTime": "2026-12-07T09:11:28.760Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -545,12 +545,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3872,
+                  "duration": 3591,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T17:57:23.144Z",
+                  "startTime": "2026-12-07T09:11:31.466Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -597,12 +597,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 7867,
+                  "duration": 8806,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T17:57:27.031Z",
+                  "startTime": "2026-12-07T09:11:35.075Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -649,12 +649,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 943,
+                  "duration": 900,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T17:57:34.911Z",
+                  "startTime": "2026-12-07T09:11:43.904Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -701,12 +701,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 810,
+                  "duration": 676,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T17:57:35.874Z",
+                  "startTime": "2026-12-07T09:11:44.827Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -752,12 +752,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 24319,
+                  "duration": 23826,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T17:57:36.708Z",
+                  "startTime": "2026-12-07T09:11:45.525Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -786,12 +786,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 23500,
+                  "duration": 23977,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T17:58:01.051Z",
+                  "startTime": "2026-12-07T09:12:09.380Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -820,12 +820,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 9992,
+                  "duration": 10266,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T17:58:24.560Z",
+                  "startTime": "2026-12-07T09:12:33.375Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -854,12 +854,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 21924,
+                  "duration": 22008,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T17:58:34.568Z",
+                  "startTime": "2026-12-07T09:12:43.663Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -902,47 +902,38 @@
               "projectName": "chromium",
               "results": [
                 {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 319,
+                  "workerIndex": -1,
+                  "parallelIndex": -1,
+                  "status": "skipped",
+                  "duration": 0,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T18:00:29.815Z",
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                        "line": 0,
-                        "column": 0
-                      }
-                    }
-                  ],
+                  "startTime": "2026-12-07T09:13:18.382Z",
+                  "annotations": [],
                   "attachments": []
                 }
               ],
-              "status": "expected"
+              "status": "skipped"
             }
           ],
           "id": "af31ae703e384d529953-43a1183daf84db3cc40a",
           "file": "studio-and-site.spec.ts",
-          "line": 316,
+          "line": 259,
           "column": 1
         }
       ],
       "suites": [
         {
-          "title": "hero slideshow",
+          "title": "hero mosaic",
           "file": "studio-and-site.spec.ts",
           "line": 14,
           "column": 6,
           "specs": [
             {
-              "title": "three coordinated slides, working actions, controls, keyboard, pause and manual hold",
-              "ok": true,
+              "title": "static photo mosaic: no slideshow controls, working links, desktop",
+              "ok": false,
               "tags": [],
               "tests": [
                 {
@@ -964,13 +955,32 @@
                     {
                       "workerIndex": 0,
                       "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 12372,
-                      "errors": [],
+                      "status": "failed",
+                      "duration": 12431,
+                      "error": {
+                        "message": "TimeoutError: locator.click: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('group', { name: 'At REPHAIR' }).getByRole('link', { name: /The studio/ })\u001b[22m\n",
+                        "stack": "TimeoutError: locator.click: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('group', { name: 'At REPHAIR' }).getByRole('link', { name: /The studio/ })\u001b[22m\n\n    at /home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts:28:58",
+                        "location": {
+                          "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
+                          "column": 58,
+                          "line": 28
+                        },
+                        "snippet": " \u001b[90m 26 |\u001b[39m     \u001b[36mawait\u001b[39m settle(p)\u001b[33m;\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m shot(p\u001b[33m,\u001b[39m \u001b[32m'hero-desktop'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m hero\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[35m/The studio/\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 29 |\u001b[39m     \u001b[36mawait\u001b[39m expect(p)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/\\/about/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m     \u001b[36mawait\u001b[39m ctx\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m\n \u001b[90m 31 |\u001b[39m   })\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
+                            "column": 58,
+                            "line": 28
+                          },
+                          "message": "TimeoutError: locator.click: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('group', { name: 'At REPHAIR' }).getByRole('link', { name: /The studio/ })\u001b[22m\n\n\n  26 |     await settle(p);\n  27 |     await shot(p, 'hero-desktop');\n> 28 |     await hero.getByRole('link', { name: /The studio/ }).click();\n     |                                                          ^\n  29 |     await expect(p).toHaveURL(/\\/about/);\n  30 |     await ctx.close();\n  31 |   });\n    at /home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts:28:58"
+                        }
+                      ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T17:58:56.607Z",
+                      "startTime": "2026-12-07T09:13:05.761Z",
                       "annotations": [
                         {
                           "type": "serial",
@@ -981,19 +991,30 @@
                           }
                         }
                       ],
-                      "attachments": []
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/user/aquestiontestingclient/test-results/studio-and-site-hero-mosai-f77b9-trols-working-links-desktop-chromium/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
+                        "column": 58,
+                        "line": 28
+                      }
                     }
                   ],
-                  "status": "expected"
+                  "status": "unexpected"
                 }
               ],
-              "id": "af31ae703e384d529953-f2e9810ce923a634f893",
+              "id": "af31ae703e384d529953-c9cd31e07397885bd22a",
               "file": "studio-and-site.spec.ts",
               "line": 15,
               "column": 3
             },
             {
-              "title": "auto-advances at about 6.5 seconds, and Pause stops it",
+              "title": "mobile composition: headline, photo and actions in thumb reach, no overflow",
               "ok": true,
               "tags": [],
               "tests": [
@@ -1014,138 +1035,25 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 14765,
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T17:59:09.003Z",
-                      "annotations": [
-                        {
-                          "type": "serial",
-                          "location": {
-                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                            "line": 0,
-                            "column": 0
-                          }
-                        }
-                      ],
+                      "startTime": "2026-12-07T09:13:18.381Z",
+                      "annotations": [],
                       "attachments": []
                     }
                   ],
-                  "status": "expected"
+                  "status": "skipped"
                 }
               ],
-              "id": "af31ae703e384d529953-b25306a2b980f72df064",
+              "id": "af31ae703e384d529953-6f26590d0ed3664ff4a2",
               "file": "studio-and-site.spec.ts",
-              "line": 54,
-              "column": 3
-            },
-            {
-              "title": "reduced motion: starts paused and nothing rotates",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 90000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                        "line": 0,
-                        "column": 0
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 8918,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-12-03T17:59:23.784Z",
-                      "annotations": [
-                        {
-                          "type": "serial",
-                          "location": {
-                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                            "line": 0,
-                            "column": 0
-                          }
-                        }
-                      ],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "af31ae703e384d529953-79108a53e91e00603324",
-              "file": "studio-and-site.spec.ts",
-              "line": 68,
-              "column": 3
-            },
-            {
-              "title": "mobile composition: headline, stage and actions in thumb reach, no overflow; swipe changes slide",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 90000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                        "line": 0,
-                        "column": 0
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2785,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-12-03T17:59:32.732Z",
-                      "annotations": [
-                        {
-                          "type": "serial",
-                          "location": {
-                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                            "line": 0,
-                            "column": 0
-                          }
-                        }
-                      ],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "af31ae703e384d529953-6f6cf3eb13051128c8db",
-              "file": "studio-and-site.spec.ts",
-              "line": 81,
+              "line": 33,
               "column": 3
             }
           ]
@@ -1153,7 +1061,7 @@
         {
           "title": "studio operations",
           "file": "studio-and-site.spec.ts",
-          "line": 105,
+          "line": 48,
           "column": 6,
           "specs": [
             {
@@ -1178,34 +1086,25 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 3515,
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T17:59:35.530Z",
-                      "annotations": [
-                        {
-                          "type": "serial",
-                          "location": {
-                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                            "line": 0,
-                            "column": 0
-                          }
-                        }
-                      ],
+                      "startTime": "2026-12-07T09:13:18.381Z",
+                      "annotations": [],
                       "attachments": []
                     }
                   ],
-                  "status": "expected"
+                  "status": "skipped"
                 }
               ],
               "id": "af31ae703e384d529953-672248047d6d7e2e7169",
               "file": "studio-and-site.spec.ts",
-              "line": 106,
+              "line": 49,
               "column": 3
             },
             {
@@ -1230,34 +1129,25 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 6749,
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T17:59:39.056Z",
-                      "annotations": [
-                        {
-                          "type": "serial",
-                          "location": {
-                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                            "line": 0,
-                            "column": 0
-                          }
-                        }
-                      ],
+                      "startTime": "2026-12-07T09:13:18.381Z",
+                      "annotations": [],
                       "attachments": []
                     }
                   ],
-                  "status": "expected"
+                  "status": "skipped"
                 }
               ],
               "id": "af31ae703e384d529953-9e7c74e487056554d8de",
               "file": "studio-and-site.spec.ts",
-              "line": 126,
+              "line": 69,
               "column": 3
             },
             {
@@ -1282,34 +1172,25 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 3024,
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T17:59:45.820Z",
-                      "annotations": [
-                        {
-                          "type": "serial",
-                          "location": {
-                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                            "line": 0,
-                            "column": 0
-                          }
-                        }
-                      ],
+                      "startTime": "2026-12-07T09:13:18.381Z",
+                      "annotations": [],
                       "attachments": []
                     }
                   ],
-                  "status": "expected"
+                  "status": "skipped"
                 }
               ],
               "id": "af31ae703e384d529953-70da2e1d85f6f8bfe8ed",
               "file": "studio-and-site.spec.ts",
-              "line": 154,
+              "line": 97,
               "column": 3
             },
             {
@@ -1334,34 +1215,25 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 3172,
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T17:59:48.857Z",
-                      "annotations": [
-                        {
-                          "type": "serial",
-                          "location": {
-                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                            "line": 0,
-                            "column": 0
-                          }
-                        }
-                      ],
+                      "startTime": "2026-12-07T09:13:18.382Z",
+                      "annotations": [],
                       "attachments": []
                     }
                   ],
-                  "status": "expected"
+                  "status": "skipped"
                 }
               ],
               "id": "af31ae703e384d529953-2bf5c4425952dfb8d143",
               "file": "studio-and-site.spec.ts",
-              "line": 169,
+              "line": 112,
               "column": 3
             },
             {
@@ -1386,34 +1258,25 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2937,
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T17:59:52.056Z",
-                      "annotations": [
-                        {
-                          "type": "serial",
-                          "location": {
-                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                            "line": 0,
-                            "column": 0
-                          }
-                        }
-                      ],
+                      "startTime": "2026-12-07T09:13:18.382Z",
+                      "annotations": [],
                       "attachments": []
                     }
                   ],
-                  "status": "expected"
+                  "status": "skipped"
                 }
               ],
               "id": "af31ae703e384d529953-aef98b9fbde0496041a0",
               "file": "studio-and-site.spec.ts",
-              "line": 191,
+              "line": 134,
               "column": 3
             },
             {
@@ -1438,34 +1301,25 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 4724,
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T17:59:55.016Z",
-                      "annotations": [
-                        {
-                          "type": "serial",
-                          "location": {
-                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                            "line": 0,
-                            "column": 0
-                          }
-                        }
-                      ],
+                      "startTime": "2026-12-07T09:13:18.382Z",
+                      "annotations": [],
                       "attachments": []
                     }
                   ],
-                  "status": "expected"
+                  "status": "skipped"
                 }
               ],
               "id": "af31ae703e384d529953-6685dae4343ac02be7a2",
               "file": "studio-and-site.spec.ts",
-              "line": 208,
+              "line": 151,
               "column": 3
             },
             {
@@ -1490,34 +1344,25 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2267,
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T17:59:59.753Z",
-                      "annotations": [
-                        {
-                          "type": "serial",
-                          "location": {
-                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                            "line": 0,
-                            "column": 0
-                          }
-                        }
-                      ],
+                      "startTime": "2026-12-07T09:13:18.382Z",
+                      "annotations": [],
                       "attachments": []
                     }
                   ],
-                  "status": "expected"
+                  "status": "skipped"
                 }
               ],
               "id": "af31ae703e384d529953-0a9586f5307c8bb7608d",
               "file": "studio-and-site.spec.ts",
-              "line": 230,
+              "line": 173,
               "column": 3
             }
           ]
@@ -1525,7 +1370,7 @@
         {
           "title": "every public route",
           "file": "studio-and-site.spec.ts",
-          "line": 245,
+          "line": 188,
           "column": 6,
           "specs": [
             {
@@ -1534,7 +1379,7 @@
               "tags": [],
               "tests": [
                 {
-                  "timeout": 240000,
+                  "timeout": 90000,
                   "annotations": [
                     {
                       "type": "serial",
@@ -1550,34 +1395,25 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 9685,
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T18:00:02.044Z",
-                      "annotations": [
-                        {
-                          "type": "serial",
-                          "location": {
-                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                            "line": 0,
-                            "column": 0
-                          }
-                        }
-                      ],
+                      "startTime": "2026-12-07T09:13:18.382Z",
+                      "annotations": [],
                       "attachments": []
                     }
                   ],
-                  "status": "expected"
+                  "status": "skipped"
                 }
               ],
               "id": "af31ae703e384d529953-88604d88714316ec4a15",
               "file": "studio-and-site.spec.ts",
-              "line": 246,
+              "line": 189,
               "column": 3
             },
             {
@@ -1602,34 +1438,25 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 826,
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T18:00:11.756Z",
-                      "annotations": [
-                        {
-                          "type": "serial",
-                          "location": {
-                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                            "line": 0,
-                            "column": 0
-                          }
-                        }
-                      ],
+                      "startTime": "2026-12-07T09:13:18.382Z",
+                      "annotations": [],
                       "attachments": []
                     }
                   ],
-                  "status": "expected"
+                  "status": "skipped"
                 }
               ],
               "id": "af31ae703e384d529953-8297ed25201adaabc421",
               "file": "studio-and-site.spec.ts",
-              "line": 266,
+              "line": 209,
               "column": 3
             },
             {
@@ -1638,7 +1465,7 @@
               "tags": [],
               "tests": [
                 {
-                  "timeout": 240000,
+                  "timeout": 90000,
                   "annotations": [
                     {
                       "type": "serial",
@@ -1654,34 +1481,25 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 15035,
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T18:00:12.593Z",
-                      "annotations": [
-                        {
-                          "type": "serial",
-                          "location": {
-                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                            "line": 0,
-                            "column": 0
-                          }
-                        }
-                      ],
+                      "startTime": "2026-12-07T09:13:18.382Z",
+                      "annotations": [],
                       "attachments": []
                     }
                   ],
-                  "status": "expected"
+                  "status": "skipped"
                 }
               ],
               "id": "af31ae703e384d529953-d6c8cd9745ae246b7f67",
               "file": "studio-and-site.spec.ts",
-              "line": 280,
+              "line": 223,
               "column": 3
             },
             {
@@ -1706,34 +1524,25 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 733,
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T18:00:27.644Z",
-                      "annotations": [
-                        {
-                          "type": "serial",
-                          "location": {
-                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                            "line": 0,
-                            "column": 0
-                          }
-                        }
-                      ],
+                      "startTime": "2026-12-07T09:13:18.382Z",
+                      "annotations": [],
                       "attachments": []
                     }
                   ],
-                  "status": "expected"
+                  "status": "skipped"
                 }
               ],
               "id": "af31ae703e384d529953-876dc5cd035b826899b8",
               "file": "studio-and-site.spec.ts",
-              "line": 293,
+              "line": 236,
               "column": 3
             },
             {
@@ -1758,34 +1567,25 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 1403,
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T18:00:28.396Z",
-                      "annotations": [
-                        {
-                          "type": "serial",
-                          "location": {
-                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                            "line": 0,
-                            "column": 0
-                          }
-                        }
-                      ],
+                      "startTime": "2026-12-07T09:13:18.382Z",
+                      "annotations": [],
                       "attachments": []
                     }
                   ],
-                  "status": "expected"
+                  "status": "skipped"
                 }
               ],
               "id": "af31ae703e384d529953-d97670a53893294a1767",
               "file": "studio-and-site.spec.ts",
-              "line": 304,
+              "line": 247,
               "column": 3
             }
           ]
@@ -1795,11 +1595,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-03T17:57:06.044Z",
-    "duration": 204241.356,
-    "expected": 33,
-    "skipped": 0,
-    "unexpected": 0,
+    "startTime": "2026-12-07T09:11:14.890Z",
+    "duration": 123509.85399999999,
+    "expected": 16,
+    "skipped": 14,
+    "unexpected": 1,
     "flaky": 0
   }
 }

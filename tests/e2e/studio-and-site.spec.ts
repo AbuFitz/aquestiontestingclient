@@ -25,7 +25,7 @@ test.describe('hero mosaic', () => {
     await expect(p.locator('[aria-roledescription="carousel"]')).toHaveCount(0);
     await settle(p);
     await shot(p, 'hero-desktop');
-    await hero.getByRole('link', { name: /The studio/ }).click();
+    await hero.getByRole('link', { name: /See the studio/ }).click();
     await expect(p).toHaveURL(/\/about/);
     await ctx.close();
   });
