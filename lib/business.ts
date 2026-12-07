@@ -89,6 +89,7 @@ export const business = {
 
 export const directions = {
   googleMaps: `https://www.google.com/maps/dir/?api=1&destination=${business.coordinates.lat},${business.coordinates.lng}`,
+  appleMaps: `https://maps.apple.com/?daddr=${business.coordinates.lat},${business.coordinates.lng}&dirflg=d&q=REPHAIR%20Barber%20Studio`,
   openStreetMap: `https://www.openstreetmap.org/?mlat=${business.coordinates.lat}&mlon=${business.coordinates.lng}#map=19/${business.coordinates.lat}/${business.coordinates.lng}`,
 };
 

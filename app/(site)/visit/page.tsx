@@ -1,6 +1,9 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { PageHero } from '@/components/PageHero';
+import { MapCard } from '@/components/MapCard';
+import { studioStatus } from '@/components/ChairsBoard';
+import { appNow } from '@/lib/clock';
 import { Directions } from '@/components/Directions';
 import { SocialIcons } from '@/components/SocialIcons';
 import { addressFull, business, directions } from '@/lib/business';
@@ -11,7 +14,9 @@ export const metadata: Metadata = {
   alternates: { canonical: '/visit' },
 };
 
-export default function Visit() {
+export const dynamic = 'force-dynamic';
+export default async function Visit() {
+  const st = studioStatus(await appNow());
   return (
     <>
       <PageHero eyebrow="Visit" title="Find the rear entrance">
@@ -20,6 +25,9 @@ export default function Visit() {
       <section className="section section-paper" id="rear-entrance" aria-labelledby="where-h">
         <div className="container">
           <h2 id="where-h" className="display h-lg" style={{ marginBottom: 28 }}>{addressFull}</h2>
+          <MapCard lat={business.coordinates.lat} lng={business.coordinates.lng} name={business.name} address={addressFull} status={st.line} open={st.open}
+            links={{ google: directions.googleMaps, apple: directions.appleMaps, osm: directions.openStreetMap }} />
+          <h3 className="display h-md" style={{ margin: '40px 0 20px' }}>From the street to the studio</h3>
           <Directions full />
           <p className="small muted" style={{ marginTop: 18, maxWidth: '60ch' }}>The map link points to the building at Marlowes 77. The exact position of the rear entrance has not been surveyed, so follow the three steps above once you reach the driveway. Prefer another map? <a href={directions.openStreetMap} target="_blank" rel="noopener noreferrer">Open in OpenStreetMap<span className="sr-only"> (opens in a new tab)</span></a>.</p>
         </div>

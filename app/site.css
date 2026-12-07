@@ -213,3 +213,30 @@
 .cb-foot { margin: 8px 0 0; padding-top: 12px; border-top: 1px solid var(--line); font-size: 0.875rem; }
 .cb-foot a { display: inline-flex; gap: 4px; align-items: center; text-underline-offset: 3px; }
 @media (min-width: 900px) { .cb-list li { grid-template-columns: 30px minmax(0, 1fr) auto auto; grid-template-areas: 'n who next book'; gap: 14px; } .cb-next small { display: block; margin: 0; } }
+
+/* Map card (Booksy pattern): map on top, place card floating over its lower edge on phones, side by side on desktop. */
+.mapcard { position: relative; display: grid; border-radius: var(--r-sheet); overflow: hidden; background: #fff; border: 1px solid var(--line-dark, rgba(0,0,0,.12)); color: var(--black); }
+.map-wrap { position: relative; min-height: 340px; background: #e8e4dc; }
+.map-el { position: absolute; inset: 0; z-index: 0; }
+.map-fallback { position: absolute; inset: 0; display: grid; place-items: center; font-size: .875rem; color: #555; }
+.map-place { position: relative; z-index: 2; display: grid; gap: 10px; padding: 20px; background: #fff; }
+.map-name { font-size: 1.5rem; line-height: 1.05; }
+.map-addr { color: #444; }
+.map-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+.map-actions .btn { min-height: 48px; }
+.map-actions .btn-ghost { color: var(--black); border-color: rgba(0,0,0,.28); }
+.mapcard .pill-status { justify-self: start; color: var(--black); background: #f1efe9; border-color: rgba(0,0,0,.1); }
+.map-pin span { display: block; width: 44px; height: 44px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--black); border: 4px solid #fff; box-shadow: 0 6px 14px rgba(0,0,0,.35); position: relative; }
+.map-pin span::after { content: ''; position: absolute; inset: 11px; border-radius: 50%; background: #fff; }
+.leaflet-container { font-family: inherit; }
+@media (min-width: 900px) {
+  .mapcard { grid-template-columns: minmax(0, 1.6fr) minmax(300px, 1fr); }
+  .map-wrap { min-height: 460px; }
+  .map-place { align-content: center; padding: 32px; }
+}
+@media (max-width: 899px) {
+  .mapcard { border-radius: 28px; }
+  .map-wrap { min-height: 300px; }
+  .map-actions .btn-primary { flex: 1 1 100%; }
+  .map-actions .btn-ghost { flex: 1 1 calc(50% - 5px); padding-inline: 12px; }
+}
