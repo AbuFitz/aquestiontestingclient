@@ -240,3 +240,10 @@
   .map-actions .btn-primary { flex: 1 1 100%; }
   .map-actions .btn-ghost { flex: 1 1 calc(50% - 5px); padding-inline: 12px; }
 }
+
+/* Instagram profile card inside the marquee */
+.marquee__ig { background: linear-gradient(160deg, #f9ce34 0%, #ee2a7b 48%, #6228d7 100%); color: #fff; text-decoration: none; display: flex; align-items: flex-end; }
+.marquee__ig .ig-body { display: grid; gap: 4px; padding: 18px 16px; }
+.marquee__ig strong { font-family: var(--display); font-weight: 600; font-size: 1.35rem; line-height: 1.05; }
+.marquee__ig .ig-body span { font-size: 0.8125rem; font-weight: 600; opacity: 0.95; }
+.marquee__ig em { font-style: normal; margin-top: 8px; display: inline-flex; width: max-content; padding: 8px 14px; border-radius: 999px; background: #fff; color: var(--black); font-weight: 700; font-size: 0.8125rem; }

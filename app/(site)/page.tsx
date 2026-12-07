@@ -109,7 +109,7 @@ export default async function Home() {
           <TikTokFollow />
         </div>
         <SocialMarquee />
-        <p className="container small muted social-note">Posts from {tiktok.handle}, captured {tiktok.capturedOn}. Each tile opens the post on TikTok.</p>
+        <p className="container small muted social-note">TikTok covers from {tiktok.handle}, captured {tiktok.capturedOn}; each opens the post. The Instagram cards link to the studio’s own @rephair_ account (follower count read from its public page on 7 Dec 2026); Instagram photos are not copied because the platform blocks it.</p>
       </section>
 
       <section className="section section-taupe" aria-labelledby="rep-h">
