@@ -129,12 +129,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 945,
+                  "duration": 1065,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:11:17.546Z",
+                  "startTime": "2026-12-07T09:13:41.100Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -181,12 +181,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 265,
+                  "duration": 242,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:11:18.725Z",
+                  "startTime": "2026-12-07T09:13:42.394Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -233,12 +233,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2423,
+                  "duration": 2834,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:11:18.998Z",
+                  "startTime": "2026-12-07T09:13:42.653Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -285,12 +285,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 221,
+                  "duration": 300,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:11:21.430Z",
+                  "startTime": "2026-12-07T09:13:45.509Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -337,12 +337,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 955,
+                  "duration": 1125,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:11:21.659Z",
+                  "startTime": "2026-12-07T09:13:45.817Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -389,12 +389,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1954,
+                  "duration": 2291,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:11:22.624Z",
+                  "startTime": "2026-12-07T09:13:46.956Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -441,12 +441,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4158,
+                  "duration": 4230,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:11:24.590Z",
+                  "startTime": "2026-12-07T09:13:49.258Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -493,12 +493,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2689,
+                  "duration": 2750,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:11:28.760Z",
+                  "startTime": "2026-12-07T09:13:53.501Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -545,12 +545,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3591,
+                  "duration": 3820,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:11:31.466Z",
+                  "startTime": "2026-12-07T09:13:56.275Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -597,12 +597,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 8806,
+                  "duration": 7666,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:11:35.075Z",
+                  "startTime": "2026-12-07T09:14:00.108Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -649,12 +649,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 900,
+                  "duration": 842,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:11:43.904Z",
+                  "startTime": "2026-12-07T09:14:07.790Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -701,12 +701,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 676,
+                  "duration": 661,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:11:44.827Z",
+                  "startTime": "2026-12-07T09:14:08.646Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -752,12 +752,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 23826,
+                  "duration": 24056,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:11:45.525Z",
+                  "startTime": "2026-12-07T09:14:09.329Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -786,12 +786,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 23977,
+                  "duration": 24255,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:12:09.380Z",
+                  "startTime": "2026-12-07T09:14:33.416Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -820,12 +820,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 10266,
+                  "duration": 10546,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:12:33.375Z",
+                  "startTime": "2026-12-07T09:14:57.683Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -854,12 +854,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 22008,
+                  "duration": 22178,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:12:43.663Z",
+                  "startTime": "2026-12-07T09:15:08.240Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -910,7 +910,7 @@
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:13:18.382Z",
+                  "startTime": "2026-12-07T09:15:34.641Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -933,6 +933,58 @@
           "specs": [
             {
               "title": "static photo mosaic: no slideshow controls, working links, desktop",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2578,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-07T09:15:30.533Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
+                            "line": 0,
+                            "column": 0
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "af31ae703e384d529953-c9cd31e07397885bd22a",
+              "file": "studio-and-site.spec.ts",
+              "line": 15,
+              "column": 3
+            },
+            {
+              "title": "mobile composition: headline, photo and actions in thumb reach, no overflow",
               "ok": false,
               "tags": [],
               "tests": [
@@ -956,31 +1008,31 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 12431,
+                      "duration": 1327,
                       "error": {
-                        "message": "TimeoutError: locator.click: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('group', { name: 'At REPHAIR' }).getByRole('link', { name: /The studio/ })\u001b[22m\n",
-                        "stack": "TimeoutError: locator.click: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('group', { name: 'At REPHAIR' }).getByRole('link', { name: /The studio/ })\u001b[22m\n\n    at /home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts:28:58",
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: < \u001b[32m844\u001b[39m\nReceived:   \u001b[31m952.546875\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: < \u001b[32m844\u001b[39m\nReceived:   \u001b[31m952.546875\u001b[39m\n    at /home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts:41:36",
                         "location": {
                           "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                          "column": 58,
-                          "line": 28
+                          "column": 36,
+                          "line": 41
                         },
-                        "snippet": " \u001b[90m 26 |\u001b[39m     \u001b[36mawait\u001b[39m settle(p)\u001b[33m;\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m shot(p\u001b[33m,\u001b[39m \u001b[32m'hero-desktop'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m hero\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[35m/The studio/\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 29 |\u001b[39m     \u001b[36mawait\u001b[39m expect(p)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/\\/about/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m     \u001b[36mawait\u001b[39m ctx\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m\n \u001b[90m 31 |\u001b[39m   })\u001b[33m;\u001b[39m"
+                        "snippet": " \u001b[90m 39 |\u001b[39m     expect(h1\u001b[33m!\u001b[39m\u001b[33m.\u001b[39my)\u001b[33m.\u001b[39mtoBeLessThan(hero\u001b[33m!\u001b[39m\u001b[33m.\u001b[39my)\u001b[33m;\u001b[39m \u001b[90m// headline first\u001b[39m\n \u001b[90m 40 |\u001b[39m     \u001b[36mconst\u001b[39m book \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m p\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Book a cut'\u001b[39m })\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mboundingBox()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 41 |\u001b[39m     expect(book\u001b[33m!\u001b[39m\u001b[33m.\u001b[39my \u001b[33m+\u001b[39m book\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBeLessThan(\u001b[35m844\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 42 |\u001b[39m     \u001b[36mawait\u001b[39m shot(p\u001b[33m,\u001b[39m \u001b[32m'home-first-fold-390'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 43 |\u001b[39m     \u001b[36mawait\u001b[39m ctx\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m   })\u001b[33m;\u001b[39m"
                       },
                       "errors": [
                         {
                           "location": {
                             "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                            "column": 58,
-                            "line": 28
+                            "column": 36,
+                            "line": 41
                           },
-                          "message": "TimeoutError: locator.click: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('group', { name: 'At REPHAIR' }).getByRole('link', { name: /The studio/ })\u001b[22m\n\n\n  26 |     await settle(p);\n  27 |     await shot(p, 'hero-desktop');\n> 28 |     await hero.getByRole('link', { name: /The studio/ }).click();\n     |                                                          ^\n  29 |     await expect(p).toHaveURL(/\\/about/);\n  30 |     await ctx.close();\n  31 |   });\n    at /home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts:28:58"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: < \u001b[32m844\u001b[39m\nReceived:   \u001b[31m952.546875\u001b[39m\n\n  39 |     expect(h1!.y).toBeLessThan(hero!.y); // headline first\n  40 |     const book = await p.getByRole('link', { name: 'Book a cut' }).first().boundingBox();\n> 41 |     expect(book!.y + book!.height).toBeLessThan(844);\n     |                                    ^\n  42 |     await shot(p, 'home-first-fold-390');\n  43 |     await ctx.close();\n  44 |   });\n    at /home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts:41:36"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:13:05.761Z",
+                      "startTime": "2026-12-07T09:15:33.140Z",
                       "annotations": [
                         {
                           "type": "serial",
@@ -995,60 +1047,17 @@
                         {
                           "name": "error-context",
                           "contentType": "text/markdown",
-                          "path": "/home/user/aquestiontestingclient/test-results/studio-and-site-hero-mosai-f77b9-trols-working-links-desktop-chromium/error-context.md"
+                          "path": "/home/user/aquestiontestingclient/test-results/studio-and-site-hero-mosai-132ec--in-thumb-reach-no-overflow-chromium/error-context.md"
                         }
                       ],
                       "errorLocation": {
                         "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                        "column": 58,
-                        "line": 28
+                        "column": 36,
+                        "line": 41
                       }
                     }
                   ],
                   "status": "unexpected"
-                }
-              ],
-              "id": "af31ae703e384d529953-c9cd31e07397885bd22a",
-              "file": "studio-and-site.spec.ts",
-              "line": 15,
-              "column": 3
-            },
-            {
-              "title": "mobile composition: headline, photo and actions in thumb reach, no overflow",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 90000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                        "line": 0,
-                        "column": 0
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": -1,
-                      "parallelIndex": -1,
-                      "status": "skipped",
-                      "duration": 0,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-12-07T09:13:18.381Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "skipped"
                 }
               ],
               "id": "af31ae703e384d529953-6f26590d0ed3664ff4a2",
@@ -1094,7 +1103,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:13:18.381Z",
+                      "startTime": "2026-12-07T09:15:34.641Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1137,7 +1146,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:13:18.381Z",
+                      "startTime": "2026-12-07T09:15:34.641Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1180,7 +1189,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:13:18.381Z",
+                      "startTime": "2026-12-07T09:15:34.641Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1223,7 +1232,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:13:18.382Z",
+                      "startTime": "2026-12-07T09:15:34.641Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1266,7 +1275,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:13:18.382Z",
+                      "startTime": "2026-12-07T09:15:34.641Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1309,7 +1318,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:13:18.382Z",
+                      "startTime": "2026-12-07T09:15:34.641Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1352,7 +1361,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:13:18.382Z",
+                      "startTime": "2026-12-07T09:15:34.641Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1403,7 +1412,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:13:18.382Z",
+                      "startTime": "2026-12-07T09:15:34.641Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1446,7 +1455,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:13:18.382Z",
+                      "startTime": "2026-12-07T09:15:34.641Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1489,7 +1498,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:13:18.382Z",
+                      "startTime": "2026-12-07T09:15:34.641Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1532,7 +1541,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:13:18.382Z",
+                      "startTime": "2026-12-07T09:15:34.641Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1575,7 +1584,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:13:18.382Z",
+                      "startTime": "2026-12-07T09:15:34.641Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1595,10 +1604,10 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-07T09:11:14.890Z",
-    "duration": 123509.85399999999,
-    "expected": 16,
-    "skipped": 14,
+    "startTime": "2026-12-07T09:13:38.061Z",
+    "duration": 116603.78199999999,
+    "expected": 17,
+    "skipped": 13,
     "unexpected": 1,
     "flaky": 0
   }
