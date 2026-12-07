@@ -1,6 +1,6 @@
 /* Studio portal: white surfaces, hairlines, soft shadows, black highlights. No other colour except a deep red for harm (no-show, errors). */
 .studio { min-height: 100dvh; background: #f6f6f6; color: var(--black); }
-.studio .preview-bar { background: var(--black); color: #fff; }
+.studio .preview-bar { background: #26b07d; color: #0e1311; }
 .studio-bar { position: sticky; top: 0; z-index: 30; background: rgba(255, 255, 255, 0.86); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); border-bottom: 1px solid var(--line-dark); }
 .studio-bar-in { width: min(100% - 2 * var(--gutter), 1500px); margin-inline: auto; display: flex; align-items: center; gap: 18px; padding-block: 10px; flex-wrap: wrap; }
 .studio-tag { font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; background: var(--black); color: #fff; padding: 5px 12px; border-radius: 999px; font-weight: 700; }
