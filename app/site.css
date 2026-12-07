@@ -253,3 +253,13 @@
 .menu-from { display: grid; line-height: 1; font-family: var(--display); font-weight: 600; font-size: 1.7rem; }
 .menu-from small { font-family: var(--body); font-weight: 600; font-size: 0.6875rem; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.6; margin-bottom: 4px; }
 .menu-tile .btn { min-height: 46px; padding-inline: 18px; }
+
+/* Phones: tables become stacked cards so nothing scrolls sideways. */
+@media (max-width: 699px) {
+  .tbl-wrap { overflow: visible; }
+  .tbl, .tbl tbody, .tbl tr, .tbl th, .tbl td { display: block; width: 100%; }
+  .tbl thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .tbl tr { padding: 14px 16px; margin-bottom: 10px; border-radius: 20px; background: #fff; box-shadow: var(--shadow-card); }
+  .tbl th, .tbl td { border: 0; padding: 3px 0; overflow-wrap: anywhere; }
+  .tbl td::before { content: attr(data-l); display: block; font-size: 0.6875rem; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.6; margin-top: 6px; }
+}

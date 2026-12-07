@@ -21,7 +21,7 @@ export default function Cookies() {
           <table className="tbl">
             <caption className="sr-only">Storage used by this preview</caption>
             <thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Set by</th><th scope="col">Purpose</th><th scope="col">Lasts</th></tr></thead>
-            <tbody>{ITEMS.map((i) => <tr key={i.name}><th scope="row" style={{ textTransform: 'none', letterSpacing: 0, fontSize: '0.9375rem', opacity: 1 }}><code>{i.name}</code></th><td>{i.kind}</td><td>{i.by}</td><td>{i.purpose}</td><td>{i.life}</td></tr>)}</tbody>
+            <tbody>{ITEMS.map((i) => <tr key={i.name}><th scope="row" style={{ textTransform: 'none', letterSpacing: 0, fontSize: '0.9375rem', opacity: 1 }}><code>{i.name}</code></th><td data-l="Type">{i.kind}</td><td data-l="Set by">{i.by}</td><td data-l="Purpose">{i.purpose}</td><td data-l="Lasts">{i.life}</td></tr>)}</tbody>
           </table>
         </div>
         <div className="prose" style={{ marginTop: 28 }}>
