@@ -131,7 +131,7 @@
 @media (max-width: 640px) { .cut-index li { grid-template-columns: 1fr; gap: 6px; } }
 
 /* account: white cards, black highlight */
-.acct-head { display: flex; justify-content: space-between; align-items: end; gap: 20px; flex-wrap: wrap; margin-bottom: 36px; padding-bottom: 20px; border-bottom: 1px solid var(--line-dark); }
+.acct-head { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
 .acct-section { margin-top: 44px; display: grid; gap: 16px; }
 .appt { border: 1px solid var(--line-dark); border-radius: var(--r-card); padding: clamp(18px, 3vw, 30px); display: grid; gap: 8px; background: #fff; box-shadow: var(--shadow-card); }
 .appt-big { background: var(--black); color: #fff; border-color: var(--black); }
@@ -263,3 +263,22 @@
   .tbl th, .tbl td { border: 0; padding: 3px 0; overflow-wrap: anywhere; }
   .tbl td::before { content: attr(data-l); display: block; font-size: 0.6875rem; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.6; margin-top: 6px; }
 }
+
+/* My bookings as an app screen: avatar header, three stats, a section switcher, then the cards. */
+.acct-avatar { flex: none; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; background: var(--black); color: #fff; font-family: var(--display); font-weight: 600; font-size: 1.4rem; }
+.acct-who { flex: 1; min-width: 0; }
+.acct-hi { color: #555; font-size: 0.875rem; font-weight: 600; }
+.acct-who h1 { font-size: clamp(1.7rem, 6vw, 2.6rem); line-height: 1; }
+.acct-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 16px; }
+.acct-stats div { padding: 14px 16px; border-radius: 20px; background: #f3f3f1; display: grid; gap: 4px; min-width: 0; }
+.acct-stats dt { font-size: 0.6875rem; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.65; font-weight: 700; }
+.acct-stats dd { font-family: var(--display); font-weight: 600; font-size: 1.5rem; line-height: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.acct-tabs { position: sticky; top: 8px; z-index: 5; display: flex; gap: 6px; padding: 6px; border-radius: 999px; background: rgba(255,255,255,0.92); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border: 1px solid var(--line-dark, rgba(0,0,0,.12)); box-shadow: 0 8px 24px -16px rgba(0,0,0,.35); overflow-x: auto; scrollbar-width: none; }
+.acct-tabs a { flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; font-weight: 600; font-size: 0.9rem; text-decoration: none; color: var(--black); }
+.acct-tabs a:hover { background: #f3f3f1; }
+.acct-tabs .acct-book { margin-left: auto; background: var(--black); color: #fff; }
+.acct-tabs .acct-book:hover { background: #222; }
+.acct-section { scroll-margin-top: 76px; }
+.hist li { align-items: flex-start; border-radius: 22px; }
+@media (min-width: 900px) { .acct-head, .acct-stats, .acct-tabs { max-width: 760px; } .acct-section { max-width: 760px; } }
+@media (max-width: 699px) { .acct-tabs .acct-book { display: none; } .acct-tabs a { flex: 1; justify-content: center; padding: 0 10px; } }

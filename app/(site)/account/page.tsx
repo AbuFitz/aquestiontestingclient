@@ -65,9 +65,19 @@ export default async function Account() {
     <div className="theme-paper">
       <div className="container" style={{ paddingBlock: 'clamp(32px, 5vw, 64px)' }}>
         <div className="acct-head">
-          <div><h1 className="display h-xl">My bookings</h1><p className="muted">{prof?.full_name ?? me?.full_name ?? viewer.email}</p></div>
-          <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}><Link href="/book" className="btn btn-primary btn-sm">Book a cut</Link><SignOut /></div>
+          <span className="acct-avatar" aria-hidden="true">{(prof?.full_name ?? me?.full_name ?? viewer.email).trim().charAt(0).toUpperCase()}</span>
+          <div className="acct-who"><p className="acct-hi">Hi, {(prof?.full_name ?? me?.full_name ?? 'there').split(' ')[0]}</p><h1 className="display h-xl">My bookings</h1></div>
+          <SignOut />
         </div>
+        <dl className="acct-stats" aria-label="Your visits">
+          <div><dt>Upcoming</dt><dd>{upcoming.length}</dd></div>
+          <div><dt>Visits</dt><dd>{rows.filter((r) => r.status === 'completed').length}</dd></div>
+          <div><dt>Next</dt><dd>{next ? `${dateTimeLabel(next.starts_at).slice(0, 3)} ${dateTimeLabel(next.starts_at).split(' at ')[1]}` : '–'}</dd></div>
+        </dl>
+        <nav className="acct-tabs" aria-label="My bookings sections">
+          <a href="#next-h">Upcoming</a><a href="#hist-h">History</a><a href="#prof-h">Profile</a>
+          <Link href="/book" className="acct-book">Book a cut</Link>
+        </nav>
 
         {viewer.role !== 'customer' && <div className="notice" style={{ marginBottom: 24 }}>You’re signed in as {viewer.role === 'owner' ? 'the owner' : 'a barber'}. <Link href="/studio">Open the studio diary</Link>. This page shows your own customer bookings.</div>}
 
