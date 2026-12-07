@@ -129,12 +129,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1025,
+                  "duration": 956,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:20:10.405Z",
+                  "startTime": "2026-12-07T09:25:39.555Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -181,12 +181,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 442,
+                  "duration": 220,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:20:11.657Z",
+                  "startTime": "2026-12-07T09:25:40.758Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -233,12 +233,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2570,
+                  "duration": 2496,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:20:12.110Z",
+                  "startTime": "2026-12-07T09:25:40.988Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -285,12 +285,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 310,
+                  "duration": 287,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:20:14.694Z",
+                  "startTime": "2026-12-07T09:25:43.494Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -337,12 +337,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 762,
+                  "duration": 899,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:20:15.012Z",
+                  "startTime": "2026-12-07T09:25:43.791Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -389,12 +389,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2286,
+                  "duration": 2232,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:20:15.784Z",
+                  "startTime": "2026-12-07T09:25:44.704Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -441,12 +441,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3983,
+                  "duration": 4045,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:20:18.082Z",
+                  "startTime": "2026-12-07T09:25:46.947Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -493,12 +493,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2501,
+                  "duration": 2569,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:20:22.077Z",
+                  "startTime": "2026-12-07T09:25:51.009Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -545,12 +545,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3495,
+                  "duration": 3846,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:20:24.589Z",
+                  "startTime": "2026-12-07T09:25:53.588Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -597,12 +597,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 7148,
+                  "duration": 7696,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:20:28.094Z",
+                  "startTime": "2026-12-07T09:25:57.447Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -649,12 +649,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 719,
+                  "duration": 799,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:20:35.260Z",
+                  "startTime": "2026-12-07T09:26:05.162Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -701,12 +701,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 634,
+                  "duration": 739,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:20:35.993Z",
+                  "startTime": "2026-12-07T09:26:05.981Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -738,7 +738,7 @@
       "specs": [
         {
           "title": "routes at 390x844",
-          "ok": false,
+          "ok": true,
           "tags": [],
           "tests": [
             {
@@ -751,53 +751,18 @@
                 {
                   "workerIndex": 0,
                   "parallelIndex": 0,
-                  "status": "failed",
-                  "duration": 37669,
-                  "error": {
-                    "message": "Error: /cookies overflows at 390px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m0\u001b[39m\nReceived:    \u001b[31m16\u001b[39m",
-                    "stack": "Error: /cookies overflows at 390px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m0\u001b[39m\nReceived:    \u001b[31m16\u001b[39m\n    at /home/user/aquestiontestingclient/tests/e2e/showcase.spec.ts:26:48",
-                    "location": {
-                      "file": "/home/user/aquestiontestingclient/tests/e2e/showcase.spec.ts",
-                      "column": 48,
-                      "line": 26
-                    },
-                    "snippet": " \u001b[90m 24 |\u001b[39m       \u001b[36mawait\u001b[39m settle(p)\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m       \u001b[36mconst\u001b[39m over \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m p\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m document\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth \u001b[33m-\u001b[39m document\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mclientWidth)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 26 |\u001b[39m       expect(over\u001b[33m,\u001b[39m \u001b[32m`${r} overflows at ${w}px`\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 27 |\u001b[39m       \u001b[36mconst\u001b[39m kinds \u001b[33m=\u001b[39m w \u001b[33m===\u001b[39m \u001b[35m320\u001b[39m \u001b[33m?\u001b[39m [\u001b[32m'fold'\u001b[39m] \u001b[33m:\u001b[39m w \u001b[33m===\u001b[39m \u001b[35m768\u001b[39m \u001b[33m?\u001b[39m [\u001b[32m'fold'\u001b[39m] \u001b[33m:\u001b[39m \u001b[33mFOLD_TOO\u001b[39m\u001b[33m.\u001b[39mhas(r) \u001b[33m?\u001b[39m [\u001b[32m'fold'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'full'\u001b[39m] \u001b[33m:\u001b[39m [\u001b[32m'full'\u001b[39m]\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m       \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m k \u001b[36mof\u001b[39m kinds) {\n \u001b[90m 29 |\u001b[39m         \u001b[36mconst\u001b[39m file \u001b[33m=\u001b[39m \u001b[32m`${DIR}/${slug(r)}-${w}-${k}.png`\u001b[39m\u001b[33m;\u001b[39m"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "/home/user/aquestiontestingclient/tests/e2e/showcase.spec.ts",
-                        "column": 48,
-                        "line": 26
-                      },
-                      "message": "Error: /cookies overflows at 390px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m0\u001b[39m\nReceived:    \u001b[31m16\u001b[39m\n\n  24 |       await settle(p);\n  25 |       const over = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);\n> 26 |       expect(over, `${r} overflows at ${w}px`).toBeLessThanOrEqual(0);\n     |                                                ^\n  27 |       const kinds = w === 320 ? ['fold'] : w === 768 ? ['fold'] : FOLD_TOO.has(r) ? ['fold', 'full'] : ['full'];\n  28 |       for (const k of kinds) {\n  29 |         const file = `${DIR}/${slug(r)}-${w}-${k}.png`;\n    at /home/user/aquestiontestingclient/tests/e2e/showcase.spec.ts:26:48"
-                    }
-                  ],
+                  "status": "passed",
+                  "duration": 24245,
+                  "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:20:36.644Z",
+                  "startTime": "2026-12-07T09:26:06.733Z",
                   "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "/home/user/aquestiontestingclient/test-results/showcase-routes-at-390x844-chromium/error-context.md"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "/home/user/aquestiontestingclient/test-results/showcase-routes-at-390x844-chromium/error-context.md"
-                    }
-                  ],
-                  "errorLocation": {
-                    "file": "/home/user/aquestiontestingclient/tests/e2e/showcase.spec.ts",
-                    "column": 48,
-                    "line": 26
-                  }
+                  "attachments": []
                 }
               ],
-              "status": "unexpected"
+              "status": "expected"
             }
           ],
           "id": "2f1ae81d15afdf42afa9-044781ff6ce4d5b9f893",
@@ -818,15 +783,15 @@
               "projectName": "chromium",
               "results": [
                 {
-                  "workerIndex": 1,
+                  "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 63659,
+                  "duration": 24068,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:21:14.990Z",
+                  "startTime": "2026-12-07T09:26:31.012Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -852,15 +817,15 @@
               "projectName": "chromium",
               "results": [
                 {
-                  "workerIndex": 1,
+                  "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 20123,
+                  "duration": 10464,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:22:18.845Z",
+                  "startTime": "2026-12-07T09:26:55.094Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -875,7 +840,7 @@
         },
         {
           "title": "routes at 320x640",
-          "ok": false,
+          "ok": true,
           "tags": [],
           "tests": [
             {
@@ -886,55 +851,20 @@
               "projectName": "chromium",
               "results": [
                 {
-                  "workerIndex": 1,
+                  "workerIndex": 0,
                   "parallelIndex": 0,
-                  "status": "failed",
-                  "duration": 28620,
-                  "error": {
-                    "message": "Error: /cookies overflows at 320px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m0\u001b[39m\nReceived:    \u001b[31m87\u001b[39m",
-                    "stack": "Error: /cookies overflows at 320px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m0\u001b[39m\nReceived:    \u001b[31m87\u001b[39m\n    at /home/user/aquestiontestingclient/tests/e2e/showcase.spec.ts:26:48",
-                    "location": {
-                      "file": "/home/user/aquestiontestingclient/tests/e2e/showcase.spec.ts",
-                      "column": 48,
-                      "line": 26
-                    },
-                    "snippet": " \u001b[90m 24 |\u001b[39m       \u001b[36mawait\u001b[39m settle(p)\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m       \u001b[36mconst\u001b[39m over \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m p\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m document\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth \u001b[33m-\u001b[39m document\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mclientWidth)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 26 |\u001b[39m       expect(over\u001b[33m,\u001b[39m \u001b[32m`${r} overflows at ${w}px`\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 27 |\u001b[39m       \u001b[36mconst\u001b[39m kinds \u001b[33m=\u001b[39m w \u001b[33m===\u001b[39m \u001b[35m320\u001b[39m \u001b[33m?\u001b[39m [\u001b[32m'fold'\u001b[39m] \u001b[33m:\u001b[39m w \u001b[33m===\u001b[39m \u001b[35m768\u001b[39m \u001b[33m?\u001b[39m [\u001b[32m'fold'\u001b[39m] \u001b[33m:\u001b[39m \u001b[33mFOLD_TOO\u001b[39m\u001b[33m.\u001b[39mhas(r) \u001b[33m?\u001b[39m [\u001b[32m'fold'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'full'\u001b[39m] \u001b[33m:\u001b[39m [\u001b[32m'full'\u001b[39m]\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m       \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m k \u001b[36mof\u001b[39m kinds) {\n \u001b[90m 29 |\u001b[39m         \u001b[36mconst\u001b[39m file \u001b[33m=\u001b[39m \u001b[32m`${DIR}/${slug(r)}-${w}-${k}.png`\u001b[39m\u001b[33m;\u001b[39m"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "/home/user/aquestiontestingclient/tests/e2e/showcase.spec.ts",
-                        "column": 48,
-                        "line": 26
-                      },
-                      "message": "Error: /cookies overflows at 320px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m0\u001b[39m\nReceived:    \u001b[31m87\u001b[39m\n\n  24 |       await settle(p);\n  25 |       const over = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);\n> 26 |       expect(over, `${r} overflows at ${w}px`).toBeLessThanOrEqual(0);\n     |                                                ^\n  27 |       const kinds = w === 320 ? ['fold'] : w === 768 ? ['fold'] : FOLD_TOO.has(r) ? ['fold', 'full'] : ['full'];\n  28 |       for (const k of kinds) {\n  29 |         const file = `${DIR}/${slug(r)}-${w}-${k}.png`;\n    at /home/user/aquestiontestingclient/tests/e2e/showcase.spec.ts:26:48"
-                    }
-                  ],
+                  "status": "passed",
+                  "duration": 22375,
+                  "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:22:38.985Z",
+                  "startTime": "2026-12-07T09:27:05.577Z",
                   "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "/home/user/aquestiontestingclient/test-results/showcase-routes-at-320x640-chromium/error-context.md"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "/home/user/aquestiontestingclient/test-results/showcase-routes-at-320x640-chromium/error-context.md"
-                    }
-                  ],
-                  "errorLocation": {
-                    "file": "/home/user/aquestiontestingclient/tests/e2e/showcase.spec.ts",
-                    "column": 48,
-                    "line": 26
-                  }
+                  "attachments": []
                 }
               ],
-              "status": "unexpected"
+              "status": "expected"
             }
           ],
           "id": "2f1ae81d15afdf42afa9-3afcd0f2b37f8c9a4a0b",
@@ -972,20 +902,29 @@
               "projectName": "chromium",
               "results": [
                 {
-                  "workerIndex": -1,
-                  "parallelIndex": -1,
-                  "status": "skipped",
-                  "duration": 0,
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 292,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T09:23:46.804Z",
-                  "annotations": [],
+                  "startTime": "2026-12-07T09:28:24.960Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
                   "attachments": []
                 }
               ],
-              "status": "skipped"
+              "status": "expected"
             }
           ],
           "id": "af31ae703e384d529953-43a1183daf84db3cc40a",
@@ -1023,15 +962,15 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 2,
+                      "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 10385,
+                      "duration": 2607,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:23:08.261Z",
+                      "startTime": "2026-12-07T09:27:28.073Z",
                       "annotations": [
                         {
                           "type": "serial",
@@ -1075,15 +1014,15 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 2,
+                      "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1293,
+                      "duration": 1358,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:23:18.835Z",
+                      "startTime": "2026-12-07T09:27:30.716Z",
                       "annotations": [
                         {
                           "type": "serial",
@@ -1135,15 +1074,15 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 2,
+                      "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 3075,
+                      "duration": 3219,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:23:20.146Z",
+                      "startTime": "2026-12-07T09:27:32.091Z",
                       "annotations": [
                         {
                           "type": "serial",
@@ -1187,15 +1126,15 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 2,
+                      "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 5878,
+                      "duration": 6229,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:23:23.243Z",
+                      "startTime": "2026-12-07T09:27:35.322Z",
                       "annotations": [
                         {
                           "type": "serial",
@@ -1239,15 +1178,15 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 2,
+                      "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2944,
+                      "duration": 3161,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:23:29.133Z",
+                      "startTime": "2026-12-07T09:27:41.564Z",
                       "annotations": [
                         {
                           "type": "serial",
@@ -1291,15 +1230,15 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 2,
+                      "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2890,
+                      "duration": 3243,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:23:32.085Z",
+                      "startTime": "2026-12-07T09:27:44.735Z",
                       "annotations": [
                         {
                           "type": "serial",
@@ -1343,15 +1282,15 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 2,
+                      "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2775,
+                      "duration": 2966,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:23:34.989Z",
+                      "startTime": "2026-12-07T09:27:47.990Z",
                       "annotations": [
                         {
                           "type": "serial",
@@ -1395,15 +1334,15 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 2,
+                      "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 4440,
+                      "duration": 4738,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:23:37.778Z",
+                      "startTime": "2026-12-07T09:27:50.972Z",
                       "annotations": [
                         {
                           "type": "serial",
@@ -1447,15 +1386,15 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 2,
+                      "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2099,
+                      "duration": 2036,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:23:42.235Z",
+                      "startTime": "2026-12-07T09:27:55.722Z",
                       "annotations": [
                         {
                           "type": "serial",
@@ -1487,7 +1426,7 @@
           "specs": [
             {
               "title": "loads without errors at 320, 390, 768 and 1440 with no horizontal overflow",
-              "ok": false,
+              "ok": true,
               "tags": [],
               "tests": [
                 {
@@ -1507,34 +1446,15 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 2,
+                      "workerIndex": 0,
                       "parallelIndex": 0,
-                      "status": "failed",
-                      "duration": 2284,
-                      "error": {
-                        "message": "Error: /cookies overflows at 320px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m0\u001b[39m\nReceived:    \u001b[31m87\u001b[39m",
-                        "stack": "Error: /cookies overflows at 320px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m0\u001b[39m\nReceived:    \u001b[31m87\u001b[39m\n    at /home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts:202:50",
-                        "location": {
-                          "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                          "column": 50,
-                          "line": 202
-                        },
-                        "snippet": " \u001b[90m 200 |\u001b[39m         expect(res\u001b[33m?.\u001b[39mstatus()\u001b[33m,\u001b[39m \u001b[32m`${r} @${w}`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m200\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 201 |\u001b[39m         \u001b[36mconst\u001b[39m over \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m p\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m document\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth \u001b[33m-\u001b[39m document\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mclientWidth)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 202 |\u001b[39m         expect(over\u001b[33m,\u001b[39m \u001b[32m`${r} overflows at ${w}px`\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 203 |\u001b[39m       }\n \u001b[90m 204 |\u001b[39m     }\n \u001b[90m 205 |\u001b[39m     expect(errors\u001b[33m,\u001b[39m errors\u001b[33m.\u001b[39mjoin(\u001b[32m'\\n'\u001b[39m))\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m"
-                      },
-                      "errors": [
-                        {
-                          "location": {
-                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                            "column": 50,
-                            "line": 202
-                          },
-                          "message": "Error: /cookies overflows at 320px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m0\u001b[39m\nReceived:    \u001b[31m87\u001b[39m\n\n  200 |         expect(res?.status(), `${r} @${w}`).toBe(200);\n  201 |         const over = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);\n> 202 |         expect(over, `${r} overflows at ${w}px`).toBeLessThanOrEqual(0);\n      |                                                  ^\n  203 |       }\n  204 |     }\n  205 |     expect(errors, errors.join('\\n')).toEqual([]);\n    at /home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts:202:50"
-                        }
-                      ],
+                      "status": "passed",
+                      "duration": 8780,
+                      "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:23:44.344Z",
+                      "startTime": "2026-12-07T09:27:57.767Z",
                       "annotations": [
                         {
                           "type": "serial",
@@ -1545,21 +1465,10 @@
                           }
                         }
                       ],
-                      "attachments": [
-                        {
-                          "name": "error-context",
-                          "contentType": "text/markdown",
-                          "path": "/home/user/aquestiontestingclient/test-results/studio-and-site-every-publ-8bdb8-with-no-horizontal-overflow-chromium/error-context.md"
-                        }
-                      ],
-                      "errorLocation": {
-                        "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
-                        "column": 50,
-                        "line": 202
-                      }
+                      "attachments": []
                     }
                   ],
-                  "status": "unexpected"
+                  "status": "expected"
                 }
               ],
               "id": "af31ae703e384d529953-88604d88714316ec4a15",
@@ -1589,20 +1498,29 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": -1,
-                      "parallelIndex": -1,
-                      "status": "skipped",
-                      "duration": 0,
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 702,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:23:46.804Z",
-                      "annotations": [],
+                      "startTime": "2026-12-07T09:28:06.561Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
+                            "line": 0,
+                            "column": 0
+                          }
+                        }
+                      ],
                       "attachments": []
                     }
                   ],
-                  "status": "skipped"
+                  "status": "expected"
                 }
               ],
               "id": "af31ae703e384d529953-8297ed25201adaabc421",
@@ -1616,7 +1534,7 @@
               "tags": [],
               "tests": [
                 {
-                  "timeout": 90000,
+                  "timeout": 240000,
                   "annotations": [
                     {
                       "type": "serial",
@@ -1632,20 +1550,29 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": -1,
-                      "parallelIndex": -1,
-                      "status": "skipped",
-                      "duration": 0,
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15656,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:23:46.804Z",
-                      "annotations": [],
+                      "startTime": "2026-12-07T09:28:07.273Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
+                            "line": 0,
+                            "column": 0
+                          }
+                        }
+                      ],
                       "attachments": []
                     }
                   ],
-                  "status": "skipped"
+                  "status": "expected"
                 }
               ],
               "id": "af31ae703e384d529953-d6c8cd9745ae246b7f67",
@@ -1675,20 +1602,29 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": -1,
-                      "parallelIndex": -1,
-                      "status": "skipped",
-                      "duration": 0,
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 692,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:23:46.804Z",
-                      "annotations": [],
+                      "startTime": "2026-12-07T09:28:22.938Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
+                            "line": 0,
+                            "column": 0
+                          }
+                        }
+                      ],
                       "attachments": []
                     }
                   ],
-                  "status": "skipped"
+                  "status": "expected"
                 }
               ],
               "id": "af31ae703e384d529953-876dc5cd035b826899b8",
@@ -1718,20 +1654,29 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": -1,
-                      "parallelIndex": -1,
-                      "status": "skipped",
-                      "duration": 0,
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1301,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-07T09:23:46.804Z",
-                      "annotations": [],
+                      "startTime": "2026-12-07T09:28:23.640Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "/home/user/aquestiontestingclient/tests/e2e/studio-and-site.spec.ts",
+                            "line": 0,
+                            "column": 0
+                          }
+                        }
+                      ],
                       "attachments": []
                     }
                   ],
-                  "status": "skipped"
+                  "status": "expected"
                 }
               ],
               "id": "af31ae703e384d529953-d97670a53893294a1767",
@@ -1746,11 +1691,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-07T09:20:07.892Z",
-    "duration": 218929.477,
-    "expected": 23,
-    "skipped": 5,
-    "unexpected": 3,
+    "startTime": "2026-12-07T09:25:37.091Z",
+    "duration": 168319.30299999999,
+    "expected": 31,
+    "skipped": 0,
+    "unexpected": 0,
     "flaky": 0
   }
 }

@@ -4,6 +4,190 @@
     {
       "route": "/",
       "role": "visitor",
+      "viewport": "390x844",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/home-390-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/home-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/about",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/about-390-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/about",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/about-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/services",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/services-390-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/services",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/services-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/team/jack",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/team-jack-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/work",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/work-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/visit",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/visit-390-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/visit",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/visit-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/contact",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/contact-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/faq",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/faq-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/book",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/book-390-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/book",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/book-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/sign-in",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/sign-in-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/links",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/links-390-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/links",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/links-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/terms",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/terms-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/booking-policy",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/booking-policy-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/privacy",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/privacy-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/cookies",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/cookies-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/accessibility",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "full page",
+      "file": "docs/showcase/pages/accessibility-390-full.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/ (menu open)",
+      "role": "visitor",
+      "viewport": "390x844",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/navigation-open-390.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/",
+      "role": "visitor",
       "viewport": "1440x900",
       "kind": "first fold",
       "file": "docs/showcase/pages/home-1440-fold.png",
@@ -343,6 +527,30 @@
       "viewport": "320x640",
       "kind": "first fold",
       "file": "docs/showcase/pages/privacy-320-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/cookies",
+      "role": "visitor",
+      "viewport": "320x640",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/cookies-320-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/accessibility",
+      "role": "visitor",
+      "viewport": "320x640",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/accessibility-320-fold.png",
+      "overflowPx": 0
+    },
+    {
+      "route": "/ (menu open)",
+      "role": "visitor",
+      "viewport": "320x640",
+      "kind": "first fold",
+      "file": "docs/showcase/pages/navigation-open-320.png",
       "overflowPx": 0
     }
   ]
