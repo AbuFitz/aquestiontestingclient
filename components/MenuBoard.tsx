@@ -35,6 +35,12 @@ export function MenuBoard({ menu, compact = false }: { menu: MenuBarber[]; compa
             <header>
               <h3 id={`menu-${b.slug}`} className="display h-lg">{b.name}</h3>
               <p className="muted">{b.bio_line}</p>
+              {active.length > 0 && (
+                <div className="menu-tile">
+                  <span className="menu-from"><small>From</small>{money(Math.min(...active.map((o) => o.price_minor)))}</span>
+                  <Link className="btn btn-primary" href={`/book?barber=${b.slug}`}>Book with {b.name.split(' ')[0]}</Link>
+                </div>
+              )}
             </header>
             {compact ? (
               <ul>{preview.map((o) => (<Row key={o.id} b={b} o={o} />))}</ul>
