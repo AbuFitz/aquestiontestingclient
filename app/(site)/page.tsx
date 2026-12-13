@@ -13,6 +13,7 @@ import { duration, money } from '@/lib/format';
 import { SocialMarquee, TikTokFollow } from '@/components/SocialMarquee';
 import { tiktok } from '@/lib/tiktok';
 
+const ig = business.social.find((x) => x.key === 'instagram')!;
 export const dynamic = 'force-dynamic';
 export const metadata: Metadata = {
   title: { absolute: 'REPHAIR Barber Studio · Barber in Hemel Hempstead, Marlowes 77' },
@@ -109,14 +110,14 @@ export default async function Home() {
           <TikTokFollow />
         </div>
         <SocialMarquee />
-        <p className="container small muted social-note">TikTok covers from {tiktok.handle}, captured {tiktok.capturedOn}; each opens the post. The Instagram cards link to the studio’s own @rephair_ account (follower count read from its public page on 7 Dec 2026); Instagram photos are not copied because the platform blocks it.</p>
+        <p className="container small muted social-note">Covers from {tiktok.handle} on TikTok and the studio’s own {ig.handle} on Instagram. Tap a tile to open it.</p>
       </section>
 
       <section className="section section-taupe" aria-labelledby="rep-h">
         <div className="container reputation">
           <p className="rep-score" aria-hidden="true">{business.reputation.rating.toFixed(1)}</p>
           <div className="rep-text">
-            <h2 id="rep-h" className="display h-lg">{business.reputation.rating.toFixed(1)} from {business.reputation.reviews} reviews on Booksy</h2>
+            <h2 id="rep-h" className="display h-lg"><span className="sr-only">Rated {business.reputation.rating.toFixed(1)} from </span>{business.reputation.reviews} reviews on Booksy</h2>
             <p>Rating shown as at {business.hours.asOf}. Read the reviews in full on Booksy.</p>
             <p><a className="link-arrow" href={business.reputation.url} target="_blank" rel="noopener noreferrer">Reviews on Booksy<span className="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">→</span></a></p>
           </div>

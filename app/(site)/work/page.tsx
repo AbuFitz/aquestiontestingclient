@@ -30,7 +30,7 @@ export default async function Work() {
         <div className="container">
           <ol className="cut-index" style={{ listStyle: 'none', padding: 0, marginTop: 0, display: 'grid', gap: 40 }}>
             {rows.map(({ c, items }) => (
-              <li key={c} style={{ display: 'block', padding: 0, border: 0 }}>
+              <li key={c} className="cut-group">
                 <h2 className="display h-lg" style={{ marginBottom: 12 }}>{CATEGORY_LABEL[c]}</h2>
                 <ul style={{ listStyle: 'none', padding: 0 }}>
                   {items.map(({ b, o }) => (

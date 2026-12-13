@@ -76,3 +76,7 @@ The first round of this exercise used unrelated stock-style photographs; that wa
 | C | **Type-led headline, inset stage, vertical thumbnails** | Strongest: black/cream/taupe type first | The stage carries three items (rear entrance, Jack's haircut, Sean's cut and beard); plate content reflows to 1:1.05 on phone | One tap on the CTA, the barber row, or the stage action | **Chosen** |
 
 **Decision:** build C (it is the Graceful stage, and each slide has a real action and real data), and take one pattern from A: a one-tap barber row (Sean, Craig, Jack, Any barber) under the CTA. Prototype defect to avoid: in C the caption bar covered the plate's own last line, so the implementation reserves the caption height inside the plate. When cleared photography exists, a slide can carry an image with per-slide desktop and mobile focal points; until then the slide is a plate, never a stand-in photo.
+
+## Social provenance (moved off the public page)
+- TikTok covers are from Jack Gunner's own account `@jackgunn3r`, captured 3 Dec 2026 (3,550 followers).
+- The `@rephair_` Instagram profile was read from its public page on 7 Dec 2026 (620 followers, 5 clips). Instagram imagery is login-walled and is not copied; the strip shows profile cards that link out.

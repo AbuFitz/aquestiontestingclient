@@ -118,7 +118,7 @@ main > .section-paper + .section-paper, main > .section-paper + .section-taupe, 
 .section-paper .link-arrow:hover { border-bottom-color: var(--taupe-deep); }
 
 label { display: block; font-weight: 600; font-size: 0.8125rem; letter-spacing: 0.04em; margin-bottom: 8px; }
-input[type='text'], input[type='email'], input[type='password'], input[type='tel'], input[type='search'], input[type='datetime-local'], input[type='date'], input[type='time'], input[type='number'], select, textarea {
+input:not([type]), input[type='text'], input[type='email'], input[type='password'], input[type='tel'], input[type='search'], input[type='datetime-local'], input[type='date'], input[type='time'], input[type='number'], select, textarea {
   width: 100%; min-height: 54px; padding: 12px 18px; background: rgba(248, 240, 232, 0.06); border: 1.5px solid var(--line-strong); border-radius: var(--r-in); color: inherit;
   transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
 }
@@ -160,10 +160,12 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline: non
 .menu-sheet { border: 0; padding: 0; width: 100%; max-width: none; height: 100dvh; max-height: none; background: var(--black); color: var(--cream); }
 .menu-sheet::backdrop { background: rgba(0, 0, 0, 0.6); }
 .menu-sheet-inner { display: flex; flex-direction: column; height: 100%; padding: 18px var(--gutter) 28px; }
-.menu-sheet-top { display: flex; justify-content: space-between; align-items: center; height: 44px; }
+.menu-sheet-top { display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 64px; }
+.menu-links a[aria-current='page'] { background: var(--cream); color: var(--black); }
 .menu-links { display: grid; margin-top: 28px; gap: 8px; }
 .menu-links a { text-decoration: none; font-family: var(--display); font-weight: 600; font-size: 2.4rem; line-height: 1.05; padding: 14px 22px; border-radius: 22px; background: rgba(248, 240, 232, 0.07); }
-.menu-sheet .btn { margin-top: auto; width: 100%; }
+.menu-sheet .menu-book { margin-top: auto; width: 100%; min-height: 58px; }
+.menu-close { min-height: 58px; min-width: 132px; padding: 0 36px; font-size: 0.875rem; }
 @media (max-width: 860px) {
   .nav { display: none; }
   .menu-toggle { display: inline-flex; }
@@ -224,3 +226,6 @@ body:has(main .theme-paper) .nav a[aria-current='page'] { background: rgba(10, 1
 body:has(main .theme-paper) .site-header .btn-primary { background: var(--black); color: #fff; border-color: var(--black); }
 body:has(main .theme-paper) .site-header .wordmark img { filter: invert(1); }
 body:has(main .theme-paper) .site-header .menu-toggle { color: var(--black); border-color: rgba(10, 10, 10, 0.25); }
+
+.social-icons { align-items: center; }
+.social-icons li { display: flex; }

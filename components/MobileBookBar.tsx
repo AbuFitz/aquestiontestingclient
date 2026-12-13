@@ -16,16 +16,19 @@ export function MobileBookBar() {
   const path = usePathname();
   if (HIDE.some((p) => path === p || path.startsWith(`${p}/`))) return null;
   return (
+    <>
+    <div className="tabbar-scrim" aria-hidden="true" />
     <nav className="tabbar" aria-label="Quick">
       {TABS.map(({ href, label, Icon, exact, primary }) => {
         const on = exact ? path === href : path.startsWith(href);
         return (
           <Link key={href} href={href} className={primary ? 'tab tab-primary' : 'tab'} aria-current={on ? 'page' : undefined}>
-            <Icon aria-hidden="true" size={primary ? 22 : 21} strokeWidth={1.9} />
+            <Icon aria-hidden="true" size={21} strokeWidth={1.9} />
             <span>{label}</span>
           </Link>
         );
       })}
     </nav>
+    </>
   );
 }

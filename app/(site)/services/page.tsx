@@ -16,7 +16,7 @@ export default async function Services() {
     <>
       <PageHero eyebrow="Services" title="Find your cut">
         <p className="lede">Choose your barber to see their full menu, prices and appointment lengths.</p>
-        <nav className="chips" aria-label="Jump to a barber" style={{ marginTop: 24 }}>
+        <nav className="chips chips-even" aria-label="Jump to a barber" style={{ marginTop: 24 }}>
           {menu.map((b) => <a key={b.id} className="chip" href={`#${b.slug}`}>{b.name}</a>)}
         </nav>
       </PageHero>
