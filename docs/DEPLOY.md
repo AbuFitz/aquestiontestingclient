@@ -28,9 +28,7 @@ for the studio diary on another device to see it.
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | its anon (publishable) key |
 | `SUPABASE_SERVICE_ROLE_KEY` | its service-role key. Server only; never `NEXT_PUBLIC_` |
 | `SITE_URL` | the deployed origin, e.g. `https://your-project.vercel.app` |
-| `DEMO_MODE` | `1` (enables `/demo` persona entry and the fixed demo clock). Keep the preview gated |
-| `PREVIEW_PASSCODE` | the passcode visitors type at `/gate` |
-| `DEMO_GATE_SECRET` | 32+ random characters; signs the gate cookie |
+| `DEMO_MODE` | `1` (enables `/demo` persona entry and the fixed demo clock). |
 | `WORDMARK_APPROVED` | `1` once the owner has approved the logo |
 
    Email is sandbox-only: there is no Mailpit on Vercel, so leave `MAILPIT_URL` unset; sign-in links come from the hosted project's auth emails.
@@ -41,7 +39,7 @@ for the studio diary on another device to see it.
 
 ## Checking
 
-`vercel logs` or the project's Runtime Logs show the real error. A 500 on `/gate` means the build or a variable is wrong;
+`vercel logs` or the project's Runtime Logs show the real error. A 500 on `/` means the build or a variable is wrong;
 "That didn't load" on `/` means the site is up but the database is unreachable or unseeded.
 
 

@@ -5,7 +5,6 @@ export const metadata: Metadata = { title: 'Cookies · REPHAIR booking preview' 
 
 // Inventory verified against the running app (see docs/showcase/storage-inventory.md). Update both together.
 const ITEMS = [
-  { name: 'rph_gate', kind: 'Cookie', by: 'This site', purpose: 'Remembers that you entered the preview access code. HttpOnly.', life: '12 hours' },
   { name: 'sb-…-auth-token', kind: 'Cookie', by: 'This site (sign-in service)', purpose: 'Keeps you signed in to My bookings or the studio. Only set after you sign in.', life: 'Up to 1 week, or until you sign out' },
   { name: 'sb-…-auth-token-code-verifier', kind: 'Cookie', by: 'This site (sign-in service)', purpose: 'Completes the emailed sign-in link securely. Only set while signing in.', life: 'Short-lived, removed when the link is used' },
   { name: 'rph_draft', kind: 'Session storage', by: 'This site', purpose: 'Keeps your service and time choices if you leave the booking page to sign in.', life: 'Until the tab is closed' },

@@ -41,4 +41,4 @@ RLS on every table. Anonymous users get availability only, through `available_sl
 
 ## Demo operation
 
-A fixed demo clock (`demo_clock.fixed_now`) makes seeds and screenshots deterministic. The preview is gated (`PREVIEW_PASSCODE`), `noindex`, kept out of sitemaps, and persona entry (`/demo`) is a server action that mints a real Supabase session for a seeded persona, only when `DEMO_MODE=1` and the gate cookie is valid. Emails are captured in `email_outbox`; nothing is delivered externally.
+A fixed demo clock (`demo_clock.fixed_now`) makes seeds and screenshots deterministic. The preview is open (no access code), `noindex`, kept out of sitemaps, and persona entry (`/demo`) is a server action that mints a real Supabase session for a seeded persona, only when `DEMO_MODE=1`. Emails are captured in `email_outbox`; nothing is delivered externally.

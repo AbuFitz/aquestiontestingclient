@@ -12,7 +12,6 @@ export default function Privacy() {
         <p>The OneSimpleSite preview uses sample customer and appointment records. If you are issued a preview login, its sign-in information is used to authenticate your access. Booking notifications are captured within the preview. Please use sample details in demo forms. Use the preview invitation contact for questions about your access or information.</p>
         <h2>What this preview stores</h2>
         <ul>
-          <li>The access code you enter to open the preview, kept as a signed cookie for 12 hours.</li>
           <li>If you sign in or book: your email address, name, optional phone number and your bookings, so My bookings and the studio diary can show them.</li>
           <li>Messages you send through the contact form, kept in the preview’s sandbox.</li>
           <li>Emails the booking system would send, rendered and kept in the sandbox. Nothing is delivered to a real inbox.</li>

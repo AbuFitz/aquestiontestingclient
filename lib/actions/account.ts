@@ -2,14 +2,12 @@
 import { z } from 'zod';
 import { revalidatePath } from 'next/cache';
 import { supabaseServer } from '@/lib/supabase/server';
-import { assertGate } from './guard';
 import type { ActionResult } from '@/lib/errors';
 
 const schema = z.object({ name: z.string().trim().min(1, 'Add your name.').max(80), phone: z.string().trim().max(30).optional() });
 
 // Profile: name and contact essentials only. Runs as the signed-in user, so RLS limits it to their own rows.
 export async function updateProfile(input: z.input<typeof schema>): Promise<ActionResult> {
-  if (!(await assertGate())) return { ok: false, code: 'preview_gate', message: 'This preview session has expired. Reload and enter the access code again.' };
   const p = schema.safeParse(input);
   if (!p.success) return { ok: false, code: 'invalid_input', message: p.error.issues[0]?.message ?? 'Check your details.' };
   const sb = await supabaseServer();

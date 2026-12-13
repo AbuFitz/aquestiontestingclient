@@ -1,22 +1,8 @@
 import { createServerClient } from '@supabase/ssr';
 import { NextResponse, type NextRequest } from 'next/server';
-import { GATE_COOKIE, gateEnabled, verifyGateToken } from '@/lib/gate';
 
-// 1) Preview gate for every page and API route. 2) Keep the Supabase session fresh (refreshed tokens are written back to cookies).
+// Keep the Supabase session fresh (refreshed tokens are written back to cookies).
 export async function proxy(req: NextRequest) {
-  const { pathname, search } = req.nextUrl;
-
-  if (gateEnabled() && pathname !== '/gate' && pathname !== '/robots.txt') {
-    const ok = await verifyGateToken(req.cookies.get(GATE_COOKIE)?.value);
-    if (!ok) {
-      if (pathname.startsWith('/api/')) return NextResponse.json({ error: 'preview_gate' }, { status: 401 });
-      const url = req.nextUrl.clone();
-      url.pathname = '/gate';
-      url.search = `?next=${encodeURIComponent(pathname + search)}`;
-      return NextResponse.redirect(url);
-    }
-  }
-
   let res = NextResponse.next({ request: req });
   // Without Supabase configured (a fresh Vercel project, say) the session refresh is skipped instead of throwing a bare
   // "Internal Server Error" for every route; pages then show their own "That didn't load" state.

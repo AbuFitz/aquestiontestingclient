@@ -256,18 +256,4 @@ test.describe('every public route', () => {
   });
 });
 
-test('the preview gate: no passcode means no site, no API and no writes', async ({ browser }) => {
-  const ctx = await browser.newContext();
-  const p = await ctx.newPage();
-  await p.goto('/');
-  await expect(p).toHaveURL(/\/gate/);
-  const api = await p.request.get('/api/availability?family=haircut&from=2026-12-04&to=2026-12-04', { maxRedirects: 0 });
-  expect([307, 308, 401, 403]).toContain(api.status());
-  const robots = await (await p.request.get('/robots.txt')).text();
-  expect(robots).toContain('Disallow: /');
-  const home = await p.request.get('/gate');
-  expect(home.headers()['x-robots-tag']).toContain('noindex');
-  await ctx.close();
-});
-
 void alert;

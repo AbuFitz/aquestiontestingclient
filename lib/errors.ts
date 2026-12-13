@@ -25,7 +25,6 @@ const MESSAGES: Record<string, string> = {
   invalid_input: 'Something in that request wasn’t valid. Check the details and try again.',
   name_required: 'Add the customer’s name.',
   idempotency_key_required: 'Please try again.',
-  preview_gate: 'This preview session has expired. Reload the page and enter the access code again.',
 };
 
 export function friendly(message: string | undefined | null) {

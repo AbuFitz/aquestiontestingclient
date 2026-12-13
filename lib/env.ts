@@ -11,8 +11,6 @@ export const env = {
   hasServiceKey: () => !!process.env.SUPABASE_SERVICE_ROLE_KEY,
   siteUrl: () => process.env.SITE_URL ?? 'http://localhost:3100',
   demoMode: () => process.env.DEMO_MODE === '1',
-  passcode: () => process.env.PREVIEW_PASSCODE ?? '',
-  gateSecret: () => process.env.DEMO_GATE_SECRET ?? '',
   mailpitUrl: () => process.env.MAILPIT_URL ?? '',
   wordmarkApproved: () => process.env.WORDMARK_APPROVED === '1',
 };

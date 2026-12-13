@@ -1,7 +1,6 @@
 'use server';
 import { z } from 'zod';
 import { supabaseServer } from '@/lib/supabase/server';
-import { assertGate } from './guard';
 import { friendly, type ActionResult } from '@/lib/errors';
 import { processOutbox } from '@/lib/email/outbox';
 import { env } from '@/lib/env';
@@ -16,7 +15,6 @@ const bookSchema = z.object({
 });
 
 export async function bookAction(input: z.input<typeof bookSchema>): Promise<ActionResult<{ reference: string }>> {
-  if (!(await assertGate())) return { ok: false, ...friendly('preview_gate'), code: 'preview_gate' };
   const parsed = bookSchema.safeParse(input);
   if (!parsed.success) return { ok: false, ...friendly('invalid_input'), code: 'invalid_input' };
   const v = parsed.data;
@@ -31,7 +29,6 @@ export async function bookAction(input: z.input<typeof bookSchema>): Promise<Act
 }
 
 export async function sendSignInLink(emailRaw: string, next: string): Promise<ActionResult> {
-  if (!(await assertGate())) return { ok: false, ...friendly('preview_gate'), code: 'preview_gate' };
   const email = z.string().trim().toLowerCase().email().max(254).safeParse(emailRaw);
   if (!email.success) return { ok: false, code: 'invalid_email', message: 'Enter a valid email address.' };
   const safeNext = next.startsWith('/') && !next.startsWith('//') ? next : '/account';
@@ -51,7 +48,6 @@ export async function signOutAction() {
 
 const moveSchema = z.object({ id: z.string().uuid(), start: z.string().datetime({ offset: true }), reason: z.string().max(300).optional() });
 export async function rescheduleAction(input: z.input<typeof moveSchema>): Promise<ActionResult<{ outcome: 'rescheduled' | 'review_requested' }>> {
-  if (!(await assertGate())) return { ok: false, ...friendly('preview_gate'), code: 'preview_gate' };
   const p = moveSchema.safeParse(input);
   if (!p.success) return { ok: false, ...friendly('invalid_input'), code: 'invalid_input' };
   const sb = await supabaseServer();
@@ -63,7 +59,6 @@ export async function rescheduleAction(input: z.input<typeof moveSchema>): Promi
 
 const cancelSchema = z.object({ id: z.string().uuid(), reason: z.string().max(300).optional(), waive: z.boolean().optional(), waiveReason: z.string().max(300).optional() });
 export async function cancelAction(input: z.input<typeof cancelSchema>): Promise<ActionResult<{ fee: number }>> {
-  if (!(await assertGate())) return { ok: false, ...friendly('preview_gate'), code: 'preview_gate' };
   const p = cancelSchema.safeParse(input);
   if (!p.success) return { ok: false, ...friendly('invalid_input'), code: 'invalid_input' };
   const sb = await supabaseServer();

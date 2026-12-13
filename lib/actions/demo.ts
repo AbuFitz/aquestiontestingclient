@@ -4,12 +4,11 @@ import { revalidatePath } from 'next/cache';
 import personas from '@/lib/demo/personas.json';
 import { env } from '@/lib/env';
 import { supabaseAdmin, supabaseServer } from '@/lib/supabase/server';
-import { assertGate } from './guard';
 import { processOutbox } from '@/lib/email/outbox';
 import { CLOCK_PRESETS } from '@/lib/demo/clock-presets';
 
 // Demo-only: gated, and a hard no-op unless DEMO_MODE=1. Role choice here never grants production access.
-async function allowed() { return env.demoMode() && (await assertGate()); }
+async function allowed() { return env.demoMode(); }
 
 export async function enterAs(formData: FormData) {
   if (!(await allowed())) redirect('/');

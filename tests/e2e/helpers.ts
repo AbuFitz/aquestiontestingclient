@@ -1,7 +1,6 @@
 import { expect, type Browser, type BrowserContext, type Page } from '@playwright/test';
 import pg from 'pg';
 
-export const PASSCODE = process.env.PREVIEW_PASSCODE ?? 'rephair-demo';
 export const MAILPIT = process.env.MAILPIT_URL ?? 'http://127.0.0.1:54324';
 export const FRI = '2026-12-04';
 export const PHONE = { width: 390, height: 844 };
@@ -10,10 +9,7 @@ export const DESKTOP = { width: 1440, height: 900 };
 export async function newVisitor(browser: Browser, viewport = PHONE): Promise<{ ctx: BrowserContext; page: Page }> {
   const ctx = await browser.newContext({ viewport, isMobile: viewport.width < 700, hasTouch: viewport.width < 700, deviceScaleFactor: 1 });
   const page = await ctx.newPage();
-  await page.goto('/gate');
-  await page.fill('#passcode', PASSCODE);
-  await page.click('button[type=submit]');
-  await page.waitForURL('/');
+  await page.goto('/');
   return { ctx, page };
 }
 

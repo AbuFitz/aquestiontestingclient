@@ -4,7 +4,6 @@ Measured with Playwright against the production build on 2026-12-03: gate passed
 
 | Item | Kind | Purpose | Lifetime | Notes |
 | --- | --- | --- | --- | --- |
-| `rph_gate` | Cookie, HttpOnly, SameSite=Lax, Secure | Preview passcode gate (preview only, not on the live site) | 12 hours | Signed with `jose`; absent when `PREVIEW_PASSCODE` is unset |
 | `sb-<project>-auth-token` | Cookie (set by `@supabase/ssr`) | Keeps a customer or staff member signed in | Session refresh | Appears only after sign-in by emailed link. Not seen for signed-out visitors. Name verified by design (library default); not re-measured after sign-in |
 | `rph_draft` | `sessionStorage` | Holds the booking choices if a slot is taken, so they are not retyped | Tab session | Cleared on completion; no personal data beyond what the customer typed into that form |
 | localStorage | none | | | Empty |

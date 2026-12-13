@@ -2,7 +2,6 @@
 import { z } from 'zod';
 import { env } from '@/lib/env';
 import { supabaseAdmin } from '@/lib/supabase/server';
-import { assertGate } from './guard';
 import type { ActionResult } from '@/lib/errors';
 
 const schema = z.object({
@@ -14,7 +13,6 @@ const schema = z.object({
 
 // Preview contact form: the message is stored in the sandbox only (visible to the owner in the studio). Nothing is emailed.
 export async function contactAction(input: z.input<typeof schema>): Promise<ActionResult> {
-  if (!(await assertGate())) return { ok: false, code: 'preview_gate', message: 'This preview session has expired. Reload the page and enter the access code again.' };
   const p = schema.safeParse(input);
   if (!p.success) return { ok: false, code: 'invalid_input', message: p.error.issues[0]?.message ?? 'Check your details.' };
   if (p.data.website) return { ok: true }; // silently drop bots

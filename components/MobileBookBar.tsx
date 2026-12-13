@@ -4,7 +4,7 @@ import { usePathname } from 'next/navigation';
 import { CalendarCheck, House, MapPin, Scissors, UserRound } from 'lucide-react';
 
 // Phone tab bar: the way people already move around apps. Book is the centre action. Hidden inside the booking flow, which has its own steps.
-const HIDE = ['/book', '/booking', '/sign-in', '/gate', '/demo', '/studio'];
+const HIDE = ['/book', '/booking', '/sign-in', '/demo', '/studio'];
 const TABS = [
   { href: '/', label: 'Home', Icon: House, exact: true },
   { href: '/services', label: 'Prices', Icon: Scissors },
