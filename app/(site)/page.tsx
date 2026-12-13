@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Hero, type HeroSlide } from '@/components/hero/Hero';
 import { MenuBoard } from '@/components/MenuBoard';
-import { TeamRows } from '@/components/TeamRows';
 import { Directions } from '@/components/Directions';
 import { ChairsBoard } from '@/components/ChairsBoard';
 import { Faq } from '@/components/Faq';
@@ -83,20 +82,11 @@ export default async function Home() {
       <section className="section section-paper" aria-labelledby="menu-h">
         <div className="container">
           <div className="section-head">
-            <h2 id="menu-h" className="display h-xl">Choose your barber</h2>
-            <p className="lede">Each barber has their own menu. See the price and the length of your appointment before you book.</p>
+            <h2 id="menu-h" className="display h-xl">Prices &amp; barbers</h2>
+            <p className="lede">Each barber has their own menu, so you see the price and the length before you book.</p>
           </div>
           <MenuBoard menu={menu} compact />
           <p style={{ marginTop: 36 }}><Link href="/services" className="link-arrow">See every service and price <span aria-hidden="true">→</span></Link></p>
-        </div>
-      </section>
-
-      <section className="section" aria-labelledby="team-h">
-        <div className="container">
-          <div className="section-head">
-            <h2 id="team-h" className="display h-xl">The team</h2>
-          </div>
-          <TeamRows menu={menu} next={next} now={now} />
         </div>
       </section>
 
@@ -105,7 +95,7 @@ export default async function Home() {
           <div>
             <p className="eyebrow">From the chair</p>
             <h2 id="tt-h" className="display h-xl">Jack on TikTok</h2>
-            <p className="lede" style={{ marginTop: 14 }}>The studio, the fit-out and the cuts, from {tiktok.displayName}’s own account. {tiktok.followers} followers.</p>
+            <p className="lede" style={{ marginTop: 14 }}>The studio, the fit-out and the cuts, from {tiktok.displayName}’s own account.</p>
           </div>
           <TikTokFollow />
         </div>
@@ -114,12 +104,19 @@ export default async function Home() {
       </section>
 
       <section className="section section-taupe" aria-labelledby="rep-h">
-        <div className="container reputation">
-          <p className="rep-score" aria-hidden="true">{business.reputation.rating.toFixed(1)}</p>
-          <div className="rep-text">
-            <h2 id="rep-h" className="display h-lg"><span className="sr-only">Rated {business.reputation.rating.toFixed(1)} from </span>{business.reputation.reviews} reviews on Booksy</h2>
-            <p>Rating shown as at {business.hours.asOf}. Read the reviews in full on Booksy.</p>
-            <p><a className="link-arrow" href={business.reputation.url} target="_blank" rel="noopener noreferrer">Reviews on Booksy<span className="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">→</span></a></p>
+        <div className="container">
+          <div className="rep-card">
+            <div className="rep-main">
+              <p className="eyebrow">Booksy</p>
+              <h2 id="rep-h" className="display h-lg">Rated {business.reputation.rating.toFixed(1)} by clients</h2>
+              <p className="rep-stars" aria-hidden="true">★★★★★</p>
+              <p>Rating as at {business.hours.asOf}. Read every review in full on Booksy.</p>
+            </div>
+            <ul className="rep-stats" aria-label="Booksy rating at a glance">
+              <li><strong>{business.reputation.rating.toFixed(1)}</strong><span>out of 5</span></li>
+              <li><strong>{business.reputation.reviews}</strong><span>reviews</span></li>
+            </ul>
+            <a className="btn btn-primary rep-cta" href={business.reputation.url} target="_blank" rel="noopener noreferrer">Read reviews<span className="sr-only"> on Booksy (opens in a new tab)</span></a>
           </div>
         </div>
       </section>

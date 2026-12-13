@@ -8,7 +8,6 @@ export const tiktok = {
   displayName: 'Jack Gunner',
   profileUrl: 'https://www.tiktok.com/@jackgunn3r',
   bio: 'Barber · Co-Founder @rephair_ · Hemel Hempstead',
-  followers: '3,550',
   likes: '80.8K',
   capturedOn: '3 Dec 2026',
 } as const;

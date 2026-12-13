@@ -8,6 +8,8 @@ import { processOutbox } from '@/lib/email/outbox';
 import { CLOCK_PRESETS } from '@/lib/demo/clock-presets';
 
 // Demo-only: gated, and a hard no-op unless DEMO_MODE=1. Role choice here never grants production access.
+// Published on purpose: the preview is an open demo of synthetic accounts on a reserved .test domain.
+const DEMO_PASSWORD = 'rephair-demo-login';
 async function allowed() { return env.demoMode(); }
 
 export async function enterAs(formData: FormData) {
@@ -15,13 +17,18 @@ export async function enterAs(formData: FormData) {
   const key = String(formData.get('persona') ?? '');
   const p = personas.personas.find((x) => x.key === key);
   if (!p) redirect('/demo');
-  if (!env.hasServiceKey()) redirect('/demo?error=nokey');
   const sb = await supabaseServer();
   await sb.auth.signOut();
-  const { data, error } = await supabaseAdmin().auth.admin.generateLink({ type: 'magiclink', email: p.email });
-  if (error || !data.properties?.hashed_token) redirect('/demo?error=1');
-  const { error: e2 } = await sb.auth.verifyOtp({ token_hash: data.properties.hashed_token, type: 'magiclink' });
-  if (e2) redirect('/demo?error=1');
+  if (env.hasServiceKey()) {
+    const { data, error } = await supabaseAdmin().auth.admin.generateLink({ type: 'magiclink', email: p.email });
+    if (error || !data.properties?.hashed_token) redirect('/demo?error=1');
+    const { error: e2 } = await sb.auth.verifyOtp({ token_hash: data.properties.hashed_token, type: 'magiclink' });
+    if (e2) redirect('/demo?error=1');
+  } else {
+    // Open demo without the service-role key: the six synthetic personas share a published demo password.
+    const { error } = await sb.auth.signInWithPassword({ email: p.email, password: DEMO_PASSWORD });
+    if (error) redirect('/demo?error=1');
+  }
   redirect(p.lands);
 }
 

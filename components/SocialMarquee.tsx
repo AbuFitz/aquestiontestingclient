@@ -11,7 +11,7 @@ import { tiktok, tiktokTiles, tiktokUrl } from '@/lib/tiktok';
 // linking to the profile (individual reel URLs are not exposed to logged-out visitors), interleaved with Jack's TikTok covers
 // and one profile card. Alt text describes only what is visible in each frame.
 const ig = business.social.find((x) => x.key === 'instagram')!;
-const IG_STATS = { followers: '621', bio: 'REPHAIR YOUR IMAGE', clips: '5 clips' };
+const IG_STATS = { bio: 'REPHAIR YOUR IMAGE' };
 const IG_REELS = [
   { file: 'ig-1.jpg', alt: 'Close skin fade on a seated client, shot from above in the REPHAIR studio' },
   { file: 'ig-2.jpg', alt: 'Side profile of a textured taper in front of the REPHAIR Barber Studio wall sign' },
@@ -43,9 +43,9 @@ export function SocialMarquee() {
               </a>
             ) : it.kind === 'ig' ? (
               <a key={`ig${it.n}`} className="marquee__item marquee__ig" href={ig.url} target="_blank" rel="noopener noreferrer" tabIndex={pass === 2 ? -1 : undefined}
-                aria-label={`${business.brand} on Instagram, ${ig.handle}, ${IG_STATS.followers} followers. Opens Instagram in a new tab`}>
+                aria-label={`${business.brand} on Instagram, ${ig.handle}. Opens Instagram in a new tab`}>
                 <span className="marquee__badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d={siInstagram.path} /></svg></span>
-                <span className="ig-body" aria-hidden="true"><strong>{ig.handle}</strong><span>{IG_STATS.bio}</span><span>{IG_STATS.followers} followers · {IG_STATS.clips}</span><em>Open Instagram →</em></span>
+                <span className="ig-body" aria-hidden="true"><strong>{ig.handle}</strong><span>{IG_STATS.bio}</span><span>Reels from the studio</span><em>Open Instagram →</em></span>
               </a>
             ) : (() => { const t = it.t; return (
               <a

@@ -6,6 +6,8 @@ import { SignInPanel } from '@/components/account/SignInPanel';
 import { Wordmark } from '@/components/Wordmark';
 import { getViewer } from '@/lib/viewer';
 import { env } from '@/lib/env';
+import personas from '@/lib/demo/personas.json';
+import { enterAs } from '@/lib/actions/demo';
 import { dbAvailable } from '@/lib/clock';
 import { OfflineNotice } from '@/components/OfflineNotice';
 
@@ -32,6 +34,19 @@ export default async function SignIn({ searchParams }: { searchParams: Promise<{
           <div className="signin-card">
             {error === 'link' && <div className="notice notice-bad" role="alert" style={{ marginBottom: 20 }}><strong>That sign-in link has expired or was already used.</strong> Request a new one below.</div>}
             <SignInPanel next={safe} demoMailbox={env.demoMode() && env.mailpitUrl() ? env.mailpitUrl() : null} />
+            {env.demoMode() && (
+              <section className="signin-demo" aria-labelledby="demo-h">
+                <h2 id="demo-h" className="signin-demo-h">Open demo: jump in as anyone</h2>
+                <p className="small muted">Sample accounts, no password needed. Customers see My bookings; staff see the studio.</p>
+                <form action={enterAs} className="signin-demo-grid">
+                  {personas.personas.map((x) => (
+                    <button key={x.key} name="persona" value={x.key} type="submit" className="signin-demo-btn">
+                      <span>{x.label}</span><small>{x.role === 'customer' ? 'My bookings' : x.role === 'owner' ? 'Whole studio' : 'Own diary'}</small>
+                    </button>
+                  ))}
+                </form>
+              </section>
+            )}
             <p className="signin-legal small muted"><Link href="/privacy">Privacy</Link> · <Link href="/terms">Terms</Link> · <Link href="/booking-policy">Booking policy</Link></p>
           </div>
         </div>

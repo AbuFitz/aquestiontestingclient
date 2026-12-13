@@ -66,7 +66,7 @@ export default async function Links() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/assets/tiktok/building.jpg" alt="" width={46} height={64} />
           </span>
-          <span><strong>Jack on TikTok</strong><small>Barber and co-founder · {tiktok.followers} followers</small></span>
+          <span><strong>Jack on TikTok</strong><small>Barber and co-founder</small></span>
           <ChevronRight className="go" aria-hidden="true" />
           <span className="sr-only">(opens in a new tab)</span>
         </a>

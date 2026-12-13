@@ -29,7 +29,7 @@ export function MenuBoard({ menu, compact = false }: { menu: MenuBarber[]; compa
     <div className={`menu-board ${compact ? 'is-compact' : ''}`}>
       {menu.map((b) => {
         const active = b.offerings.filter((o) => o.status === 'active');
-        const preview = active.filter((o) => o.category !== 'age_banded').slice(0, 5);
+        const preview = active.filter((o) => o.category !== 'age_banded').slice(0, 3);
         return (
           <section key={b.id} id={b.slug} className="menu-col" aria-labelledby={`menu-${b.slug}`}>
             <header>
