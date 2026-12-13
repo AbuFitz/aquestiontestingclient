@@ -18,8 +18,8 @@ test.describe('hero mosaic', () => {
     await p.waitForLoadState('networkidle');
     const hero = p.getByRole('group', { name: 'At REPHAIR' });
     await expect(hero).toBeVisible();
-    await expect(hero.getByText('Haircut with Jack').first()).toBeVisible();
-    await expect(hero.getByRole('link', { name: /Book this cut/ })).toHaveAttribute('href', /\/book\?barber=jack&service=haircut/);
+    await expect(hero.getByText('Cuts and fades').first()).toBeVisible();
+    await expect(hero.getByRole('link', { name: /Choose your barber/ })).toHaveAttribute('href', /#menu-h/);
     // nothing rotates, nothing to pause
     await expect(p.getByRole('button', { name: /pause|play/i })).toHaveCount(0);
     await expect(p.locator('[aria-roledescription="carousel"]')).toHaveCount(0);

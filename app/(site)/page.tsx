@@ -3,12 +3,9 @@ import Link from 'next/link';
 import { Hero, type HeroSlide } from '@/components/hero/Hero';
 import { MenuBoard } from '@/components/MenuBoard';
 import { Directions } from '@/components/Directions';
-import { ChairsBoard } from '@/components/ChairsBoard';
 import { Faq } from '@/components/Faq';
 import { addressFull, business } from '@/lib/business';
-import { getMenu, nextFreeByBarber, bookHref } from '@/lib/menu';
-import { appNow, whenLabel } from '@/lib/clock';
-import { duration, money } from '@/lib/format';
+import { getMenu } from '@/lib/menu';
 import { SocialMarquee, TikTokFollow } from '@/components/SocialMarquee';
 import { tiktok } from '@/lib/tiktok';
 
@@ -20,24 +17,16 @@ export const metadata: Metadata = {
 };
 
 export default async function Home() {
-  const [menu, now] = await Promise.all([getMenu(), appNow()]);
-  const next = await nextFreeByBarber(menu);
-  const find = (b: string, s: string) => {
-    const bar = menu.find((x) => x.slug === b)!;
-    return { bar, off: bar.offerings.find((o) => o.slug === s)! };
-  };
-  const jack = find('jack', 'haircut');
-  const nextOf = (b: string) => (next[b] ? whenLabel(next[b]!, now) : null);
+  const menu = await getMenu();
 
   const slides: HeroSlide[] = [
     {
       key: 'haircut',
-      thumb: { label: 'Haircut with Jack', sub: `${money(jack.off.price_minor)} · ${duration(jack.off.duration_min!)}` },
-      caption: { title: 'Haircut with Jack', meta: `${money(jack.off.price_minor)} · ${duration(jack.off.duration_min!)}${nextOf('jack') ? ` · next free ${nextOf('jack')}` : ''}` },
-      action: { label: 'Book this cut', href: bookHref('jack', 'haircut') },
+      thumb: { label: 'Cuts and fades', sub: 'With Sean, Craig or Jack' },
+      caption: { title: 'Cuts and fades', meta: 'With Sean, Craig or Jack' },
+      action: { label: 'Choose your barber', href: '#menu-h' },
       image: { src: '/assets/rephair/cut-jack.jpg', alt: 'A fresh haircut seen from the side, the client wearing a REPHAIR cape', position: '50% 30%' },
-      chip: `${money(jack.off.price_minor)} · ${duration(jack.off.duration_min!)}`,
-      announce: `Slide 1 of 3: Haircut with Jack, ${money(jack.off.price_minor)}, ${jack.off.duration_min} minutes. Book this cut.`,
+      announce: 'Slide 1 of 3: Cuts and fades with Sean, Craig or Jack. Book a cut.',
     },
     {
       key: 'studio',
@@ -68,11 +57,9 @@ export default async function Home() {
               <Link href="/book" className="btn btn-primary">Book a cut</Link>
               <Link href="/services" className="btn btn-ghost">Prices &amp; barbers</Link>
             </div>
-            <ChairsBoard menu={menu} next={next} now={now} />
             <ul className="hero-proof" aria-label="At a glance">
               <li>{business.reputation.rating.toFixed(1)} · {business.reputation.reviews} reviews on Booksy</li>
               <li>Walk-ins welcome, appointments advised</li>
-              <li>Rear entrance, Marlowes 77</li>
             </ul>
           </div>
           <Hero slides={slides} />

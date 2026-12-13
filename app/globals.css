@@ -173,7 +173,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline: non
   :root { --header-h: 58px; }
 }
 .header-actions { display: flex; gap: 8px; align-items: center; }
-@media (min-width: 861px) { .header-actions .menu-toggle, .header-actions .btn-mobile { display: none; } }
+@media (min-width: 861px) { .header-actions { display: none; } }
 @media (max-width: 860px) { .header-actions .btn { min-height: 42px; padding: 0 16px; font-size: 0.7rem; white-space: nowrap; } .wordmark img { height: 28px; } }
 
 .site-footer { margin: 12px clamp(8px, 1.4vw, 20px) 0; padding-block: 64px 36px; background: var(--ink); border-radius: var(--r-sheet) var(--r-sheet) 0 0; }
@@ -229,3 +229,4 @@ body:has(main .theme-paper) .site-header .menu-toggle { color: var(--black); bor
 
 .social-icons { align-items: center; }
 .social-icons li { display: flex; }
+.footer-grid .social-icons li + li { margin-top: 0; }
