@@ -51,7 +51,7 @@
 .ap::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: var(--black); }
 .ap b { font-weight: 700; }
 .ap span { display: block; opacity: 0.72; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.ap-short { white-space: nowrap; text-overflow: ellipsis; display: flex; align-items: center; gap: 6px; padding-block: 0; }
+.ap-short { white-space: nowrap; text-overflow: ellipsis; display: flex; align-items: center; gap: 6px; padding-block: 0; font-size: 0.78rem; line-height: 1; border-radius: 9px; }
 .ap-short span { display: inline; flex: 1; min-width: 0; }
 .ap-completed { background: #f1f1f1; border-color: rgba(10, 10, 10, 0.25); color: #333; }
 .ap-completed::before { background: #9a9a9a; }
@@ -205,8 +205,18 @@ a.ag:hover { background: #f1f1f1; }
   .studio-filters .seg a { flex: 1 0 auto; justify-content: center; padding: 0 16px; }
   .studio-add { margin-left: 0; width: 100%; display: grid; grid-template-columns: 1fr 1fr; }
   .studio-add .btn { width: 100%; }
-  .counts { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x proximity; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); scrollbar-width: none; }
-  .counts::-webkit-scrollbar { display: none; }
-  .counts div { flex: 0 0 132px; scroll-snap-align: start; }
+  .counts { grid-template-columns: 1fr 1fr; }
+  .counts div:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 @media (min-width: 1180px) { .stat-grid { grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; } }
+
+@media (max-width: 699px) {
+  .rows-stack, .rows-stack tbody, .rows-stack tr, .rows-stack th, .rows-stack td { display: block; }
+  .rows-stack { background: transparent; box-shadow: none; border-radius: 0; }
+  .rows-stack thead { display: none; }
+  .rows-stack tr { background: #fff; border: 1px solid var(--line-dark); border-radius: 22px; padding: 14px 18px; margin-bottom: 10px; box-shadow: var(--shadow-card); }
+  .rows-stack th, .rows-stack td { border: 0; padding: 4px 0; background: transparent; }
+  .rows-stack td[data-l] { display: flex; justify-content: space-between; gap: 16px; text-align: right; }
+  .rows-stack td[data-l]::before { content: attr(data-l); font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.6; font-weight: 700; text-align: left; padding-top: 3px; flex: none; }
+}
+.check { display: flex; align-items: center; gap: 10px; margin-block: 14px 10px; min-height: 32px; }

@@ -28,7 +28,7 @@ export default async function Customers({ searchParams }: { searchParams: Promis
       </form>
       {rows.length === 0 ? <p className="muted empty-line">No customers match.</p> : (
         <div style={{ overflowX: 'auto' }}>
-          <table className="rows">
+          <table className="rows rows-stack">
             <caption className="sr-only">Customers</caption>
             <thead><tr><th scope="col">Name</th><th scope="col">Contact</th><th scope="col">Booked how</th><th scope="col">Visits</th><th scope="col">Last</th></tr></thead>
             <tbody>
@@ -38,10 +38,10 @@ export default async function Customers({ searchParams }: { searchParams: Promis
                 return (
                   <tr key={c.id}>
                     <th scope="row" style={{ opacity: 1, textTransform: 'none', letterSpacing: 0, fontSize: '1rem' }}><Link href={`/studio/customers/${c.id}`}>{c.full_name}</Link></th>
-                    <td>{c.email ?? <span className="muted">no email</span>}<br /><span className="small muted">{c.phone ?? ''}</span></td>
-                    <td>{c.kind === 'account' ? 'Account' : c.kind === 'phone' ? 'Phone' : 'Walk-in'}</td>
-                    <td>{done}</td>
-                    <td>{last ? dateTimeLabel(last) : '—'}</td>
+                    <td data-l="Contact"><span>{c.email ?? <span className="muted">no email</span>}<br /><span className="small muted">{c.phone ?? ''}</span></span></td>
+                    <td data-l="Booked how">{c.kind === 'account' ? 'Account' : c.kind === 'phone' ? 'Phone' : 'Walk-in'}</td>
+                    <td data-l="Visits">{done}</td>
+                    <td data-l="Last">{last ? dateTimeLabel(last) : '—'}</td>
                   </tr>
                 );
               })}

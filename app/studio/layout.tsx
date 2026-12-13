@@ -15,7 +15,7 @@ export default async function StudioLayout({ children }: { children: React.React
   const initials = (v?.name ?? v?.email ?? '?').split(/\s+/).map((s) => s[0]).slice(0, 2).join('').toUpperCase();
   return (
     <div className={`studio theme-paper${staff ? ' studio-app' : ''}`}>
-      <div className="preview-bar" role="note">OneSimpleSite concept preview · sample data · no real customers · <Link href="/terms">Terms</Link></div>
+      <div className="preview-bar" role="note">OneSimpleSite concept preview · sample data · <Link href="/terms">Terms</Link></div>
       {staff && (
         <aside className="studio-side">
           <div className="studio-side-top"><Wordmark onLight /><span className="studio-tag">Studio</span></div>

@@ -9,7 +9,7 @@ type Props = {
   from: number; to: number; href: (ref: string) => string; selected?: string; closed: boolean;
 };
 
-const PX = 1.15; // pixels per minute
+const PX = 1.5; // pixels per minute
 
 const who = (a: DiaryAppt) => a.customers?.full_name ?? 'Customer';
 
@@ -53,7 +53,7 @@ export function DayGrid({ day, cols, appts, blocks, off, periods, from, to, href
               {appts.filter((a) => a.barber_id === c.id && a.status !== 'cancelled').map((a) => {
                 const s = Math.max(minutesOfDay(a.starts_at), from), e = Math.min(minutesOfDay(a.ends_at) || to, to);
                 return (
-                  <Link key={a.id} href={href(a.reference)} scroll={false} className={`ap ap-${a.status}${selected === a.reference ? ' is-on' : ''}${(e - s) * PX < 50 ? ' ap-short' : ''}`} style={{ top: (s - from) * PX, height: Math.max((e - s) * PX - 2, 32) }}
+                  <Link key={a.id} href={href(a.reference)} scroll={false} className={`ap ap-${a.status}${selected === a.reference ? ' is-on' : ''}${(e - s) * PX < 50 ? ' ap-short' : ''}`} style={{ top: (s - from) * PX, height: Math.max((e - s) * PX - 2, 22) }}
                     aria-label={`${timeLabel(a.starts_at)}, ${a.service_name}, ${who(a)}, ${statusLabel(a.status)}`}>
                     <b>{timeLabel(a.starts_at)}</b> {who(a)}<span>{a.service_name}{a.late_review_to ? ' · request to move' : ''}</span>
                   </Link>
