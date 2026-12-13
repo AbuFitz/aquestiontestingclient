@@ -8,6 +8,8 @@ import { renderEmail, type EmailKey, type EmailPayload } from './render';
 // Rows are written by the booking functions in the same transaction as the booking change, so a message exists if and only if
 // the change committed; this worker only renders and captures. Safe to run repeatedly (rows move queued -> captured once).
 export async function processOutbox(limit = 25) {
+  // Without the service-role key the sandbox cannot render captured emails. A booking must still succeed, so do nothing.
+  if (!env.hasServiceKey()) return 0;
   const sb = supabaseAdmin();
   const now = await appNow();
   const { data: due } = await sb.from('email_outbox').select('*').eq('status', 'queued').lte('send_after', now.toISOString()).order('created_at').limit(limit);

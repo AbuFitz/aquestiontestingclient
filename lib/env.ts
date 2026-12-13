@@ -8,6 +8,7 @@ export const env = {
   supabaseUrl: () => required('NEXT_PUBLIC_SUPABASE_URL'),
   anonKey: () => required('NEXT_PUBLIC_SUPABASE_ANON_KEY'),
   serviceKey: () => required('SUPABASE_SERVICE_ROLE_KEY'),
+  hasServiceKey: () => !!process.env.SUPABASE_SERVICE_ROLE_KEY,
   siteUrl: () => process.env.SITE_URL ?? 'http://localhost:3100',
   demoMode: () => process.env.DEMO_MODE === '1',
   passcode: () => process.env.PREVIEW_PASSCODE ?? '',

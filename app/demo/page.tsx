@@ -23,7 +23,7 @@ export default async function Demo({ searchParams }: { searchParams: Promise<{ e
         <p className="eyebrow">OneSimpleSite concept preview</p>
         <h1 className="display h-xl" style={{ margin: '10px 0 16px' }}>Walkthrough</h1>
         <p className="lede">Everything here is sample data. Pick a role to see the same studio from each side. Roles exist only in this preview.</p>
-        {error && <div className="notice notice-bad" role="alert" style={{ marginTop: 16 }}>Couldn’t start that session. Try again.</div>}
+        {error && <div className="notice notice-bad" role="alert" style={{ marginTop: 16 }}>{error === 'nokey' ? 'Persona sign-in needs SUPABASE_SERVICE_ROLE_KEY on this deployment. Add it in the host’s environment settings and redeploy.' : 'Couldn’t start that session. Try again.'}</div>}
         {viewer && <p className="muted" style={{ marginTop: 14 }}>Signed in as {viewer.email} ({viewer.role}).</p>}
 
         <section style={{ marginTop: 40 }} aria-labelledby="roles-h">

@@ -1,5 +1,6 @@
 'use server';
 import { z } from 'zod';
+import { env } from '@/lib/env';
 import { supabaseAdmin } from '@/lib/supabase/server';
 import { assertGate } from './guard';
 import type { ActionResult } from '@/lib/errors';
@@ -17,6 +18,7 @@ export async function contactAction(input: z.input<typeof schema>): Promise<Acti
   const p = schema.safeParse(input);
   if (!p.success) return { ok: false, code: 'invalid_input', message: p.error.issues[0]?.message ?? 'Check your details.' };
   if (p.data.website) return { ok: true }; // silently drop bots
+  if (!env.hasServiceKey()) return { ok: false, code: 'save_failed', message: 'The preview inbox is not connected yet, so that message was not saved.' };
   const { error } = await supabaseAdmin().from('contact_enquiries').insert({ name: p.data.name, email: p.data.email, message: p.data.message });
   if (error) return { ok: false, code: 'save_failed', message: 'We couldn’t save that. Please try again.' };
   return { ok: true };

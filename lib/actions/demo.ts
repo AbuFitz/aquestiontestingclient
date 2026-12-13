@@ -16,6 +16,7 @@ export async function enterAs(formData: FormData) {
   const key = String(formData.get('persona') ?? '');
   const p = personas.personas.find((x) => x.key === key);
   if (!p) redirect('/demo');
+  if (!env.hasServiceKey()) redirect('/demo?error=nokey');
   const sb = await supabaseServer();
   await sb.auth.signOut();
   const { data, error } = await supabaseAdmin().auth.admin.generateLink({ type: 'magiclink', email: p.email });
@@ -27,6 +28,7 @@ export async function enterAs(formData: FormData) {
 
 export async function setClock(formData: FormData) {
   if (!(await allowed())) redirect('/');
+  if (!env.hasServiceKey()) redirect('/demo?error=nokey');
   const key = String(formData.get('clock') ?? '');
   const preset = CLOCK_PRESETS.find((c) => c.key === key);
   await supabaseAdmin().from('demo_clock').update({ fixed_now: preset ? preset.iso : null }).eq('id', true);

@@ -43,3 +43,11 @@ for the studio diary on another device to see it.
 
 `vercel logs` or the project's Runtime Logs show the real error. A 500 on `/gate` means the build or a variable is wrong;
 "That didn't load" on `/` means the site is up but the database is unreachable or unseeded.
+
+
+## Media on the deployed site (decision recorded 13 Dec 2026)
+The studio's own photography, the supplied REPHAIR wordmark and Jack Gunner's TikTok cover frames are now committed under `public/assets/{rephair,tiktok,brand}` so the Vercel deployment can show them. The repository is public.
+- This was done on the instruction of the person commissioning the demo ("all their content as a business").
+- **Clearance from REPHAIR and from Jack Gunner is still not recorded.** Before this goes beyond a private prospect demo, get written permission or remove these folders.
+- `WORDMARK_APPROVED=1` is set on the Vercel project to show the supplied wordmark.
+- `SUPABASE_SERVICE_ROLE_KEY` is still required for the demo persona sign-in, the contact form inbox and the email outbox. Without it booking now still works (the outbox step is skipped), but persona sign-in shows a clear message.
