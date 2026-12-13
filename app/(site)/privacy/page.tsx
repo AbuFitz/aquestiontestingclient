@@ -18,7 +18,7 @@ export default function Privacy() {
         </ul>
         <h2>What it doesn’t do</h2>
         <ul>
-          <li>No advertising, analytics or tracking scripts, and no third-party fonts or embedded maps.</li>
+          <li>No advertising, analytics or tracking scripts and no third-party fonts. The Visit page map requests tiles from OpenStreetMap, and a Google map loads only when you tap to show it.</li>
           <li>No payments are taken. Cancellation and no-show amounts are simulated.</li>
         </ul>
         <p>Storage used is listed on the <Link href="/cookies">cookies page</Link>.</p>

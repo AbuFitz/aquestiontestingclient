@@ -24,7 +24,7 @@ export default function Cookies() {
           </table>
         </div>
         <div className="prose" style={{ marginTop: 28 }}>
-          <p>All of the above is strictly necessary to provide what you ask for, so there is no consent banner. No advertising, analytics or third-party cookies are set, and there are no third-party scripts, fonts or embedded maps.</p>
+          <p>All of the above is strictly necessary to provide what you ask for, so there is no consent banner. No advertising or analytics cookies are set and there are no third-party fonts. The map on the Visit page loads OpenStreetMap tiles, and a Google map loads only if you tap “Show the Google map”, after which Google may set its own cookies.</p>
           <p className="small muted">Before a live launch this page must be re-checked against the deployed site’s real storage and scripts, including any analytics or booking widget the studio chooses to add.</p>
         </div>
       </div></section>
