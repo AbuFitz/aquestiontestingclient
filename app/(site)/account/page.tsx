@@ -19,7 +19,9 @@ type Row = {
   policy: { cutoff_minutes: number }; barbers: { name: string; slug: string } | null; service_offerings: { slug: string } | null;
 };
 
-export default async function Account() {
+export default async function Account({ searchParams }: { searchParams: Promise<{ tab?: string }> }) {
+  const { tab: t } = await searchParams;
+  const tab = t === 'history' || t === 'profile' ? t : 'upcoming';
   if (!(await dbAvailable())) return <div className="theme-paper"><OfflineNotice what="My bookings" /></div>;
   const viewer = await requireViewer('/account');
   const sb = await supabaseServer();
@@ -75,12 +77,15 @@ export default async function Account() {
           <div><dt>Next</dt><dd>{next ? `${dateTimeLabel(next.starts_at).slice(0, 3)} ${dateTimeLabel(next.starts_at).split(' at ')[1]}` : '–'}</dd></div>
         </dl>
         <nav className="acct-tabs" aria-label="My bookings sections">
-          <a href="#next-h">Upcoming</a><a href="#hist-h">History</a><a href="#prof-h">Profile</a>
+          {([['upcoming', 'Upcoming'], ['history', 'History'], ['profile', 'Profile']] as const).map(([k, label]) => (
+            <Link key={k} href={k === 'upcoming' ? '/account' : `/account?tab=${k}`} scroll={false} aria-current={tab === k ? 'page' : undefined}>{label}</Link>
+          ))}
           <Link href="/book" className="acct-book">Book a cut</Link>
         </nav>
 
         {viewer.role !== 'customer' && <div className="notice" style={{ marginBottom: 24 }}>You’re signed in as {viewer.role === 'owner' ? 'the owner' : 'a barber'}. <Link href="/studio">Open the studio diary</Link>. This page shows your own customer bookings.</div>}
 
+        {tab === 'upcoming' && <>
         <section aria-labelledby="next-h" className="acct-section">
           <h2 id="next-h" className="display h-md">Next visit</h2>
           {next ? card(next, true) : (
@@ -91,7 +96,9 @@ export default async function Account() {
         {later.length > 0 && <section aria-labelledby="later-h" className="acct-section"><h2 id="later-h" className="display h-md">Also coming up</h2><div className="appt-list">{later.map((r) => card(r))}</div></section>}
         {awaiting.length > 0 && <section aria-labelledby="await-h" className="acct-section"><h2 id="await-h" className="display h-md">Recent</h2><ul className="hist">{awaiting.map((r) => (<li key={r.id}><div><strong>{r.service_name}</strong> with {r.barbers?.name}<br /><span className="muted small">{dateTimeLabel(r.starts_at)} · {statusLabel(r)}</span></div></li>))}</ul></section>}
 
-        <section aria-labelledby="hist-h" className="acct-section">
+        </>}
+
+        {tab === 'history' && <section aria-labelledby="hist-h" className="acct-section">
           <h2 id="hist-h" className="display h-md">History</h2>
           {history.filter((r) => !awaiting.includes(r)).length === 0 ? <p className="muted">Past appointments will appear here.</p> : (
             <ul className="hist">
@@ -105,10 +112,10 @@ export default async function Account() {
               ))}
             </ul>
           )}
-        </section>
+        </section>}
 
-        <section aria-labelledby="prof-h" className="acct-section"><h2 id="prof-h" className="display h-md">Profile</h2>
-          <ProfileForm name={prof?.full_name ?? me?.full_name ?? ''} phone={prof?.phone ?? me?.phone ?? ''} email={viewer.email} /></section>
+        {tab === 'profile' && <section aria-labelledby="prof-h" className="acct-section"><h2 id="prof-h" className="display h-md">Profile</h2>
+          <ProfileForm name={prof?.full_name ?? me?.full_name ?? ''} phone={prof?.phone ?? me?.phone ?? ''} email={viewer.email} /></section>}
       </div>
     </div>
   );

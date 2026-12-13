@@ -292,6 +292,7 @@
 .acct-tabs { position: sticky; top: 8px; z-index: 5; display: flex; gap: 6px; padding: 6px; border-radius: 999px; background: rgba(255,255,255,0.92); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border: 1px solid var(--line-dark, rgba(0,0,0,.12)); box-shadow: 0 8px 24px -16px rgba(0,0,0,.35); overflow-x: auto; scrollbar-width: none; }
 .acct-tabs a { flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; font-weight: 600; font-size: 0.9rem; text-decoration: none; color: var(--black); }
 .acct-tabs a:hover { background: #f3f3f1; }
+.acct-tabs a[aria-current='page'] { background: #ebebe8; font-weight: 700; box-shadow: inset 0 0 0 1.5px rgba(10,10,10,.85); }
 .acct-tabs .acct-book { margin-left: auto; background: var(--black); color: #fff; }
 .acct-tabs .acct-book:hover { background: #222; }
 .acct-section { scroll-margin-top: 76px; }
