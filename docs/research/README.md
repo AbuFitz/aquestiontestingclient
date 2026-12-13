@@ -79,4 +79,4 @@ The first round of this exercise used unrelated stock-style photographs; that wa
 
 ## Social provenance (moved off the public page)
 - TikTok covers are from Jack Gunner's own account `@jackgunn3r`, captured 3 Dec 2026 (3,550 followers).
-- The `@rephair_` Instagram profile was read from its public page on 7 Dec 2026 (620 followers, 5 clips). Instagram imagery is login-walled and is not copied; the strip shows profile cards that link out.
+- The `@rephair_` Instagram profile was read from its public page on 7 Dec 2026 (620 followers, 5 clips) and again on 13 Dec 2026 (621 followers, 5 reels). On 13 Dec the five public reel thumbnails (640px, the studio's own work) were saved to `public/assets/instagram/ig-1..5.jpg`; each tile links to the profile because individual reel URLs are not exposed to logged-out visitors. The page sends `noarchive, noimageindex`; clearance from the account owners for keeping these on a public deployment is not recorded (see `docs/DEPLOY.md`). Remove the folder and the `IG_REELS` list in `components/SocialMarquee.tsx` if they decline.
